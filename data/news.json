@@ -1,6 +1,1157 @@
 {
-  "updatedAt": "2026-11-28T16:20:25.322679+00:00",
+  "updatedAt": "2026-11-29T00:46:25.122105+00:00",
   "source": "Google News RSS headlines",
-  "items": [],
-  "feedsFailed": 24
+  "items": [
+    {
+      "title": "Udinese - Fiorentina - Flashscore.es",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQzkzYXBfYWxiQnM3ZXFMd1dEN1JIUTEyekdoUWNWbThhTkRrUGp1d3ZCVElhNEwtQTdiaUJXRk9TZVF3SndFOUx0UVFrMnZUeGU5cjV4bWMwSWQxVFBNQnRkMUtxeGQtajNpWTVBdmtpdmRKV2dpanJNWDNJWmJLY2JmZnFEeXJCMTRiSGZxdnRWLU0xU29WWWtyM2JJX2s?oc=5",
+      "source": "Flashscore.es",
+      "published": "2026-11-28T22:09:58+00:00",
+      "team": "Udinese",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Así está la clasificación de la Premier League tras los resultados de los partidos de la Jornada 12 disputados hoy, sábado 28 de noviembre - La Vanguardia",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRno4VVdLZ202eWkwR1h2Y0Z3RWFvSkM4TGJLNWl6djZfbFlFV2pzTkhrWThOemFhZ0ZQV1JiTWRqbmFQQ2dsLUE3SEMyeG9TeVdCUjdHS1VISno2Tk9WNU1QVkN2STEyTHdGb2Q1VlJWMjVPXzRmTmFUTmRkenBzSHRaQndyV3FmWmdraC1OcFdaY0s3YXFac184b1VuMS1TRWg5ZWs2NUFZQ2JmS0FZQ1FqY1RhaHFwWnc4Z2tFMFkwQ2dSekHSAcsBQVVfeXFMTllVYmhjV0NtMkd4amJSZWlGRU8xNkNoNlFnZEM2RHBRQjFwdVZoTW9leUtReXZvc1dMb0NYOEp5eHdEd1hUWXdDeXlXdlBqX25aNUxLRVFWbUYxQnJZWWV4V1R0OHM5YW92VnhlUFgyd2pKWTNRc3FBWVRuVFk3ZnlxejFCWmZjTkZLN0V1WFdCTldPek01Q2R2MU5xMXJ3cFQwX0QwaldYRy1JV0hZaHJpYmFPcUR0WHFIRGFvYjE2a2FmZmw0alR6amM?oc=5",
+      "source": "La Vanguardia",
+      "published": "2026-11-28T22:00:00+00:00",
+      "team": "Hull City",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Oscar Bobb podría perderse hasta 12 partidos del Fulham por una lesión en la ingle | Goal.com Espana - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbmhnMFBZbG5id241ZU4xaWw5NGF0bXUyYnhSVnRTQlg2T0ppTmJQNzA2SV9jSkZjWlB6RFpidjdFTjA2VUtuQ0lUNVBXNUtHUjBPR1J3LWRyV283WXhnS3pjWGZqZmxHY2EwX1BzMDdheWk0WldrRjJnTDNlZWFtbjlxckZLZllHVExpa1d4WXAzSl85SV9remt6UGZjWW16SE9qV0ZYbzZBWDNrcF9ORTVSTTdwcFdBQjdiUnowUWJlaGpyRm92dmxIbEJ0bkRDcG5PNlhmWFhsR2FCVnRnVy1Ick10TTIwVUZUYkxSd1JqaDJyY0xNWDVhTGtXdXJ0bjU3cndROHBHVkk?oc=5",
+      "source": "Goal.com",
+      "published": "2026-11-28T20:41:27+00:00",
+      "team": "Fulham",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "AFC Bournemouth vs Brighton & Hove Albion: horario y transmisión en México | Premier League - NNC.MX",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZUhiTUp5OERtWmYzemJReWZGZ09COV9NUGpXT3k3cDNnZWROUEtSMGhwdHpRWGxsRmI3QzdnNTd3TGpXTHkyVW1lZUNEbHQxUnZmbkVveGdwaFFjZW5SckpOa01uTUxoTW5LQ0Zic1MzYmpaSlFib096V1pBbHVEVDFMZHpXNW1nRGV3WVE5TW1KZml6cGUwMXZjTm5PalJQS1l4Z1VGd1dpdk0?oc=5",
+      "source": "NNC.MX",
+      "published": "2026-11-28T20:03:48+00:00",
+      "team": "Brighton Hove",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Everton – Liverpool: horario, como ver en directo en TV y online - Diario AS",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdzNKSzZZbEF4ampkRFJkYWJTZmxJMzlNT2Q1MEJzTk5jQzI5Q0xjNXJNdmREZG1tdzZSN0xwdktmQ1F0cG92ZTFLREcxUGo4ZFNKRHAzcHdiYnhGc0V4a2dPN2x3Z19aNmQxZ2RoRExxS05iWkFlTFprWkgxNXhMdExQYVlDVTlnY013d3g5djNvaTRqRlg3OXlwb2tRM1k1bi14TTA2U3RxM2vSAb8BQVVfeXFMT2FPQ1ppZnpyaVVHT00tQTVxQWkzc24xTDhKY2xpbC1nQW8xLTNqa29TV0hIVlgxUnNVRzhUMGNFQWRpZHI3UFpVSWpqRVktNXBlbERUUjNHa1daRGV5R2dZM3ZYdFhOa0c0R3BtS3ktXzZ6RTd6U19GMTI5Sm9TODJJd01kQl9KZTdCU1QtMTcyZ0FSdVBPQXZlbHh5Z3h4X2xmLWpDRGM1cE5veUJ2aEN5SEY4U1F5OWExU2NCU2c?oc=5",
+      "source": "Diario AS",
+      "published": "2026-11-28T16:52:00+00:00",
+      "team": "Everton",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Fulham-Bournemouth: el Bournemouth llega con cinco victorias seguidas - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS2tQVzVYUjIxMldYdVppMlNuREpKNUlUTDV2S25MMHJDdndpWXctRDNZOExybWQxQm5uMF9zSHBOVXRtRzdNdDlFQmNaSVhncHhWMmFtX21XTmVZRTkzUDRYcXROemdfT1hTYTdNOXY4bDRSWURJb09ES1VVTUNMODcxV2FOcG5NaW9leFdaY2RsSXJmcWw2ckg2Z0xTRzd3RGRWZDhpS1Y?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-28T16:26:07+00:00",
+      "team": "Fulham",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Sassuolo-Napoli: el Sassuolo llega con cinco derrotas seguidas - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcjBpc3FucFV4UFp3d2JDajFDa3M2UjlkWnlrbDF1T2FRWU1ySHZOa1J0RG9wX21NQlN5UWNUcHVLUlBaQndqMkQwU0FmZjNzb0ZtV2RhVWVKbjdOeHBDb1pLU25OR19peWtNRWcwWWkxWGo2S2k3WFBpNXBrdU1IbVR5S0JBZE1YZEtVek5RSG5xYkw3emZwMl9vM0RjOE5EN0hOMC10NHY?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-28T16:26:06+00:00",
+      "team": "Sassuolo",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Sunderland-Tottenham: el Sunderland llega con cinco bajas - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY2twb3VaWlNmM21abHFleVNHZEVCQzN6TVJjWHVTM2VCNEx2dlJpR0t5T29uNEs0XzF2aV9mYU5pdmlodFlvS2ZSelA5SEFyV1E5UWRQTW1adG1qYWpaRjhlNU9sSWhfd2RxLUtxdUx5NjIwVWVUWFItNlg1b2NFNFNnRTVhVXYtMVppeUtaaUZIQ3pNd2doRE1relFyOHNMcTRF?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-28T16:26:05+00:00",
+      "team": "Sunderland",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Sunderland vs Tottenham Hotspur – Pronóstico y Apuestas – Premier League – 29/11/2026 - PrensaFútbol",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTjFNeTFBd2JKak43d3k1dWZVQkhLTmxORzRGMU9NeEVTQm5yaWhNa1RGR3pnYkNnMkdheUlFT3BZTGhqSmIyN3FodFNuMjlQTUQ1QXRBSWt1SS1VU2VYMnktdWJ5R0tZa2JIWmhGRlVTeXd6VFkxcV9SOURxeW5zLU1qVi12TkNlSlhKd0R6aEhMRXQtYmJHTC1PRVd3QmxnV1dLT3FVeDZCOHdt?oc=5",
+      "source": "PrensaFútbol",
+      "published": "2026-11-28T15:13:51+00:00",
+      "team": "Sunderland",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "En Directo: Feyenoord Rotterdam - Fortuna Sittard. Partido de la Eredivisie 2026-2027 | Fútbol en Ideal - Ideal",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZTltRGZTeUY4TWxZYkJyeHZ4U1pTdVRQR1ZERlRKWkptRVgxSjBYaFVNckE2cWxoT1dFUE40c3ZVd3VPUGtwT1VCdzl4M2cwRzNPOTd2QlNOdVFpUTJoRXdybjZLWkdrdEoxLXRMbk5oTkJoMjFzSTljZmkzcmx4QXpJRFJ6NEJMR0FHWGJyZGtlYlNzamdUNUY2NndNc3Vza2FHNlJXTDJhMEZEOEx4MmFKa080OGlJYmpWNUdLQVptSldHS1BTaEE1RXRSNFZYUXRoeHpBNmt1S2Yw?oc=5",
+      "source": "Ideal",
+      "published": "2026-11-28T14:55:55+00:00",
+      "team": "Sittard",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "En Directo: PEC Zwolle - ADO Den Haag. Partido de la Eredivisie 2026-2027 | Fútbol en Ideal - Ideal",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbTl5Q1h0SklGbW1JS01vbXU4RC00RXBFZ291RTRQMjRsQWMwemItZTYxS2RJUG5ZVVllalRTaS0xZTNmYU1kZnNpOVBZV3VIVlJRR2szeFRENkhkQnpHZkZ4ZFV1bmRSQUlSNFVjazlrWWRoQzdtNV9kal8yVlg1U3d2eXVYY1lLQWJ3Y2xVTTNsUVczYUgyY0ZQMmplWFhzSWdCNkdJQ3N2VzhpQ2RmUklEdzgwY25uUllLdU5mcmNweWh3YV9EWk9JMWJab0V4Z2pNag?oc=5",
+      "source": "Ideal",
+      "published": "2026-11-28T14:52:35+00:00",
+      "team": "Den Haag",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Crystal Palace vs Hull City en directo hoy: ¿Quién televisa el partido y dónde verlo en streaming? - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSW56X0VObVhMS04wNWprSUt4Rm5BX3ZCV2RJd2JLUzI3TW90TU5WcnpSTFJXOFhpODdQdGd4b3pYS2pEa0ZLM2ltdHNoRXZxc1kxVHNwR2d1eF9RbUYxTE9qTDdTdFRFcXM1ZHlDV1RYVXhfdGdrcGtraWN1UGJpRWJ6RHBva1ZPRGZGQzJtcl9zbVA4M2hZeTFPczlyV1dYY3hpQXhHSThTWlJnWkFoa21UcExJMm1LM3JoNVRndDJRbmRYVmtaaWZiYTdMZDBBS2d6SmplUktKOFd4ZFRiZUh3?oc=5",
+      "source": "Goal.com",
+      "published": "2026-11-28T14:19:11+00:00",
+      "team": "Hull City",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Swansea-Cardiff: el Cardiff llega con cuatro bajas por lesión - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVGpVTW9BU0ZZR3gzMjlOQnFHSTFlbzFUQmNvUXVsMmE2dUlEYU1xdk9xSndHUVp5WGNTUGx6MHhLdkExNjUzcHAtcVk3Q2dEV2FmcW5xclYzYkUzeV9HdzVJZnB5WHZ6V0R6blk1NS11dWdKT2FyUWpLNGpKUWZDR3lsQ0d3UGRERnV4VGIweVhVWmpYbDJhVVF3M0NKcldmeHN6TEswa0Y?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-28T14:10:33+00:00",
+      "team": "Swansea",
+      "league": "Championship",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Everton-Liverpool: el Liverpool llega con siete bajas por lesión - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORkhMQktETnNlYVRGTXBSYXE2NzhvbVhLODlNQzcwdU9Pcks2ZTg1N0NMSmRNTnNsemdBcGRWcnhaaV9Sb2NfTkVjTm5STnlnSjNLa1M4RWRyajNXb0ZXcmpsb0VOa3hHb3lZR29UTG9Tcjk3eFMxRG54QjBKVGZHT3J6R29JQkdoNEpoZzB1UjJHNjY4eEVNN0hPTHFUUnlVUnlwS2xHV0Q?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-28T14:09:49+00:00",
+      "team": "Everton",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Fortuna Sittard-Heerenveen: rivales en racha luchan por el play-off - OneFootball",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXQxNHBlZ3k2aVJzRUFKblFqeUVUSk1ZSTZtYVFVM3BVeTVULTVaZVhoSVJ4X21DWDJRRThnSlZ1Y1VfRm5OSzRTcTJGU1M4blh5SndENWpwUnZPWjF4ckt1SDIxSmVpMjZoS21HRm9oWTlEdkk0UGR2Rlh5YzhNa2JjX2E0YjVQSERteFQwbHJkRkptZjBCNlJCcTZKMWJ5MU1Rdkx4LWhXR0tnSGVaaQ?oc=5",
+      "source": "OneFootball",
+      "published": "2026-11-28T13:36:00+00:00",
+      "team": "Sittard",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "El remolque del buque naufragado frente a Valencia: a baja velocidad para evitar vertidos rumbo a Cartagena - Las Provincias",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYWtYX1FvU0Y1Y0tPQThGNl9YdmFVTWRXN3JsdS1MWjAyVFpyZDNway01Ui01SWsxN2tkOER2ek1nQXZnZ3JxdUcwaURhZFlhUHJBT3RoM0ZzMi1OU20xTlpKekpmWkM4TFZNYi1EemxYeW1PeXFBSjRlTVdyZnh3bXJwZlp1MWE2WVlIdF9lQVN0WEhoeGFSQVJiQTRqM3lTaVR2UW0wUTZ3V0I5ai13c2xUQXIzVE5JdWfSAb8BQVVfeXFMTU9aSEVhTlltMUl4cnhUNURfOWNjWjNSSXlDYmNKdlJNMEh3TFZ2OFhoYl9BSlgzVVpLRDRXZ1ZKUnpnd3VNSmYtSVBOT0JpY0c1UFo2YmczTWUzdFJZUWFWVnN3aU9GdHU1Z0psQ2d3M3dpX2Joa0ltcTJjc01lWS1yaDRDb0NHT1dmQXpfRkFzQWxsQUtXU1RxTGZUVl9kd1FoV24tX1p6b2NRcWNlZnJhY1QzcS10MHlrOHNCREk?oc=5",
+      "source": "Las Provincias",
+      "published": "2026-11-28T11:54:58+00:00",
+      "team": "Valencia",
+      "league": "LaLiga",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "ADO Den Haag-Utrecht: lucha por la salvación con las defensas bajo la lupa - OneFootball",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPT3hEQ012YWVxaGVzemhMWGxiYzJFVjR6b0J5NGZsVnFwRV9LekFHNWdqZFNFbWNuSGZXbk5UdU96cVhNcmFBa3QxMUtmUTc3TWFKZS1KbWdFNFJNaExEMVA3M3ZsM0R6NWxGanQyUWR2aTQ4Mmdfb0h2OTB5cXpoVDlWM0VwUEM5NHVWUzFDWkIyWWhqOXhmRXI5VjdQWDhPR3dRakdzVnJsbFBzUnVOdnNQc0Q4YVV0UUE?oc=5",
+      "source": "OneFootball",
+      "published": "2026-11-28T11:38:14+00:00",
+      "team": "Utrecht",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Brighton se fija en su delantero ideal, que brilla en la zona baja de la Eredivisie - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYVZpN0d6NFVBdWZhLTR4emVwaXJEV3NpRkQxUXpxcE5LUFhJZDZ1cF9GUTdFeE5PaEIyYWJyR0lSNXdtM2otNVlSVEd2NUF3ejdfZDFqTUZZOTdiUG1CSmtqdjdwMHpkeUZ1ckxGTWZVWWxia3lBTjVzcE1PdWN3OEdnVkVzaVlDenlILUJNTlA1WkxuYm9CZ01aak9iaWEtakFrTllBdk5qbTctdG9YOWtqTFNkTXFSU1BYNkFqYk1xR253Zm93UjNfU29VVEpq?oc=5",
+      "source": "Goal.com",
+      "published": "2026-11-28T11:24:33+00:00",
+      "team": "Utrecht",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "En Directo: Fortuna Sittard - Telstar 1963. Partido de la Eredivisie 2026-2027 | Fútbol en El Correo - El Correo",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSE0zZTB0ZmxlMWZDSFdBX2VtRVZOeExudUotcERHaklzbkd3YjA3d1c5Q0dTWjdYMl84djNVWXcwel94Mi0wc0UtZmlpUF9QbURCQVgzNVdaZC0xWmhkb2drbDh3WFNJcHl6WUlJTTlYLUtmX0JTM2I2TGVfTHIyWFBKTzlqQnNZV25fRlUwQl9JMmNXamJCZ1ZOVUdVQTExcmRSdnNzR2FYLVYzZUZVWm81b1dfY1I5VFotZG9SREJyZ29TTmdITkRkQkx0b0k3bWtsUg?oc=5",
+      "source": "El Correo",
+      "published": "2026-11-28T10:41:15+00:00",
+      "team": "Sittard",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Swansea City vs Cardiff City – Pronóstico y Apuestas – Championship – 29/11/2026 - PrensaFútbol",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTzNRaXZZNkIwV0hudlZBSFZlei1qbVpTa3lUZjNZMTAtN1AzVnJiQzh4aWZ4bUxqekl4X2ctZ0xVQUJHU2JpeVlHbnA0ODBuSDhYTmItWHd3Vy14YVhTV0pvYjFyTjNkODRTSUFsS0Jzb1haWjBWRnBDemtZZ3VPUDNlUmk2UXFDZS0yMFFPdURTc0tlZ214eGdzRFhIM25iMjIxUzJn?oc=5",
+      "source": "PrensaFútbol",
+      "published": "2026-11-28T09:59:19+00:00",
+      "team": "Swansea",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Helmond Sport vs FC Utrecht (Youth): alineaciones, bajas y lesionados | Eerste Divisie - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qcGc5Mm5IVFRTOVB6TkVablJYTDFaZTRzRHFsejRRbmtVUjlFcmJVbDg4MGswSlVGV0lITUFJZ3FSZ0g4YXdFWk8yNWxMSUJ0WXhwbjR3?oc=5",
+      "source": "懂球帝",
+      "published": "2026-11-28T03:54:23+00:00",
+      "team": "Utrecht",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Posible alineación del Ajax: Míchel prepara nada menos que siete cambios para el Clásico - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOW9nZUJIYUxNT0pUdnR4OHl5QTdueEN0Y0t4ckloaU94TTd4akV4TTduUG41YWg3cS1pazRaTWFjZEVQOFBEbkkyVGpoOHRaUzhPbkxoUmtIMzFXaENlcGdHOW1YVUVtMW5xaU9ISE9CTlNlenZMMGU4aUI3YlU5QnRuQmhUbjhvTEswSmd6TmxPbllpQkhJdUZUTEJrVGsyWWh6eFRnOGhfdjM0OW4zUE5TQTdCbWM4MjBzQlFocnNmYXAwek5oaDExUk50MW9VLWxjVDVBMA?oc=5",
+      "source": "Goal.com",
+      "published": "2026-11-27T20:53:52+00:00",
+      "team": "Ajax",
+      "league": "Eredivisie",
+      "category": "alineacion",
+      "status": "unverified"
+    },
+    {
+      "title": "West Brom-Bristol City: el West Brom llega con cinco bajas - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcldFeE51MlN2ZUpBUTJ2bVlwYTIxUTkxd29aaVQ0NW5pX21MR1kyYWhia25RUjVCRXRNMXJMSVlBSEhfaXoxTGpQSm1iaUY3T1FiWkkwMnFxa1o2bGhXSTJjSFRQbUdiWkhNZjRlOGZZUGx2Sm5OTUt4RWxCVW9LRFJLOFM1ZjVwLXhQR3B1R2tvTmdLV3ViSnVXZkZWSXN0TDhEcg?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-27T17:45:06+00:00",
+      "team": "Swansea",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Uno de los fichajes estelares del Tottenham, KO: \"50, 60, 90 días...\" - Flashscore.es",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUV9GYzc1ZkZxQmdHNTFSMC1qeGd1U1ZGSjhaLWdxT0R1cmt0em9XVFlmdXZUZ2puUE1nVXcyeGhFQU9JeGkwTFVoc1luUE13RmtkNVdJZjVaeXVnb0xPN3A4WGVRQjV4dDgxYnlMczhGQTd5Z3VBTmtoNExpa0xYVnltaExhYlJDZy1zVDZjVEc5LXRXbGcwOHNnWV8xem1jTS14Rzh5d0p3Vlp2ZEY5YTVfSUwyQQ?oc=5",
+      "source": "Flashscore.es",
+      "published": "2026-11-27T17:44:39+00:00",
+      "team": "Tottenham",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "¿Cómo formarán los equipos de la Premier League en la Fecha 12? - Premier League",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTzNjanZ5S09ZcEwtTkdqSEFLb19YWUtMUVRON3k5VlpnMXFvTGNqSkxTZU1hY1ZWazBDQmFsWkhNdUQ4WVd6TFJkbkdKN2g2dFpUS1dkU3RTNE8xenBGVHFJdzVCVE5pOEdFejJVcmtSTzBxUnlRZTBwU1NmbEtPUmkxQkVLWGpxb3F3Y1BQQ3ZlNTlramtsd2ZTakJVdTJ6WlA3QmtOdExHUQ?oc=5",
+      "source": "Premier League",
+      "published": "2026-11-27T17:41:41+00:00",
+      "team": "Tottenham",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Buenas noticias para el Liverpool: Iraola confirma que la lesión de Víctor Muñoz no es grave y que podría ser convocado para el derbi - COPE",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPTnFfYTg2Mk53RWxqVWlVT2liX1ZPS0g3cmFRV25MR1lNbU9Kdnk0NjhjMGlvX1p0WWtVZVdaLXVUYktWdktUdFlpTUE0dGJTX2VIcUVPWUZqWS1BV0tPelNnWmpzaFliOTAxSjI2em1pNEZ6TVlpRXcyX3hVYzJMcUdzLUg0SHRxZnI3ZWdiY1I4MnFqeUpVYUp3akozbEphSVppcEdydWg2bFRmWlJhakozVXFmTGxxR3pnR055RlZJMXpRcmQ5VGZTTXl4V0ZZZEctV3VQcTJJWks5LWlaWWtBTEk3d3VKam5sU2k4SnJzejNneGfSAfsBQVVfeXFMTmF6YWlYX3AyLW4yN0EwTDdlaEw3YjJ1U0hHd2ZPckNOZmVCWXByZ0ZzZXdIdW5BM1RaRHBPcHk5Yy1TWnFRVktVQmVaTmFLT2dMcS1zNHJSWVJkb085T0hia0tIaVNSWENhUmE3a1ozT2p4ZHVNS3NQdmVaWHNxeVZJTVJoalJWVEFMbDNzbDZJY2JrYXhsSEZraFFYXzMyS1hDMlB1Z2tVbHUzNkpfYzRNUXc2TlI4V0YyeV9MSXh2S3R4LVZzdExXbndZc2F0RENmZzhXN20yQUtKSFNXZTVPN0dMTUY0NXV1M1ozb3ZxT1hXejh1VWtsTDg?oc=5",
+      "source": "COPE",
+      "published": "2026-11-27T16:40:49+00:00",
+      "team": "Liverpool",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Savinho, de baja varios meses por lesión de isquiotibiales - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdTRIc3VKN09HREZRNlVscU0wVWJ5ZVY2UTg3VWJOZ2duV0JzZElDQUdZUTR1VGVxR2UzSTZoODMwdVU5YjhTTjVLMFUtR3liWXJSY3hZemkxdU9LRV9Gb0RKZThzZUt3aU9sMzdQdzVyN3VPeG9xRTRITmhfSE4xakRUY0dLZE5aLWhjam1oR3l0QW1udkZha0JUWEUza25GbnBBdA?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-27T15:00:22+00:00",
+      "team": "Tottenham",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Alineaciones de Brighton & Hove Albion contra Newcastle United - rcdm.es",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNNlpveWh0QVBkdl9Pa1VORHVnRVhaRkdrcWoxRE1NWHNqM2pIMDBjRy1lNm1RUHJPM1dUNTBnOGlOTWFUN1FFTmVmRjhLazNBME50QTZXWHJNSl9XOGo2dDhDNmR3WFJUdlU3WENTOEpzSURBYUp5cnJkczc1RlhyUkNQbw?oc=5",
+      "source": "rcdm.es",
+      "published": "2026-11-27T14:31:48+00:00",
+      "team": "Brighton Hove",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Vasilije Adžić: operación de rodilla y seis meses de baja - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUzZtR3RCLW1ROVhJb3JMQ0hHVXN3Z2dUbHlac0hEbElTYTZNOUhKOS1yWWNZRmdmYUFJWU5oMkJBZG10NTBCemVlSW9JcDdxQUEyRWRXSzA4NEEzT0VNZXN5dUQxNnBKNnRCMEdMcVZucF9IaTNXUGFCbWM2dWpRRndubXUzYTl2eGI5UXRvN216Z05xclVWRVBSVDVFZFdJM1JYNDVoeHEwLVlYamsta21yOXNzd0xSZjBN?oc=5",
+      "source": "KarloBag.eu",
+      "published": "2026-11-27T14:05:27+00:00",
+      "team": "Sassuolo",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Barça, Ajax y Tottenham, en Salou con más de 80 canteras - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxObEtxc2R6ZDZxZ1hqMm8wYmIyQkpLTUhDUHRvRDhYcUlMcnVFZE5uUDNxSEdJUTdPdldjQ0p3WGxmbTkySXdpZkdyWWJKUVhWZldEN0FmMGdEV0t6eWNrRW1vT1BadVBtdS1CTGluOV9TMGR2TU1md3h1LVJiWmNuSE4yYTM2MVk3enU1MU5ITGU4bGw1ZWVjNEJCeFJkS2dL?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-27T11:31:08+00:00",
+      "team": "Ajax",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "El Brighton se suma a la puja en la Premier League por el delantero \"a lo Haaland\" Stepanov – Sky Sports - Tribuna.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOOFZEYV9GZDJydG5vVk9YWl9iYUJPVVJleDJjRUxOSEE1NmZ6Mkwtak01OU04Yzd2VXNibXBWTGtJSDVoaFpJSmxiZEZSeERaRGMwd0tLamJzd1RLOHFOVFhfQW03VHJ2ZmNxdTZkTElBNkRTVWdtQlAtbmRzdkJfLS1qLWlsdnhvVFBnNmROUWdTdzlPaUZYU3ZFUDhlUmM1YVBtV0h3dDU1VWI1di05eXhmWGFyRW4yN2MyMk9rZVQ3YkdmTmdIN9IBzgFBVV95cUxNUnlIeHZTYTdscDBlcmxPdTRtUVc3M1E0Vnh6T2hvbnZmWWNkNHkwcEpZUXlaSjRTSFRWQWhTX014VjFsUkxNUG5McnhCVVltSGtBRFRtRmxRMVRrRVdWUVJOeU1kSkttYmcxajlqYlVRNWNza0JOWnloaHN1UHBxTDVOcFpSR3daQ1RzUlpNVk9SelV4cmkwNlhhNlM0cnlOWmw1ZERoZ0UyZ25XV0VkSzFxYWtFb0lhTVItcHhrZVhYNTE2RnlTSEpEc2pIdw?oc=5",
+      "source": "Tribuna.com",
+      "published": "2026-11-27T11:18:00+00:00",
+      "team": "Utrecht",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Alineaciones probables del Valencia CF - Osasuna de LaLiga en Mestalla - Superdeporte",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONW45dnFWbTRBRlRXSVRfT1NnNVJPSktPR241dkJsTVdWaE1ENHRBYlZfZk45UDNNcmljaHJyWjNFOGhBeTFiOFBxdGpVQllNRGFvTHowc2dBOUZmTFlxNk1HX2FKbDZBTDZZRXFCUEw1WFNpalRJNEhLU01meDlGQjJ0eWVHNW1IeDRuVXdKMVlTTGpSZGROdEJuX3hfUS1GRktlVkt0TnhNWTg30gGyAUFVX3lxTE5najhVZjZiSkN6bUx4RDY1b0R1eV9OVFhYQU1IQjBycHppUVBxS2ZiRVVoUEZhbzFoN3BJLWd2bzlQbTlNVGdBdjlmSjlSbjlFSjZwUDVva3puVzZWTWdyMG5BOUZSOW9GNTgwZnZYSmp1RWpQVjVDYU9GQVdxNjQtc0NYd2Q5RkxHbmxaVVgtR1ZobmFyMHczR1RkWFhlcjZDeGk1TTZPbkVQMHdMcVgxT0E?oc=5",
+      "source": "Superdeporte",
+      "published": "2026-11-27T11:05:39+00:00",
+      "team": "Osasuna",
+      "league": "LaLiga",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Udinese: Piotrowski y Palma, en duda por molestias musculares - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ3hoZVZkVUlfbFREQ0psQWNwNDRQOWdwdUJDUjBYQjAwcnAtdHMzMXVwWjg2c0JBZW5CYUhkNGNxU29nR1RhYktXNGZoSDBUdHd3ZWU1MDVUVmV4ZXJPcHBLaTBrbzFCVGlOZjZqcERTYUt3eTBxWjdXOGFZMlhYdVNYUm0wZlN2OTdRckpGV09sdDFvcnlQTFJYRFZmTmhJU3kxNEJ6VQ?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-27T09:26:55+00:00",
+      "team": "Udinese",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Dónde Ver: Fortuna Sittard vs Heerenveen en vivo (29/11) - APWin",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVFFKZWppc1V6RTU0TzFRT1BrMHc5U2dnLTlEMTl5cTRkYkdzUXZzQUVGa1NJdF9qdGhEdURXaDhRX2JMMVJETmhOQmtuc2RzUVZLU3dCZ2RqZFFIUjB6SHMzUER6QVFhLVpra0d5VU5aMHRPQ0lJcEpXdi10dWt3d0dEVEEwQXE0MDg0RjAzM2VQZDZRRWJNWnAxMDk3bU02WlVxcVBn?oc=5",
+      "source": "APWin",
+      "published": "2026-11-27T07:51:04+00:00",
+      "team": "Heerenveen",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "En Directo: ADO Den Haag - SC Heerenveen. Partido de la Eredivisie 2026-2027 | Fútbol en El Diario Vasco - El Diario Vasco",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbm52alhTRWF1czRwRkNHczF2Tm5lYW93LTBGT2lJd0VHbFRma09hZzBTbExQSkFPZWVoMXdFSnlzTk1KVllCRzh2X3hVYlk1WVJWbU8zUE1Wb01NRTVTSXh1Mzd2WF9YR3lvVldCbDlrb1NQTjRCSUY0aU9kRWZVYTVKZlk2TnVpeXZkNWRRenZVNDZydUFqR3o4XzhweTc3dl9WakVmbkFGbG9YZ203X1NNa3RjeXcyUFhNVWdiNVlIM19JWjZqd0o4TzZ3bGJVMG9Ya2MydTZqbnU0TTNibQ?oc=5",
+      "source": "El Diario Vasco",
+      "published": "2026-11-27T05:29:46+00:00",
+      "team": "Den Haag",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "En Directo: Fortuna Sittard - Excelsior Rotterdam. Partido de la Eredivisie 2026-2027 | Fútbol en El Diario Vasco - El Diario Vasco",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVFRUcFFaZnp4WTJtaHBiMVhDMDJ6dHQxLWZPaXFhS05zX0JBLVUycTREYzE5dEM5NkF0bWZSa1l5THZURnF5UTBLT0VqaU1DYXBKaVRaUkY4bUVDaGNXdE5oS291WHBwNmhiVkJFVG1uX0NxQXNOREs4YWVqTFN5NG1GbUFMX3JBUG0tc1h5WlVQOURtRklxLTNMQ2haZ2lKSnFzQ01wcHUySV9tS1Z4RWtZdk5Wdm5XMWdvMnVodkw5NTFVUGJLRDdyRWFzM3ROVEFld0dab05NWDNlblZyMXpzN2NiZw?oc=5",
+      "source": "El Diario Vasco",
+      "published": "2026-11-27T05:26:49+00:00",
+      "team": "Sittard",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "En Directo: Sparta Rotterdam - AFC Ajax. Partido de la Eredivisie 2026-2027 | Fútbol en El Diario Vasco - El Diario Vasco",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPM3RDSjF5R3pUdnZ5dWxzX0J4QzkwMHRQVmJpU0NfZjhtbTNiX2h1dUhZVzZ4NjNlWHRidHczWXM0ZHRuM1lkTVRVSlRsUkFUc201bHZ2OTNpcEZkaEVjT0U3SU5SZEUyek51SndxbS05a2czbnVobjVsRHlOMVhWaWctcFdmTUVRVnlBUjFZT0NUNHZmd1FMc2tDY3BzeHdKVS1MZWxjYzJiT1lteDdTZVlWM0s2SGkxaWdrZ3pyN2pBYnNkcGpkR1hWWUpLdEVLazVfemE1d1I1NWpBeV9YTQ?oc=5",
+      "source": "El Diario Vasco",
+      "published": "2026-11-27T05:26:45+00:00",
+      "team": "Ajax",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "En Directo: FC Utrecht - PEC Zwolle. Partido de la Eredivisie 2026-2027 | Fútbol en El Diario Vasco - El Diario Vasco",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcEw3M09TaFdRMm5VLXNPZnlFM2RvQXlxYVFJeUtSelpwbFlQWjJUWXlKdFdrMjdEUmdNSW5wT05mN1hVQ0VtUzFzTXJHbWUwYmZNUFdkYklTY0pBS0NpX3RsNmVXSV9OalVpUmw1OG13eUxoVWVVSXdVSDdPN2hUNTFvZTN3SjlHa0ZPMVU5Mk9Eakl0cEI3MXBqa2J4cEFqVVcza2RBaTE2N29iQWxlY1lSNlhVQ19hTndXcDJIVHdqeHBSNFZwcTNjeDVNVGp3S3pZWmdxQQ?oc=5",
+      "source": "El Diario Vasco",
+      "published": "2026-11-27T05:24:14+00:00",
+      "team": "Utrecht",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "En Directo: PSV Eindhoven - Feyenoord Rotterdam. Partido de la Eredivisie 2026-2027 | Fútbol en El Diario Vasco - El Diario Vasco",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNVUo1RUdrUTVDT09STFE2STd5NkNsWTFaVG9DejZDWWxOelMzanlhajROUVJFUlZLb1B5WDIyMFdQbGxUa0FtQ1MtcTdDcUlIcU1Ma1d3eGRWUk9SVmhRWldEdEk5MkJLX2FDVjVockp1ejRDS1JFNzZOZnR0M2tDUHBTcUN4Q01pei1hN1BHc0pnNXpGdmdHUWRtZDVpMUo5ZjhfNWJjOVpUekxHY3hnQmtLY3ExZnFKcTMweEwxVU15NmUtTWxiMVN0VFNwOEhRV29VdG42cFd6M1lQVFMwTA?oc=5",
+      "source": "El Diario Vasco",
+      "published": "2026-11-27T05:23:59+00:00",
+      "team": "Feyenoord",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "En Directo: Telstar 1963 - ADO Den Haag. Partido de la Eredivisie 2026-2027 | Fútbol en El Correo - El Correo",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMV9MNjcwcWkyREJWbndQSnlhTV9VLXZUMTE0NWN5V0tfcElTZm9IaUVOUXpndWl6aG0xdExxbG5lZUtCSFhVU1NNdDYzRUxuSFNpeW40NXBzcXNXcndvTDQ0NnhKaGljWmUzWldNczY3dmNkWEtlLUQ4V0JPb1VUY1ZqTVZOei1lSl9RTFItOUhGYVNldGpZOGZ6Rmh5amtBQ0FQUi1lR3M1NDkyaGwyN3htVXlXSEUwdXhORk5KTWp1M0pseXhOQU1TOGg?oc=5",
+      "source": "El Correo",
+      "published": "2026-11-26T20:44:04+00:00",
+      "team": "Den Haag",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Brighton 4-0 Craiova (26 de Nov., 2026) Resultado Final - ESPN México",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUXlfaWQwSmNtRFY0NnRoazdWSHBLVVp2ems5RFc1TF9XTkRaWjduZExwcDdmREF0dU4zdnpZTVZMYXJhSVlKTDZQa2VycUlWYnRTYWkwUXpqUXdvU1JENUNuZmJNaVp6OUFxMmhwNTBVV19KdThhbHQwb2I4d21pcFowTUV2Vk15TGozcEt5RVk4S1RZTXZHZDNZZFZiN3hVUkIw?oc=5",
+      "source": "ESPN México",
+      "published": "2026-11-26T20:29:09+00:00",
+      "team": "Brighton Hove",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Fulham vs. Brighton (26 Dic., 2026) Resultados en Vivo - ESPN Panamá",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQk9vd2o0MEE2Z0NWTVRaLWZxUkFHNVc2RDdkd1RTVmNtT3BLNE9oQzJiLVg3bFhXUngtRWxpSWdxTUJ2QXdPVnZBYVZUUWUzcERWcXpkeFI4Z2Rpenk5WkJXS2hZMER2MkFUdmc0NkktOEd0Rjk5aVJOSlZ6VGJLVWxsdEQtSUdpMWF0akZkcw?oc=5",
+      "source": "ESPN Panamá",
+      "published": "2026-11-26T19:34:42+00:00",
+      "team": "Brighton Hove",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Crystal Palace vs Real Sociedad: alineaciones confirmadas de Europa League con Yeremy Pino y Oyarzabal - 365Scores",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1OUlY5UVFFQ2NFRThKbnZiOE9fRF9RUEVRbWpIQkZUaERXZk1yRkFwNWI3N2VOdXUyYjhIMEZqUjJiNVN4ZENCd3R4d1hzby1ZQVRCNWx0NVlRQl8wZVdoZkRXemYzTFZ4MGlTel9KQmFGQXk0aThraXdNTEtxdw?oc=5",
+      "source": "365Scores",
+      "published": "2026-11-26T19:22:26+00:00",
+      "team": "Crystal Palace",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "¿Quién es el ex Barcelona y Milan que fue ofrecido a Junior, Santa Fe y Millonarios? - Deportes RCN",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRzNXc1lVdDQ5Zmo1TURqTDVNTFdXWmJuV0xVSTFfRHBnNldXblBHaDJqS2Jfb1BVczlWclFqcERvSHhHUExsOG43R0NqZXM2OGhsdVRFbHpudjBlTkRJT3dIQ3hEekROT29Rb1ZDa1Rua09iYXhsalNheUp1dTRqWXpoMjVzX05hWjc1ZFloWHhkRnBKSms3bzA0Y2puemw1Zm1zTURVeUhCR0d3eWl4MDdXV1pIMlB5ekZfdEtjenJ0UGc2RHN4aUdOTm93YXV0SWfSAdIBQVVfeXFMUDNCNXlIRDZBcVhkT19TUkpNU0ZWQ0doYlZnZ0dMNWJUdEZwMFF6SXZCblQtSjZmVUo2QlNjRVVjUUJnbE1FQUhoVkpLa2RUVHBMZk1nT3ZXajdaNWpmQnRwSXlJdEI3MjlUY3M3czI0X3h3SVlvTkFuUEdwdjBRdmlQVU4wY0pPUEYyM25tR1RMdlZqTmhfb0xsRmoxZm5lU1RfZVFTRlFlVlZ1ZUVVSk94ZWxLSmo3Ujh6bUdZT1JWSTQ3N1FhMWdsbkFKT1VvUXln?oc=5",
+      "source": "Deportes RCN",
+      "published": "2026-11-26T17:17:57+00:00",
+      "team": "Sittard",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Osasuna vigila a Aimar Oroz: sin lesión en las pruebas médicas, pero con precaución - Diario de Navarra",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbl92azFUX0pvbkVYd2dvbUhMemFHdk1jbDJuU21FdHJxV3hoLVVhcndxckFTeVN1OTlZWGtfOS13Z0ZKc0dOME9QeGF1akpuY1ZpNkZ5M0VweEI3SmlsZW5JOEtLdzJCdFVoLTBIZ05Ra1NKUVM4MUxWajY4eEhEbTR5MktsZXZ4bHBnUlo3b1piczBHQ1dUcGxKdk9fV205OFdfUVlENjh4TE16c2dQM3o1ck00Q2xWc2tVZm9zeU94TjNQREVRUHctWUJ5Ml9xU2hzc1FZQU9KQ1JNX0FTVk41TQ?oc=5",
+      "source": "Diario de Navarra",
+      "published": "2026-11-26T17:17:14+00:00",
+      "team": "Osasuna",
+      "league": "LaLiga",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Celta vs Bournemouth: alineaciones confirmadas para la Europa League con Iago Aspas y Álvaro Rodríguez - 365Scores",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQal9qaWNHUXZ1bERUX2NDNUpuOU05U1hKNWpVUDdYdUxoMk5WRXJkeUNoVXIxRXRCSE55Wmc3OEdkNVNnSFBFbVpnQVpWZDhwUUd5YndieENGMzJwWG9ES0pSWmUzWjNTYVpuVmQwSjVJd0RqYnlScXBYVHdMcVlKNQ?oc=5",
+      "source": "365Scores",
+      "published": "2026-11-26T16:57:39+00:00",
+      "team": "Bournemouth",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Duro golpe para el Tottenham: Savio, fichaje de hasta 85 millones de libras, estará varias semanas de baja por una lesión en los isquiotibiales - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNcXcwS3dVLVlyNEFVc05YV3Y5bmNPUTVNSUd5ZXE4M0U2WThIUHdjeXA1ZkxCLTM2bGQzSVhxRGdZWGNiUGVtVWZBVmJqRFNlcVJNcXFtRjJuejBmWWJEZmF4clhnRzVrSXJ0RlNCUV9YalJDTG9zUUVfclJ5U3hXR1VGbTlWOG44LTZfd1o4NThSMHA4WWZYbTJ0Z0p1VEtEMXAtN2hkXzlqODhRRl9zMGtNWmxrQVVfTndCYXIwQVY3c1VIdkFkTEVHOFN4Z2ZsNE9qcEw0YkkzeG1GbEN6Rno4RUswRjZmSmdIMExSdmFCVFVHWnktckZvSFY4a0QxNWxGZDBtSDFxcEw4S1REZ3lCbXBsX3d5NTIwVmJn?oc=5",
+      "source": "Goal.com",
+      "published": "2026-11-26T16:53:30+00:00",
+      "team": "Tottenham",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "El Valencia CF se interesa por la situación del central del Fulham Jorge Cuenca ante una posible salida de De Haas - Superdeporte",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRlliRmNDZzN1MGdYYzktOFF3R0FpT0NCcWxlODdhS1k0OTM5VkVMQzlKc2xublBEZ3psZUFvMVVhcERwMWJXWTlpaWV6NXVseDlDM19jWkU0TlhoNXM4bURKdlltZ29yRm9jNmhJQ2Y1akRtWTBiVlBVNWZ5ZkZJbm1ZNzdNdzlQRlZ1RzlaNFEzWlVfb0V6SVo3MERTUGRYbmhGVjNjUS0wQVV1SnJ2cS0zNlZDUnB5c3RENHdQYjBfXzdSRnNRNkZCS1fSAdIBQVVfeXFMUEtXM2RVV3F5c2kzLVY3R3ppOGY5V0l3WXJXaWJPMkhxQ2NwZEFleFJsUm5JS1RnZnNpU2pvVTlrUHpFY0ExZFlmRmxWR21aRjBRVXpoSlNrcDJUMklmeWEzMlFpVFF3V2tJNDRzS2ZlaHhjbEgtMmZ5QTlKeW41cl8zdUhENTNBajZvNnF6ZWd2cTNyd1lWZnVZU2tjSmpkamFYcmwtMXhKSUdoUTI4LVM5SWI1enVEaDYxdm5YTnltUGN1SFoxc0Q5OWpwOHBUNXdB?oc=5",
+      "source": "Superdeporte",
+      "published": "2026-11-26T16:19:11+00:00",
+      "team": "Fulham",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "En vilo por la posible grave lesión de Víctor Muñoz: \"Tenía mucho dolor cuando abandonó el terreno de juego\" - SPORT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQblJ0eGUwOVhoemdwcEoyM0JDTVdvaVNpN3RHUld0T19OZHRiX1lwdEsxNXJaejJhTF80WE1fejlSMGV0U2wzMGNLQWVhdFBBZVdNS1lqR2ZDMUM4NlBYRFczMHRKRGhBNnI1aExDcXhwMzlyRHZ5UFpxRjM4bGx6RktWR1JSbzN3dGRXZ3I3cXRTTm5WRzJwVHRKLU3SAZwBQVVfeXFMTlIzX2VFeFRNVTRLd2ItdHZVZjM2SDNHSmVYa0w1VExIMkFOcEs0d1VvNG1Cb3JJNzh1Uk9tU012bFpWZUttU2l0YWhhMklDY3A5MEdDck9mbmZsRHFTSHNLMHpmSGNNTUNxUE5HbFFXQy1TczlkQUU3U2R5Q2FmTHRuRnZxQ2NHZlpBRm1kLV9Qem00cXU1SzN2ajVR?oc=5",
+      "source": "SPORT",
+      "published": "2026-11-26T12:33:56+00:00",
+      "team": "Liverpool",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Alarma desactivada: la lesión de Víctor Muñoz no es grave - MARCA",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdkVjVlVTYVl4T1YwNnlqNVB0ellyejl5R0k2OWtWdUNhalpwRlFoZk9jOWlvLTJVSjJXdWJTODhZVnpfSk81T243RHpZRHlfdmJFZjByeTN0b21lN19BQW9VYTkyUGJ3ZXhpZkdTM3gzMVBGcjdJYVdWUTZaMlBNSktaU2hIWjdZQVJMemRKZkJmSlBIOVY40gGXAUFVX3lxTE5LaGZWazBBR2hIRlB1TWp5S1NFNHdBMzZ3amhoLWZzMENyZ0VsUld1Q2cxREdNcjRybzhZY00zV3ljUHVqRUVud3R0cWstVUNTRG5yT196VXFfY2t5aEwydWdXelZ6RGRSZGZHLXR4cUp6X0lENWZVUFdEYVRHYzRyNW9Dck1RRnlIemhKUkJXRnlJU0hBT2M?oc=5",
+      "source": "MARCA",
+      "published": "2026-11-26T11:52:45+00:00",
+      "team": "Liverpool",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Andoni Iraola, optimista sobre la lesión de rodilla de Victor Munoz tras la victoria del Liverpool ante el Brujas - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPSnNKTzRBVXZpRVdxSlVCTm5xR1NLdHZjTVhocnZOYldXNHp0UVkxZmlqUXFVMWtIQXducHFZcnJudkNXMkdoenJaOHBGbjJxbWk1ZXFyYWMxOWNYRDdRLVhMMkxEZHZxWW1wSGt5d056cUdtZkQ5c2ZqdjFmeklLbm5GZTF5bjBQWDhDQjRmWDBhVWJ2NnNHTjBGNFAwOEdMc2M4N2d4YTFBTm9rdXoxTDlUcVJPc3VVZTBnT1U2bzk1YWZRSnNmdmRtMGNMZmNTeWhweEdjSG1QOS0yNU5abi1PUXh1Vkstb3pVUE53LTl0SVpjY3ZnSg?oc=5",
+      "source": "Goal.com",
+      "published": "2026-11-26T09:41:44+00:00",
+      "team": "Liverpool",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Sunderland AFC U21 vs Stoke City U21: alineaciones, bajas y lesionados | Premier League 2 - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsTTRWUVY5U2VQLThoLUwxZVViaFdwazdPVE1vYXhPaHlmbVJhWk1FWjdyeUFVTnVZTWRTM3d5b2syWVNUOXNqLVRWQkZQdHBYUGp3YUFn?oc=5",
+      "source": "懂球帝",
+      "published": "2026-11-26T06:23:55+00:00",
+      "team": "Sunderland",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Resumen: Brighton & Hove Albion vs Universitatea Craiova noviembre de 2026 - Liga de Conferencia - Récord",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLThEaWxQb2RGN25QQ1p2Y3haRW9nbVNPUnk0R1RrdmQwUlVVbXFGdFZGRV9xWm5Gem13X0dRMFhueVl6b3pxNGVNMWtjQ0lnaDBWcnIza3QxT3FDMUZkY0Ywazg2QmlYWDR4MDl0bUtaWjEyMDhPbDZDOXZrMHowZTg4OENpWjBNcG5VY29rSnZkVkkyenR3?oc=5",
+      "source": "Récord",
+      "published": "2026-11-26T06:05:48+00:00",
+      "team": "Brighton Hove",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Crystal Palace post Glasner: Unas águilas que no consiguen alzar el vuelo - naiz:",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPNUFyZGs3YmRRZXJncXFpMVNDZ0kwV3QxbE55NFFqRGNoc3FhRFdNZ0JRc0pvaDZOXzRhTm1QV0pXMXVwdm5aTVV2OW10OURzV1NTUGZEdWVEWGlSdHlTaFp4NFozck5lYldSaTVRcDFXcFBlRlRjZlk5TUhWVDN3eUJhV01DVnRqS0hpTXkxaFl4dWdqNnRfeFFWUUJEeUhWcXNYcjhUMk9EbFVHSXFPbVVIWDNxaWNZUkHSAbsBQVVfeXFMT21MOVI3LWRNZE55c1ZnRW9BUHhtdG5sZE0yVVlmWWhwZlJmX01WTTJKc0ZmMUUyNkwzOVprbFJzSnNwR3lwM2JVSlhyUm9iVHpHeTB1TFZBMklRcDlqNGMtaGxXQl84NmRMS29TclZkLWY3S2trQzRNRzcycEFEck84V0dTZGo3WGc2Y2R5MVo1VVB5eTZTb053UlJHQ0p4SzZkSExRUGhDcVhoQlozRG40QkxFa0xXcFMwVQ?oc=5",
+      "source": "naiz:",
+      "published": "2026-11-26T04:10:00+00:00",
+      "team": "Crystal Palace",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Sunderland-Jagiellonia: el Sunderland llega con cinco bajas - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdDVyOGRnQnBnWkZoZGJDSmd3cDk0MllEVXptSXlRcGZVc04xbkpiMkVaWG9ibTYwNHNJMEYyMXVEZzJJdk9UWEFsYW81TVBCS2o5X0ozRTlwcVpmc0dFcGZYaExIaTA4Z2Fzb0ZUTXNyNUlwaGpkRWpicjdGaVkyWGlrWU9vNGhfVDczQlFMV3pfdFVuOURkV3VSZXMwYXU2WE5nZy1R?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-25T22:40:42+00:00",
+      "team": "Sunderland",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Crystal Palace-Real Sociedad: el Palace llega con cuatro bajas - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMkoxaVQ0SXFGQTROd1JnNDZIQUl0RTJ1ZTg5ZkNFblBFdXZSWVJxZUhVMnJSY3RPR3k0eUU4ZEtfNFhrNmxkRnd6bWFLVVM4SkVlWkQ1QzJha1hVa09GaVRPek0wcE9ZQlpySlJ1aTJnYzBkQW1WUmdwMmUyN0w4LWljNEtrR2VKa1R3WTJNN0lpUlFYb0k5aDQzOGcydWQxTDFKbmxwTVQ?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-25T22:26:17+00:00",
+      "team": "Crystal Palace",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Alineaciones confirmadas de Atlético de Madrid y Viking en la jornada 5 de Champions League - El Desmarque",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOT3JfQm1MT0dQRHZydlY3UHYxTlNzM1p4ekVFZkhER1FhMXlyY1JuY3p0am83UHl2V1ExNDdmMVl4Sm5LTmRzWVh4a3Bfa3Rta0ZKTFcxSl96ZkVlQ3FpS1VtTXZiekN2cWpDSnNwMHhPSWl2c3NoT2kteTktS1JRUVRSMzBFRERuZXNHQlRWVlVOOTVVVmhyN1dPU2tjTmhGQzdEQWFQdVd1SXJiYmJFeFdtaWlSZUc3a0dkS2VGLWJlNkhuNmo5dFpLMFM3M1BsYUw5RWpuQ3pYWF9GODdWckd3c2NVa2Uw?oc=5",
+      "source": "El Desmarque",
+      "published": "2026-11-25T18:52:02+00:00",
+      "team": "Udinese",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Bagnaia causa baja en Valencia y Lecuona será su sustituto - MotoGP",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYkt1UlFjUUt0cnB5LXpwcWc4S0ZneHFBWlIyQUNsczdNME81N3dzQnUtMkI1TFlYLTRGcFg5WTRySGlfQ1dZMnlKeERDNW9KaDR6NUE5dnNoSVY4OHF5and4a29IOV9DbGVoTEk0T3pKWUN3UUZyN0VvRks1MW53Q1JxQmhrcmlvNlZELUppNjF6dlJFRmczaWFteVZPYXYtMEdV?oc=5",
+      "source": "MotoGP",
+      "published": "2026-11-25T16:49:36+00:00",
+      "team": "Valencia",
+      "league": "LaLiga",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Celta vs Bournemouth: pronóstico, consejos y cuotas | Europa League - Eurosport",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMTB3V3ZPTF8zTExzQTIxaXVHakNsUG9EQUhMZW4zd0MteFJVSnAxSTFZeEl0VjdCYmpQTF96RmRLck50TTJtd0djdGIzZ2ViTFFfM2VxdzJNeUdtRUsyV3Y3LVFWa0tZWHFaUlF2NkVSaFRnUDBzeC0tN2pxRVRKVWNHcUVsc2VnQllZNjR3Tlp0dG4yVW1FeG1CbDdrZzVvYnFiQlRNR2NrV1BkcnlLQk00RjhpSlY3UFVr?oc=5",
+      "source": "Eurosport",
+      "published": "2026-11-25T16:44:46+00:00",
+      "team": "Bournemouth",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Martin Bakole sustituye a Jai Opetaia y se enfrentará a Deontay Wilder en Cardiff - Espabox",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTXl3OE9nMG5MLVhRUklySW0ydzZ0eDVBNWVqQkg4dENlVURpRGRzeTZSV1FUdHdncDRJT19ObXRsNFlvUlRRbFJtMmNUb09ReDZFa2VMTTZnWUJOSER4eVZleWUxZHFGdDRxcG9XS2pQeGFqaExacElJdWJuODREakdzdEt6bERiSHhNRklDZktFSXFySVBnVXRvRFVDaVZYNVVzYjZUSmliQQ?oc=5",
+      "source": "Espabox",
+      "published": "2026-11-25T16:00:40+00:00",
+      "team": "Cardiff",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Sunderland vs Jagiellonia Bialystok: Pronósticos de Apuestas, Cuotas y Alineaciones 26/11/2026 - Oddschecker",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeXlsejhlV0I5TFV3cVRyRGcwTDVZZF9scGlOUDNLeVFMTXpGQ1BqYUpDX2VHMmljR3Nnc0JQTzh5QjdQWmthY3UxdlVfTDJmYTFXZG5oaXRpQU5PYnh4bVpIQkhIS3hrZm5ibDM1N3Rrd2NfOWNqeXVWM0dqam9SSWZlSHF5RlRsTmZyVEYxMHVRSkRXSkRfd09TR3p1ekRsMWVVTHppRDliWE9Oa3I2VTZrU2NDZWpaVXVlWm84ckFDSzc4bXc?oc=5",
+      "source": "Oddschecker",
+      "published": "2026-11-25T15:37:00+00:00",
+      "team": "Sunderland",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Convocatoria del Celta para recibir al Bournemouth - Celta",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOXzZGN2hZQWZfaWFDdEFvUEJxOFdUam9DaW9ibkVINHNodzE1bjZDY2VzXzkyLWtMeWdIN19DSmExUlNia2J0NlZLbE91aHFzRU5QSUM2bmxuWWFCZ3puajVIWlB6YXNhT3RTOThscXd6WG9CM0c2bkgzaFZwVl84anBraDc0cXg2WGRpTTNLUEp6anAtZUxv?oc=5",
+      "source": "Celta",
+      "published": "2026-11-25T11:09:38+00:00",
+      "team": "Bournemouth",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Cinco cambios de salida ante el Napoli - Manchester City: web oficial",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wWmxFOF9aLTlpdFFxRW1jX2NmdVN3UmZ6LUVTLW1PN1ZtZDkzSGMwTkZhQkFzeWUwTk5SamtsQ0dlMUM4dTdJOTJYZ0FDR2UyYVFfa3VId1pvV3Q0cHVGcEFXLW1ENU9FN2dwRkMwT1dJVkY3YWl1aVU4bHc?oc=5",
+      "source": "Manchester City: web oficial",
+      "published": "2026-11-25T00:54:42+00:00",
+      "team": "Napoli",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Brujas vs Liverpool: posibles alineaciones y bajas para la quinta fecha de la UEFA Champions League - 365Scores",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fM3FvQ3dLdS16aEFhWW9wSVUzUDM3YVlkeERjYm9tRDFHa1ZpUFJrVXBNOURWbXV3NVkxRWczcGo2NGdMcHl1NmRDelA3Vm1GcmVUYUNYLXJLMHdPQWNES3NtMVNMVE1kc0V6ai1sNndDMXZyeUJwT2plc2N5WHM?oc=5",
+      "source": "365Scores",
+      "published": "2026-11-25T00:45:00+00:00",
+      "team": "Liverpool",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Crystal Palace vs Real Sociedad: pronóstico, consejos y cuotas | Europa League - Eurosport",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNejdlZDdfaml2aUsyZmNMal8tV1F5blp5RjJYMjZ0S3o3aWcxWDdpbERjTlg2YTc4Wk4wZF9Zb3k0Q2ZWbVdwZnlPajFtVmYxWHBhcktzUms1M2JlRkdTNlVGWU54ekFLRk9acHFYanlZTk43OWpqU2xGRDkxMmpxUHFfUWItT3FRT0syaDBnUXNCV3pXd0dvUmpEMlVBYlJPRE5OREplRlpHVTE3NkVuNU5uVUlWRjVWX3h2VDdXVUxfWDN2ZC0xWnZB?oc=5",
+      "source": "Eurosport",
+      "published": "2026-11-25T00:42:38+00:00",
+      "team": "Crystal Palace",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "En Directo: FC Groningen - SC Heerenveen. Partido de la Eredivisie 2026-2027 | Fútbol en El Correo - El Correo",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTTFYc1BybGZHd01yNDE0dm00dDdwTzQwVmg1STNCUDQ5RFo1MEFwWW5NZlRqQ1Rsa3I4Ymtpd2dtbklTdDUyNjhSZFp1OUdlbzZkeG1LMTdnYVU3TkRTdEhzTzIxMXdOaElEUlg4ZTZQNHdDOG5tX0JWd0lqZHctTktGQl9VWHB3RFM4QzBBWG55WTU0aWNWTktZQnJSMkNXTUVKN1BmNnpSYnZiVGpUeUhiWk9TNTAtSmVDeGhNN2xFVHgwWm1j?oc=5",
+      "source": "El Correo",
+      "published": "2026-11-24T23:30:16+00:00",
+      "team": "Heerenveen",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "El Preston arrasa en Cardiff y sube del 24.º al 22.º puesto - OneFootball",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZHBVYVd1SngtS1JLV1V2REVNQlFoblg2ellHeC12dXJWRDdZQm05STMwSmhjWlZCczFhY3VzTmpnVmtfRlg4R28tU1ZjNFAtUHd1eHJCNGswTEVibTJJSlBqeW9HbVRDQVNVU08xS0pmdVVqdUdKcXY4TWtIS1FPN3V1M0dSdHdjLVBpbVpjdDVncnlZdE1RMnRmbVNSQkw1TGc?oc=5",
+      "source": "OneFootball",
+      "published": "2026-11-24T21:47:29+00:00",
+      "team": "Cardiff",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Manchester City vs Napoli: alineaciones confirmadas y suplentes por la Champions - 365Scores",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tb0k5YjlrWXZsZEo1THhOLVhleDMxcENMcXI1VFVlTG9Mek9KcDM1QkNEX1I3OWx2SWp3cDdzTGxudzgxQ0lBRnBxb0dlVl9UcXFEMFNZLVpWSEx5NnFWaVJ3NVdOYmRIZEhJdHFzazZIVlRKTkFjNE8zOFBfdw?oc=5",
+      "source": "365Scores",
+      "published": "2026-11-24T19:10:00+00:00",
+      "team": "Napoli",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Previa Feyenoord vs Porto | UEFA Champions League - Jornada 5 - https://fomoera.com/",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQW9wRW1leVRQRjdEeU44NEdMTlpBY29lcEhMbVBHQ2VkOGw4UjBENUF5cjJUMWFaWVN4UUxFN3VlMVpoQXNCWFJEQjZxOUIxUDg5UEUxZXV2T3FHUW1Yc3p1TVU4SHhmTUdEUEItNEVYYzNYLXFJR1FGT1dTNENOM3dIUjM?oc=5",
+      "source": "https://fomoera.com/",
+      "published": "2026-11-24T16:48:50+00:00",
+      "team": "Feyenoord",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Quitan tres puntos al Crystal Palace femenino por infringir la normativa de sustituciones - Cadena SER",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPejdObzE3RmIxVEhCTUt6YXdVTUlVWGdkakxRWkJwVFhoUGlsNUVQdk5rMmR5MlJjX3R0aVVWUTNIT09UVmwtNmtRMGF0Ym1vOFV6UGJ4SHB0b1VFWDY1Y0lGOHY3QnZ3ZjF4elNQcWtQZEgzWWRLaE9vdTRteGdHQzNtUHpIdXBtYjBPVS1rTS1hVkk0YklDYVFVSHltNU9FZUh5c2t1M0EtWlBQX2JJVnpjU21Xei1mZ2hoMjRucEd2SHRPQncyenpTY0dDX3RoOHpCaGxHZi1nU0XSAe8BQVVfeXFMTXFTaGl1b1NUc0xzYm0tQjVrRTBRWVpUT0hoanFqbGgtRDBkSzFTMGdFamFHWDAwT1pNdjNTdnAtQmRDaThDaGc5R05ZaUk3U1d2aGtORldDaVhkQnliRk1YMUtLRUJpNGItMWIxdXZSeFpUYlZFcTdqTDFzZXhLVmdKSFNWODZ2NGQ3QWpXcXJQcjBFQjlHMnA3TDM4LVRRb1I0M0wxQklyV1UtYWFtRjlpS3JJWVBZNHk2SFNvMHZ0aWRoM2g2MVE4OE9WRnlwSEV3SFE4TFN3Q2hVY0NuMXNWclFTM21UaUVkMjhjbmM?oc=5",
+      "source": "Cadena SER",
+      "published": "2026-11-24T15:40:56+00:00",
+      "team": "Crystal Palace",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Viñales es baja para Valencia y no podrá despedirse sobre la moto tras 16 años en el Mundial - Motorsport.com España",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPa1BwRVktdi1fOFBWT21EeHFJYXY5bGdEamRISWNySVhXdjZGWTlwTThPZGhaY2h6RkhqcU1QRWZOdk9NYkJqRTh2eVYwam5pSTA0d2lVUjdmM0ItRWZ3QjA5Uk5uLUlycFR3a3c4MTY3b1daOHF3M1R5b3dEMVV5LURHXzlYWGc5NGM3THNQa1B2bDBaZ2VYWGxpZDlSYXQtM2JrWFhn?oc=5",
+      "source": "Motorsport.com España",
+      "published": "2026-11-24T13:41:26+00:00",
+      "team": "Valencia",
+      "league": "LaLiga",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Cómo ver Manchester City vs Napoli en vivo: canales, streaming y horarios de la Champions League para España, México, Latinoamérica y USA - DAZN",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPVjktdThObVFmZlRxYk96c05zemEtVVFhUWFKb1g1b3JudHZSWDlhaVlmZVFCalhVa2xoaUtKYVZ4WXcyS3JnTVFzQlllanJ5YkVDVWk0a0ozLVBfWVlkVEJ5cE5KVkFNTHhjN3ZBc1hsZGFZRV9xTlltUGJULU1BTEpEYWZ2cXF5dTFHdXdUcGsxVTVybUJMWThfaVdaX0QtQTNPY0p0RUJPSnF6OFFFeENxdWJET2xNTFo0Y2pmTjJsYnQ3aUNaakppYmV4X2hZVkRjeGVLZUNjY09vOWM0bnRkaXd2WW1qai1abVN1enRPc1kzTTNxd3dvZ082RzdjTWJjdkY0N25HZw?oc=5",
+      "source": "DAZN",
+      "published": "2026-11-24T13:00:52+00:00",
+      "team": "Napoli",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "El codazo brutal sin sanción a Yasmin en el RCD Espanyol - Valencia CF de la Liga F - Superdeporte",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQN0NyNjNwODE5dWVndVJCdlFJWFM1T3RreFdKTjdzRWVZU1d6ZVdHV3lIZDlvNHlzMHRSYm00Z0U4NDk3VndJM1Z3Y3M0QnRXT2duaE9XMDNsT2ZmcWladHFmSFptZFBSQ2VnR083TVJaeFlDYlR1RzV4WFE0T0hzdGxOcWNYRnlSLW5UbGd2dDFaZkRhV3lFU2FnYWdJbVnSAaQBQVVfeXFMUDIwRmdxYUNCMmpLNkdVUmxqY0FBSkNhM1dkMzZmMkdzcDhjYjktckFHQlBoOHFrZEZGZk9zVFEzYXBQZlpwZG5DUm1DNF9SWGEwdmVnQ1JydzV0NENJa0xaUHVZTkRfdy12cWpXanRYZkFncmNYRXdjNWo2aTB5Y0R0REkwQWtVcElrSU0tVm1kS3lnRnBYTVNxTlkxQnpxRFFDNkE?oc=5",
+      "source": "Superdeporte",
+      "published": "2026-11-24T11:27:22+00:00",
+      "team": "Valencia",
+      "league": "LaLiga",
+      "category": "sancion",
+      "status": "unverified"
+    },
+    {
+      "title": "Middlesbrough-Swansea: líder y aspirante al play-off chocan en el Riverside - OneFootball",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUW5vcHJTUnZUR1dhR3RTOTFCVmpXZWVTWHZ0TTU0RjlTRHJHMWQ4UlZxREMyMWlKMFgyN2ptVVlKOXRGSGhKY0lXLUhTejN0V3M1TXJ0Xy1keTN3Q1NDQnQ3YTIwbnhyZnA0cEo1U2dHazJlRzJUN2Q5MTdXb0hMOTFfdHJXS2dscGJaS0lmRmFhNkFpRkFJYi00TG44YVdNUTd0cHo5dzJIelZ3ZVAzU1k1Y1hlWE9RSXpB?oc=5",
+      "source": "OneFootball",
+      "published": "2026-11-24T11:09:49+00:00",
+      "team": "Swansea",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Previa Brentford vs Everton: forma, H2H y los números que importan - Sofascore",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbGRkcEY4MmF4UWFYSi15cnNrRDZYNkNGUUpXdEJ2NzVCSUNuNFBjUm50d3dwcHIzUUVvQnBwSkgyQzZ6dkJQQUdoZG5uYzkxY1lyTmJkTXIxcDBzNy0tUTh1TTFfWGNuQmdKczY2WjFxQ2RPRGVqN1ZkcDEweWNYeUZ0QWF1M1NVSktrY1c4LVd0ZHpfMG02STVlRVhNQ00?oc=5",
+      "source": "Sofascore",
+      "published": "2026-11-24T08:21:11+00:00",
+      "team": "Everton",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "El Equipo de la Fecha de Alan Shearer para la Fecha 11 - Premier League",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBud3ZVa2Rra3MwQ1RyWmpkbV96dURQNWttN1Q3ZXEwSE5XQ1BkVkhNMHBSNFVfelBCVExnWVB1VXU4SlR1ZTd0SjZRanBNNHVTRXQ4WExsNHM?oc=5",
+      "source": "Premier League",
+      "published": "2026-11-24T08:00:00+00:00",
+      "team": "Hull City",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Evanilson, goleador y asistidor en un Bournemouth que sueña - Premier League",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQ3g5NEI4Mmd2bGh1U2VIeGM0WHRWM0hoRklTcHJBTDc4LVZCTWpQZExpdDF2TG1DWVdhZzYyWWVYZGJKQjRxazlfVzJFYkVMMmhxZzRpd3RrVjdfQktWMmN6SkRLSEJOQjdKWWpxT05aQnc0dl9JVE91R0J2d29ZcEFzdF9iM2RLa0ZzVl9JMWJnYlExLWlxY1BJd0NUc2dvYzJzTm50MA?oc=5",
+      "source": "Premier League",
+      "published": "2026-11-24T06:00:47+00:00",
+      "team": "Bournemouth",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Brentford - Everton, en directo | Premier League - Mundo Deportivo",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTzhYcm1wTTBLQzVaY2E1VnRvaUN1VktoVkxPUzJxbVUxcVVsSlpjWV9oSVUzNW1WM0ZWbzNCNFA5SHMybzRVdzN6dFp1TEYweVVDckx3bGc5T2VXYlV4TmZIakxWdHBINXAtUDBxMlVXXzJXTGhfNTBPemFvTXQxZEV4VUpSZFpfSHg0TUVtZVI0RElQZGx3VlRtVzZmdkllSVFjSkVVeTB6VXZXT1NUbmhidUtfY3BDd0HSAccBQVVfeXFMT2NEQUp4Q2NhZGZ3OEdvT0g2RGN1SnhsSFdXbExJakJTbmpGZ0JRaFltLWgtVDZ4NXREYXVEM2tsWlZ5ZzFsc3FCbG15eTAtWWVOdjZ2SzhJOXZ4RHhKcGVrWDhUcGtTMWxtcmZFTmoxYWpRbFpSNlI0Q3VUVUFDT1gtN1QtM1luZnVIQnZyUjBFSHBzclVTNUliN0U1YXlFYXZXQUhVM3lXLVJleVRYV3dRamducC04SzhwY0o1R1BIVm1LRzk3RQ?oc=5",
+      "source": "Mundo Deportivo",
+      "published": "2026-11-24T02:53:37+00:00",
+      "team": "Everton",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Monza - Fiorentina, en directo | Serie A - Mundo Deportivo",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZDZnNjhmd3NpMUc2dEYzZnlTWWNQc1JISnYybWpjLU1WYmJpbktaT3BldDBNWVFDUWxmOVVEY0pmb0tMcm9ySXhmV3M2a3pRQlhCa2twaTJ4N0I2LUFERkprUlY2LTBab0RicUJETC1feFpVdU1IVmRRMGNBQ0VNekZKakxZdWgwZElua0VjM2NiZ240aEYzVDFZUTlzb2U1MV9n0gGwAUFVX3lxTE1xeXRTSllreUU2eDU4QUdhUUdiTTdPMjd2MXo5VFlKMU45OHp1NzcwekF5eGtYSmx3ajBtdWxQQlI0U01mdXowMEJrZHBhaHNpUTZJcW53cmtpbXhDTHRiZEQxalFZS0lYNXBTNzYxV25lRFM1dVRIQVNJUzV5SmhkYzJNUTBSMUtvdVZZY3VyTUQ4Qk02MHYwV3VISGRtUjBpT2tpLXhqMzMtX0pqemhH?oc=5",
+      "source": "Mundo Deportivo",
+      "published": "2026-11-24T00:35:14+00:00",
+      "team": "Fiorentina",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Feyenoord-Porto: cinco bajas en el Feyenoord y tres en el Porto - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVmtFb1daYl9rdjRJZktFdHhjeFRwLXlqVFBWQXM5TmF0cFpGMUVpcDRYY0RianVBaFAxVUhhYXgzNXFqRzRQWEQwenlQOXg1TjViWWszSDVNZHFMaUhtR1U3VlpwY1E3ZVExSzFHSU1XS3A5TXU4Snd1UVE1Ui1QaWNRMmx2R1piOVFYMUFKWDlGRE5uVkxnM0VWS2h2cnRNSzdtLVlyNjM?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-23T22:31:35+00:00",
+      "team": "Feyenoord",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Middlesbrough-Swansea: el líder recibe al Swansea con tres bajas - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcWFqclZfczA3TEtSMGZnRHNXUHZ5QnhFXzRkTzVLcTM5blRyUUpFTTZxdkpXRkFTM0RxZDV4RzFBdi1JeTJYTnl3Z2V5N1JiVkFlcktaNkgxM1R2VU5ick1xZGFuUE1tNTF0Z2J3WV92Wlkydk10OGwzY093OXNyVG1VTUstTXB4TGdleUJoNXBwcVNrVG8zRDhId3ZDMTNUaGVZY2dPY0U?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-23T21:55:15+00:00",
+      "team": "Swansea",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Cardiff-Preston: el Preston llega con cinco bajas por lesión - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ3ZVb1g3RkJJRXhvME1TOHRDcWdSUDhWSzI3UEQxWDhnd0JyMFNsbHAwMzlhdUxldUxCMXFJMDFtOE16cjFjZFdKM0w4REpuOTZ1cHVtRUtxUGdVY1ZPYk5DUDA1QlRrUXMxLWZRSFVoc2JPanVoZU1GTTVJODFyT0FNLXZKZkhKYWJVcEFJTjZ2Sk5fSVpSNU9hckJQQjViWElMSWJLbw?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-23T21:54:10+00:00",
+      "team": "Cardiff",
+      "league": "Championship",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Otra baja muy importante para el Maraton Valencia - Levante-EMV",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU0JUZ3RaR0pmZlhFQ2pPRVlPWE1IdTlOTmpsZkZZdXotdE1fU0hQM29NbEJmQ19TcmVyczVKSkc3Z09UeWFmMnBENTV3QTBHZkR0QXdEMEtVUTJhbV9qXzFHaGZrZlhQZWhCZVBIdHZ4cy1STGpYdVNSQlFEcl92SHpTeUZWWC1vSWl0bUJvZmliallFbU4tSV9aRdIBoAFBVV95cUxPa2NhMTlBYkVCb2tuV3o2WS1waGZuWmZUZzl1R2tQa09uaGRTbWZQc3B2RkI5MDBLVk9KR1loWGhIM0NRWkFaaWRENnU4LUJVYXFoQTJFNTRTa0FRQkZqZ0RqdDJiWElrdS1NSjViMXU5ekRVNDgyQm90UG9xaThNQzhGbGREVDZRUmdNS2J6R0xwTXhLUzhNdVBRZTBzdUE0?oc=5",
+      "source": "Levante-EMV",
+      "published": "2026-11-23T18:39:21+00:00",
+      "team": "Valencia",
+      "league": "LaLiga",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Parte médico de Rockson Yeboah - Osasuna",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE52aVFkQUV1Z1l5b1FCdDgyWU0xOElZdFQ1eDhhR2dscC1ldXdVUEM1a2c5aUpqRFpRZVMzMnZmSnFsYVRucVoxNDZvQmg3TWROS0pQNzN3?oc=5",
+      "source": "Osasuna",
+      "published": "2026-11-23T18:18:51+00:00",
+      "team": "Osasuna",
+      "league": "LaLiga",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Deontay Wilder ya tiene rival para acompañar a Fury y Joshua - MARCA",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNnZ2UUNBa25DUEtkdHA3ZHQ5eV9Yc2lZcGZFRVBWekFjWWh6MGFfX2JKUXpfbFR3Y3NtaENGMWxCQUtZZ19DQVl4Z2hzZ2xFVzRaWU03bExWaGZZV1MySTFSVkVORlZWSHRyWG5XTUU5ZzZUQkdPVnNjSEFRa3JwSEliajRValQ1ajdyWjZwNNIBjwFBVV95cUxOY2NDLXFQTG44ZWhqc2F3N3FfY1podmo0ZWZTaU5TNDktdjZrZjdTYkhTWHVVUllydUJYWGRNbmRaR0w3UzI1QzhYcDlwbXBnSTc3ZkkzVUg2UTBpalhhQXItZWI1S25zN1RyVGpXN0YwQVdFVi1HWHVRQmJpd2lrMkY0aEwzOGc3RXF6R3NhNA?oc=5",
+      "source": "MARCA",
+      "published": "2026-11-23T17:26:16+00:00",
+      "team": "Cardiff",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Alineación probable del Feyenoord: ¿estará Hadj Moussa listo a tiempo? - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZm05a2NKVUp5dklTaXd0S0E5SzRwR2VNY2Y2V1NsVWJycHpIR1lBSDlpTndISF8xOGdBZk53bnQzeWZ0aHFaOWFBTDJ2dnVkU1hmVUVQY3dDREJPQkxGMk4wOS1jTFVqZ1BsYVdUdVhZbXJUUmFnWkRzSHp5aVQ0M0RQaWNVd2hfelFSLW04eVg4c0s2WXlaaHZPUHdBRHlScGU1TXFMczlUVGx1MjNyTUExSE1reEtuS3hvTQ?oc=5",
+      "source": "Goal.com",
+      "published": "2026-11-23T16:00:00+00:00",
+      "team": "Feyenoord",
+      "league": "Eredivisie",
+      "category": "alineacion",
+      "status": "unverified"
+    },
+    {
+      "title": "David Raya no operará: Arteta ve su lesión de hombro menos grave - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObW43aUpUUG53VTE4VjViQlNjS3FwVnRXckJjOE9WRnFTSEoxUmJwWkdnT3B5VnpjcEttOEdrME5FSW5TaENPdWFQZlBaUzJ1Rlk2MXZuLUJiaEQ5Q0N1S3d1NzZ2MkVicmlpT0dZb04zTnNGRHc0VmFxdW5Md1cwVTF3dlZzR1RxM1VLWGNEUDN2eFphVFk1SzVSZjdJRmhEYTZNZGVULXg?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-23T15:13:18+00:00",
+      "team": "Newcastle",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "David Raya, lesionado ante el Newcastle, es baja ante el Dortmund - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaldsTFBuNUNIZXFUaHlJNWVTamFENW5GQ1RuTklwVmxsQ3g2VGN3Z3VNRWlZeXZVbTU0ZXpHeElOVVBPRGxPMG5ONGY0QnNUZWhEVWFOMGx2eUJTWGtJYjE1djZkc3dlRTFLN3pDVmozLWs2RXJhakNBdEtzbWZfYXlfWWtPTi1PQm1UWjIyZEZlODZDQ3NSc2JPQQ?oc=5",
+      "source": "Yahoo",
+      "published": "2026-11-23T14:05:12+00:00",
+      "team": "Newcastle",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Monza - Fiorentina - Pronóstico, dónde ver, horario y alineaciones 23-11-2026 - OneFootball",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaDNzcGE1NzZyZ09JOXg4cEpwTnYtYzZmRG1QcFpSZVhaYVZ6VVhYNTVveXhuazlkS0JtLUZMWDlrRTlsUUxSVmpQOGJkU1gxUUhzdEZud29GN2NsWEZ0QnJsYVN2UTB6UE9CQTEyU2lVc1JCZUYwdWMteWdSNWZuWEItcWo?oc=5",
+      "source": "OneFootball",
+      "published": "2026-11-23T13:42:22+00:00",
+      "team": "Fiorentina",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Gravísima lesión de Lorenzo Colombo: se ha lesionado el ligamento cruzado, últimas noticias y tiempo de recuperación - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTHVYb0tvc3Z3R2NwMm1saGpTdzF4T3R1YTJ0aXpqb2JOcjQ2RS1Ha3AtTGVEMDE1ODdHQlR5YUZwMmdjM0xkc09JVW1WVThEbmQ1UG1zdmdvVmFBQTluVVZtelhTS0tfUlA5Y1M1V2pPUGdkbzVGaXhMSWdGekd5Z0xXUXhUbmlXeWRKbzVyS0J4bXl6RnBHMG5kSXZGQQ?oc=5",
+      "source": "Yahoo",
+      "published": "2026-11-23T13:04:44+00:00",
+      "team": "Sassuolo",
+      "league": "Serie A",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Antonio Vergara, lesión grave en el muslo: no volverá hasta 2027 - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSHZENVNnQ3ZZOUVtYjJuaV81UGlFa3BfdVVoNENSc0ZLeUVScFFVamh6VUZ2YmRhVFVwZnpEQkhPSzhNTG1wRUFhdGQyRkdQWkhjaHpQUkN5ZUgxRjdScE9IcFpMYjRlUGIya3F4SUk4dUlwREhZSnZ5TDhKZ1I4NnZDbXZhOTctMFRyMmhMZlFnTXY0Q0lnZmc2RWV3VF9ESmc4cmdjS0E?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-23T12:27:09+00:00",
+      "team": "Napoli",
+      "league": "Serie A",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Tottenham Hotspur - Ipswich Town, en directo | Premier League - Mundo Deportivo",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZ19LMjY4LTI3eDNiOXEwZHM4empWRExmdXdXWUYtWlpnbkdzeDNGS2xiZkRBN25UZnVaWVVrcURVMXl5emNZT0NxMW5UVmQ5d1VHSlM3N3pxRXVpaERET0lQcXU4M1VVSHNFTWtrcWdLUEx3MC1zSmJFNDlSc3FlWW4zVXNDZF82bzhYU3pxOWJFenZncjVZbHQ1Y0o3T3U3dUdPcjhCV01IeFg0d180TmJtX0M0UlBfbEZUYTduOVNHeEFBdkwwXzQ0QdIB2AFBVV95cUxQdHhnXzlJbUJpTjN4UUV0MWFuc2dOWFdXSVZYTWdLMXZFNHNVclpWTnpCZ3k1cDR5eHVrVDVGTmJ1dkFPNkhoZS1QQ0g3SUlwU1ZVYnNtUkVCTTNna0ZpSnBaZXNpX3Jzd1pfMXhYMUVlQ0R3ZFAxQ1VaZ21Cekk4VVhmbGdEYWxjaXdWLUcyaUUtb1VrU1AyXzNUN3BydU9ubG1lLTBKQVE2Y2UySW5oS1ZDcnZNWm9Eb3J0eDJockJ3NEd3dDNyS0xtT0V4Vjg5NnVUbnJLdkI?oc=5",
+      "source": "Mundo Deportivo",
+      "published": "2026-11-23T10:33:51+00:00",
+      "team": "Tottenham",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "La Juventus teme lo peor por la lesión de Adzic: hoy se somete a pruebas médicas - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOOWw4T2pDTG9IbHc0T2FfTWdrTVVtTTJoVGZ5Wm1ScVBvaG5UOXNJR0JlNXBfdUlLcmFOWFRuaVk0a3p3TjlLcTAyTG8zT2dCMlF2ZEFVLVRYM3pzQk5HVjV0SnNsYmxuRTJValBneWlhQ2pZdy15UzZDTTRkQ1NETlZWRDVleGNsYmRxYWc0TktwNDNhOUFzTE9uZWx1SWVlT3JvbHQ5bkVjeUxLTS1vZDhQYVl5TjltRjI2enEwT09PNk1JTGZkd2NYQlU?oc=5",
+      "source": "Goal.com",
+      "published": "2026-11-23T10:16:51+00:00",
+      "team": "Sassuolo",
+      "league": "Serie A",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Monza vs Fiorentina: alineaciones, estadísticas, horario y dónde ver - bet365 - Apuestas deportivas en la red",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWGRJT2tvZUxYd0lnN2VYWWxEcXVjQTdic01DZGxZd1g0QmVZeDF6R0xVUlQ0VHJGbWNHVHRFRGlCU0lHbGNnLXZNcXVXeUhETlU0dDZtUXFGdVA1TjR6LVlDZm8ybnpfOUlmcnFSQWZvYldveHZGaExrbkFsX0YtYVJubGZYaWR1VFhCZU9WZXNTd3NWN2h4SGM1QzhrSGhKdm5qejMycjJDU3dCZEVvb3Fwb3h6WThQVWlreg?oc=5",
+      "source": "bet365 - Apuestas deportivas en la red",
+      "published": "2026-11-23T10:14:55+00:00",
+      "team": "Fiorentina",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Yoel Lago, que se perderá el partido ante el Villarreal por sanción, primera certeza ante el Bournemouth - Metropolitano.gal",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNaHZjOHdPNWE5V0JzNVdVZHdDWTdhdXpCdXhtaVh5UlBfMndZWlFmR1dSTVdGM2tHWENWTDBHMGw5elJYbno4QVVSMDdGNE9qd2hTTFNoZm9sZDFlcUlWRUNROGRlSW5nSGo4bHNjSm9pQnpEa2ZNOW9BcDNIN3NtV2hBTnd3d2ZCTGc3bTNqLUp6ZzMyc2NUb3hWSzZYSU9GNnJQTF9qM3BhWkdadkQzclNyMS1iTVgxZkZRc25xVUtVQXBxZXBoT2JOdm9Tc0NrdUHSAdcBQVVfeXFMUFJLemlMbHZDRnNROEpJY2ZtbGg5UVc2djhxZU1PeEp0Vkoyb2ZLSGpOUVVGWllyQWFJSUlVbEg3OGZjNmNBSGsyTmktZmM3TWZ0V3BENzFRaUhmUmpYaXR6dUdEX3ZmMWFXb2M1Nzd0QTVVeUJZUXdWUUVTaVdfakxnY29mbThSSHV5dXdZSEo3ZkNQNFVwUl9leVYyc1RwcjlsV29WenZDbHBOX2lxc3dxOGRjaVc2U3J0c1JTOWZESEkxREtCTi1vdHowMzB6Wjdjb2pKZkE?oc=5",
+      "source": "Metropolitano.gal",
+      "published": "2026-11-23T10:03:41+00:00",
+      "team": "Bournemouth",
+      "league": "Premier",
+      "category": "sancion",
+      "status": "unverified"
+    },
+    {
+      "title": "La posible alineación titular del Manchester City para enfrentar al Napoli - Sports Illustrated",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVGNnLW5IYnViNVNkYkFZMlhiaWdjQmdlSk03R050WVdPdHJURk5DeWF4RVlqWWxDeGNZRmtvZmttVklrSmRaRVFjM1dnMnNON0VLeTE4TTNLcjJJTHM0ZkVXcklTa0J2S0xicnAtTVZJbUVLaEpVaDFpQzFrd0RLN3FjOEFRQXh4OU9NQmlXN2s2bDN2eFg4SVZEZG9ZeGdxVmFOMDFrXzlwWmNqcGNN?oc=5",
+      "source": "Sports Illustrated",
+      "published": "2026-11-23T09:23:29+00:00",
+      "team": "Napoli",
+      "league": "Serie A",
+      "category": "alineacion",
+      "status": "unverified"
+    },
+    {
+      "title": "Resumen del partido FC Groningen - Heerenveen - YSscores",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE53R3REcTZHVTFjTzcwemJzZ0ZodHBMZEQzcjJwd09lamotR1F1RC1iX2tvQ3lyN3VzVGFJbGlQRVRUNVRSa0xEaUo0TGhFRnBhN1E?oc=5",
+      "source": "YSscores",
+      "published": "2026-11-23T08:14:46+00:00",
+      "team": "Heerenveen",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "En Directo: AFC Ajax - NEC. Partido de la Eredivisie 2026-2027 | Fútbol en El Correo - El Correo",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdmFrRUtKNlRRSURyb21DazRURUtIVkRNSjNqak5NcE5UMmtncVFrVzlNZXBFaG9rRW11REVWdE5MZFhWTFVVdlpiblNsRW43S01FLTNqVERHdUlxcGZIMlVxMm1RVUItWEotLWFYNEd3d0tuN3lCX2RYN3Fxc3RRUUxaaWpBbGd0b29PSGY3MmMxbm93OFM5MEE1S3NIUXZGR1JpcGVaaFl4Qld4MHlzV2I4bEhqbWliN1F5eV93N1o5UGtldEJMWmQ0ZFdyZ3NJ?oc=5",
+      "source": "El Correo",
+      "published": "2026-11-23T02:53:37+00:00",
+      "team": "Ajax",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Feyenoord - Oporto de Champions League 2026/2027: resultado, resumen y goles - Cadena SER",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRDl6NUZJZzZXSzhwY0RBcTNyZ1d6d2VaQ3RmVFlKVjJacW9fd2Z1aW5vaXhPdk10X0Q5SDU2TkZid19ST29XaG4tMF9jMWd4cjM1OS1FTmpyUC0wUnluQ294RlFZZ0ZQaGlOYVpUWkRTN0JpSTZhQmRQODNnd1VCNVJvV1NGM2RQbTkxaXlsV0xhVnk2TzlHdWFFdzE?oc=5",
+      "source": "Cadena SER",
+      "published": "2026-11-23T01:00:37+00:00",
+      "team": "Feyenoord",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Monza-Fiorentina: el Monza llega con dos bajas y una duda - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPUUdCX2xPYzZhRTF0OGlzSkNENFBGUFFUX3pCbjRPa09oVEhQZ2xlcHV1TTdUeUJjSC1iQ1FEWkl4dzJxZEt6LTljYnEzdEhvOHI1NEZZclFrQXUxZUVsNGNGVUI3TC03d2h5U3E2dGNSZm1jRWhQTEtkMi1CZmJ6eVJIZ1cxQmZVaS1IZkJQd3Ixek1ZdjNUUkRKaHF6U2RDZERj?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-11-22T21:54:13+00:00",
+      "team": "Fiorentina",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Hull City - Brighton and Hove Albion, en directo | Premier League - Mundo Deportivo",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRENVNy1DX3BfeXVaY2ljWHYtdVJ1ajNBZzBzT0Fwb0VDMDhLOUI1VTlVUFRPM2lKeTh3UmNMamFMRFlOYXN4WEZVS1FEODdlNkMzRWRZS3FXaGlMT0JuOU9tOGhaQXQ4WEg3MTgzbGZ3Uk5CVmZnWFhxeFJKc0YyZW15a1J6R3lzaGNyYmRTQVhxdU5xVDh4YXFQMHZ3dmU4anZhZUpKM0dSOGxzd2dJOU9pSVBUb3cydFFTaTQ4eTRSUy1iOFo1UFBMa0RseEdF0gHeAUFVX3lxTE5sbjlPdFl0T0Q1dEtBT2cxLUp2MTIwRWI4TnV3Q2ZFaWFQRWxGeHZtalFFMWhLWXVZUUxPcGEtMHhPeWQtX2lnMWxzN2JjQ2dkRFZOajAxZVdmWnNpVzJTU3E0UEFDczZmS0hGTGNWaEZWQVVxR09VVzg4SmNqXzBtdElwYkVHZ0FxbjBtNzdOa0pzOXRpczRRbkF6WUJua1hjR0hJRHFSbzZHSGZGcjB4MFlMWllHZ0NmYTRSekkxV3F1SUZ0WVZ1LWthVDhxQVh4MTJxMmRlVkllX21pUQ?oc=5",
+      "source": "Mundo Deportivo",
+      "published": "2026-11-22T19:22:15+00:00",
+      "team": "Hull City",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Wim Kieft disfruta con el destacado del Ajax: «Empieza a ser una revelación» - Yahoo",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcGNzS2t4b05ZOVR4SzVkQU5SdEZxOUR6ajZqRWluYlpjQlBPQkVWSjYwY0c0S0NpQmo3RjZCMUthMDlfdlB5VjIycTlEOWVqTHU2WXZ3MFBXWmJBUWhDd2J0Y0M4cUhMVHdrUmkzOGJEZXcwYTZFdW1sdDBBQjI4QU94ZnRJN1R0N2RNcy1WOG53MmNi?oc=5",
+      "source": "Yahoo",
+      "published": "2026-11-22T18:31:06+00:00",
+      "team": "Ajax",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Udinese, Davis vuelve a caer lesionado. Zanetti: «Es una recaída» - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQM2FZSFlxeTd4c1gyV3AxNW1CaHZXb1EtWmVld1BWekEzcUQxR1dNaDEzVW1CZHQ4a3MtTUtqVDdncDZUdnFHU2QtYXRhRk5QU1ZDSXFBX1lvY2JfRkRGZV8weTZneWxGdEd5MWppa3E5RkJCUmtsajM3Rjh0T09IMV8yVFBSdXNDZDAwQWFISk5OWDB6WnYwVmctRU1PeElUR1ZkMXNpMEctZFkzT2lkZTlLSQ?oc=5",
+      "source": "Goal.com",
+      "published": "2026-11-22T18:10:01+00:00",
+      "team": "Udinese",
+      "league": "Serie A",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Sassuolo 0-2 Genoa: Doble de Osmajić y Bijlow imperial en portería - Sofascore",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdEZLa3c3T21IaUxuVXRJYm81dGg3QVRJS0xoWlFfSnptbk15OWNnTTJvWGRzQmZuQm4tRjVzTlByRVcxWWtXdjdHdV9DUDRBdzdpM1lrOW5MdXNoTy0tSkJrY3RuMmZlQ0NhN3RpZnh5TkQ2UFVDdkM4d3J4X3MtQkFra01Icl9xSkplZFJBbjRMNU5HamNpUlZhNEVra2x3ekdF?oc=5",
+      "source": "Sofascore",
+      "published": "2026-11-22T16:21:55+00:00",
+      "team": "Sassuolo",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Alineaciones confirmadas de Osasuna y Málaga en la jornada 13 de LALIGA EA Sports - El Desmarque",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPMEU3dTNzTUY5dEEwcHpvYWMtMW5ZUkkyZVVLYm1kcW1kRndZZXFwUm83Sm82am1LbXVxX09HdkY4c0dzNk92Qk5JMnNUUFJnY3pOd1h2U2dlUFlsd0g1WFdDWncxTXRoVjlFTERvbDNTTE1fLUtmWVRzTVNJb3BBNFdXY052YjM0VHdwQURWOW1NdWV1OHpnRkVHSkJjcllsZmpCYm1teUdnYkRVUTY5cVBLd3Nrd0JrdVJXYnJWdkM4YTlZN3dPZkp6WHgyT3piNzVqZUNTV0pOVDNETU1F?oc=5",
+      "source": "El Desmarque",
+      "published": "2026-11-22T16:14:51+00:00",
+      "team": "Osasuna",
+      "league": "LaLiga",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Brentford vs Everton: Pronósticos de Apuestas, Cuotas y Alineaciones 23/11/2026 - Oddschecker",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNamlpcDZNLXdxbDVnYUczNUtyeXJlb0o0bE5kYkxUQk13Z1NqQkp0Q3VMSnR5bjFtRWg3TTdfTThUWXowV25aMl92SFQ2Ym52NDd3UGtYeTRvYm9xTXVmNjg3RUVqZU1TYlJPTWxxSEFBUThpWHJRWVh4eHlRRHNrS0JhTUROU1J2T2w2QWI4elZ6WjRPTFdUbXFFbkRhOUxnQnZTV0hXSElybWY5aVphcFBR?oc=5",
+      "source": "Oddschecker",
+      "published": "2026-11-22T15:31:00+00:00",
+      "team": "Everton",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "EN VIVO: Con un empate 0-0 se jeuga el segundo tiempo entre Hull City y Brighton and Hove - DSports",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTGpuTEllQkJrTmx2cXd2MldQazU0WjlIWWt1X1YxYnlxVWtFMkpzUGpTeDRKY2hraTBUTUc2bzdsX0lrTTZybTdOeW9fSF9pazZyUlZ4SHgwdnhmMHhMN2Y5dFlCYm9yUTRabWZoakt6N1lNbkpDckRGckZNN2lYV0dkMXlvZVhlLUhDdnhFV1ZpM3BaNk51anBHbnY2U2dCT0hxWXNwREZDUkxKT0tjRTlCME9vV25KNUxxU09lbmtReXFmWlQ4S0lkSVNwaGs2ZG9wNzRIaExlTndR0gHiAUFVX3lxTFBMOEtxV3QzMzFyVmhpRG1KZXhXbWdTeEhRYU5seERzT1JBeU9vbWZFWXpOZXB5WGVlRmlCbHE2N0I5ajh1MW00d3hrclJTdEhFSTR4Z1JlXzBGSDVZaFVEMzBzQ3hPQW1WMmRvUXZUQmM3VjVIdmNmNkEwN1J2bVRzcGlaR2g4M3ZHVjlwY2NheS1HdzAwOF9jbFAxQTZkVVBDTG5VQW9WQkJrQkFOam5kRWJpNlVxMkRUUlZPREk2RWxLekkxYnpabTNiYml5ZDFQVWhDMGdqSEZQenFaQjlMS1E?oc=5",
+      "source": "DSports",
+      "published": "2026-11-22T15:30:33+00:00",
+      "team": "Hull City",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Monza vs Fiorentina: Pronósticos de Apuestas, Cuotas y Alineaciones 23/11/2026 - Oddschecker",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbmxHa2FEalpYTGRFSUlDLXFKdXdLNnhUUFZfU0plaDJ4RWVLSURqNXRvOHVmczVoRXNsLVFhZl9DemJjQU9MM3ZydnF1MXdZZlctTFFQSDljQ0pWcWl0TFNUTkJyendyeVNLRHVPb1FpVUpkVVBibXhieTZUZno3WHlJdk8wRUIwaVRlbi1KbkF6Y295VTRWQmJ3YUNMZXNiMHZBc0tqVnFqbW00cGlGTg?oc=5",
+      "source": "Oddschecker",
+      "published": "2026-11-22T15:30:00+00:00",
+      "team": "Fiorentina",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "«No parecía realmente significativo»: un comentarista de Sky Sports pide disculpas a David Raya tras acusarlo de fingir una lesión en el empate del Arsenal ante el Newcastle - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQWTBKLXRJa1pmUHhsR1l4dDJjVEtkX294UlRROEEwQll5a2YzLVhwNm9VTlJXaTZPNUZkTDd3MkNmVUlGaTVnMl9Zcm9XMUxEVzRYcHVvUy1HLXlvUnM3VG9EMkJOYWN4azFZc2pwcnpncUFGTVFXU0VnRnRTbTduUmFiYm02T0p2VUU0Q2oxQ01DaFFBbXExWHAwRldQVTFJQl9CZXhLNmljSVFMT3BvbWhsN0F1dmNkMlZ0X3JETllfVEw1QmdGNk1DenB4V0JYMHAwSGVFY3ZmUWRPMjdfdnpjb0N0RlppamlIcVNxcTlISzlqZjd3dGJ1eXlYN1pvSzBQeXZrZFNTMndCNGs3Q2pxUWRRdWtfTVNJUTlQYV9JV2U4eDBKclNTcm93OFZWdEhEZk5FZ3h3aDV3MXZiVE9nT3o1dw?oc=5",
+      "source": "Goal.com",
+      "published": "2026-11-22T14:27:10+00:00",
+      "team": "Newcastle",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Ajax vs ADO Den Haag - marcador en vivo, alineaciones previstas y estadísticas H2H - FotMob",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ldVE0Wm02NF9XbnB3Mnl4cmhyM1ZxY1hKd282T1lqdFdpd3A2MFh1NF9RbUpoMDJNWlVTLVBoUWgxWHlBTWZ6RTRKc29ITDJyeXdJblptOHR4eXNhWWF1bWtuOWZlWlI1QU90Wnln?oc=5",
+      "source": "FotMob",
+      "published": "2026-11-22T13:30:00+00:00",
+      "team": "Den Haag",
+      "league": "Eredivisie",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Alineaciones confirmadas para el Osasuna - Malaga CF - La Opinión de Málaga",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaUtYdElHN2hxS0Z0Q0F6NnRETEExUTlqUVRGM1liZmdpV04xOEpIcGJtV2JWOTlTT1pmZ1U0Z051UHczY3ROa3h6V25ONEZON3UzTE1aVHpnODJxUUdrMGpfeDc3TTFudGk5M3ZtNzg1Mm1BUFdSalkzVWlnT2pJYVhib1FIbnl6SDdpTERnbkhzYUlBSHppSWlkbkZURkFwTzIyb0EteW1sdXNGUnZv0gG0AUFVX3lxTFBIZTQzbUFiMS0yZXpjUzZRYnl1cVN0ZTZfYWJOa1BhekJFbXN4czZDc2NPN2w5ZjY0VlY2LUpZZ3lCNW1ORmRtX0ZZYzVWZUNDUEMzQUZMUmp2MlB0dDlNMUJQaERTZWYxUWJIZHBqZVhnVktWUlJJS1ZKSmFLOC1ha2FLd0ZsVEJ3NDBUakVoX1ZmVEtCbmFRQ3NEaXh2Qm5CUjhFU1kzTTA2dE9tMzZaUm14bA?oc=5",
+      "source": "La Opinión de Málaga",
+      "published": "2026-11-22T09:49:10+00:00",
+      "team": "Osasuna",
+      "league": "LaLiga",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Posible alineación del Ajax: Míchel toma una decisión sobre Julian Brandt - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVlBNOFFoN1UwWTBqNTFnbGhndnVUUUtlWV9sZDdJbDRuOEFsQW9SYjRuY0dGRWJZNnhWeHRtcHZ5V1dlLTNnYkZTTm9BQXdqaER2Sk9RUTAyYlIxeEZTdnFxc0NtQ05KelFkekgwTnJBRl9DTHpqWl9GeW5hRUUyRkJvYlR3S2g2cWdGcm85MGJ3cXZzSk43RGtWZEJGT0hCYUJheTVqbUJIZWFLMnJPQmJONlQ0T2R0cFVZRmMyd19DNVk?oc=5",
+      "source": "Goal.com",
+      "published": "2026-11-22T09:30:00+00:00",
+      "team": "Den Haag",
+      "league": "Eredivisie",
+      "category": "alineacion",
+      "status": "unverified"
+    },
+    {
+      "title": "Arsenal pierde a Raya por lesión en empate en Newcastle antes de dura racha de partidos - Hartford Courant",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdWppa1NncnRVS1NnS0pIX2dQcUxPSDVKbUNlZ3B2OWx6RDdKTElyYjBzNnU3dl9WUlEzUkZVM0RrbWt1Ym5DRi01S2JWb0pjby1jRm1fTmFHbUVwQlVxRGViQkRxclluZTlOd2hLd0RpTnV5cXFycVNEMXVTaGpsbzV1VDl1YnBBcnFRR1p2dG5RZ2dVVkd4aDZEWlIzUEF0MHNLN21MWHpfdFBqeWk1UHZ5VXRqZUZiWHdEOVAyTQ?oc=5",
+      "source": "Hartford Courant",
+      "published": "2026-11-22T07:30:25+00:00",
+      "team": "Newcastle",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Serie A 2026-2027: calendario, horario y partidos de la Jornada 12 - La Vanguardia",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbkJPTHpKUE1mOGFvWE1jY3FucHlvalBYeVFUaE12THAwM0pmck5DSW9fLWF1SHI0MmkwWm4tb2syckdaZUpmNGZEZVVQSGlJN2E3bnB4cklwUThQbkVYNGhjV05PWjJqdGtzZVJ3YjRwajZWUnFWMVZvbms2OW1iZGpiTTg0aFdQa1lRWHliR1FiRmtGTmZ1LXpVUjlKU053cGRsTkFYUTlmcUxEMm90SVN6Ul9Ub1A0SGlld1kxd3ZSQdIBxwFBVV95cUxOeXdmcWxfV3Z0dnoxbENBeGZsZTNiakRHYWVlMDFlUmdBdTZWUnJGc2lRb3h3M3JKZXNieUNNSDBtUWZMYnc0THVzX1kybUdPVVR4czU0NzRJeEdPZzBURVcza05iWTJBSU8ya2xiRzBCbWdKSnFPZDlnVk9QenhsRFFiYjBVQjBfd0o5OFF4NTZVYmV0eXVJd0tTUVpFcTZxWkVqT3NZODllOENfcGw5ZTJveVBKMFI5UHZ4OUJCWjhLT2w3OTln?oc=5",
+      "source": "La Vanguardia",
+      "published": "2026-11-22T06:30:00+00:00",
+      "team": "Udinese",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Madueke evita la derrota del Arsenal en Saint James' Park y lesión de David Raya - Mundo Deportivo",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeXBrbkpidmdkMXZEdVcwZ3o0ZlNwREJtSTJBdWZpa3BxV3dPay1YQXFxMWhNYmtYSWVLR0RfWXBwdFNkNFVjcUlac05iRzBqWm8wRlV2ZEE3THZJOGdUT0JzUDFBZ2d4T09heHYtWG1zTnRISThSUU5VeGE1QWZiY2xYTVl6Ui1NNEd1djZhejctQ05GTklmUE5PVlk3dW45X1lkMnlnSE5jRy04Zkx2TEtaSUM3NjRmRGdsVWE1R19ienAxN1BSZ2M4d2xmYlNlOFNvZzBrdHZtd9IB5wFBVV95cUxNOFRtaVA5Ukt5TkJybmQ0VzJnSW02eExTd1RmUkUyZDlMYy0zNmJ5elgxeFpoUkxxM0F2aVc3cnA0VEdqUGpSeTd5NDhIR19GeE1vV0c4akJ3N0hhdDN3RHU3ZUhTLTVkVEU4WHhKX1VHODlUMjRfeF9MU2p6b1VpUldHV05qWEg2ZWxTVV9YenpkTkV4QjFsZ2J0dkd2V2tCa0lQWHN5OXdxOXdjMkVBQjFFWVhiWVpmZmRNT3IxZnVQbmlGcWlwWFl4M3RUejV5WVpUamhWYUJJRmMxWU1ETmpoSDZId3M?oc=5",
+      "source": "Mundo Deportivo",
+      "published": "2026-11-22T01:30:51+00:00",
+      "team": "Fulham",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    }
+  ],
+  "feedsFailed": 0
 }
