@@ -7902,7 +7902,16 @@
         "Más de 2,5 goles": 0.618001
       },
       "capturedAt": "2026-11-14T09:27:42.927768+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 1,
+        "awayGoals": 2,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria visitante": true,
+          "Ambos marcan · Sí": true,
+          "Más de 2,5 goles": true
+        }
+      }
     },
     "558518": {
       "id": 558518,
@@ -7919,7 +7928,16 @@
         "Más de 2,5 goles": 0.578303
       },
       "capturedAt": "2026-11-14T09:27:42.927768+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 4,
+        "awayGoals": 0,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria local": true,
+          "Ambos marcan · Sí": false,
+          "Más de 2,5 goles": true
+        }
+      }
     },
     "558819": {
       "id": 558819,
@@ -7936,7 +7954,16 @@
         "Más de 2,5 goles": 0.812026
       },
       "capturedAt": "2026-11-14T09:27:42.927768+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 2,
+        "awayGoals": 2,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria local": false,
+          "Ambos marcan · Sí": true,
+          "Más de 2,5 goles": true
+        }
+      }
     },
     "558825": {
       "id": 558825,
@@ -7953,7 +7980,16 @@
         "Más de 2,5 goles": 0.714706
       },
       "capturedAt": "2026-11-14T09:27:42.927768+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 1,
+        "awayGoals": 0,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria visitante": false,
+          "Ambos marcan · Sí": false,
+          "Más de 2,5 goles": false
+        }
+      }
     },
     "558826": {
       "id": 558826,
@@ -7970,7 +8006,16 @@
         "Más de 2,5 goles": 0.764496
       },
       "capturedAt": "2026-11-14T09:27:42.927768+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 4,
+        "awayGoals": 0,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria local": true,
+          "Ambos marcan · Sí": false,
+          "Más de 2,5 goles": true
+        }
+      }
     },
     "560652": {
       "id": 560652,
@@ -7987,7 +8032,16 @@
         "Menos de 2,5 goles": 0.547342
       },
       "capturedAt": "2026-11-14T09:27:42.927768+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 3,
+        "awayGoals": 0,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria local": true,
+          "Ambos marcan · No": true,
+          "Menos de 2,5 goles": false
+        }
+      }
     },
     "560653": {
       "id": 560653,
@@ -8004,7 +8058,16 @@
         "Más de 2,5 goles": 0.61178
       },
       "capturedAt": "2026-11-14T09:27:42.927768+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 2,
+        "awayGoals": 2,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria visitante": false,
+          "Ambos marcan · Sí": true,
+          "Más de 2,5 goles": true
+        }
+      }
     },
     "560655": {
       "id": 560655,
@@ -8021,7 +8084,16 @@
         "Más de 2,5 goles": 0.591033
       },
       "capturedAt": "2026-11-14T09:27:42.927768+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 0,
+        "awayGoals": 4,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria visitante": true,
+          "Ambos marcan · Sí": false,
+          "Más de 2,5 goles": true
+        }
+      }
     },
     "564759": {
       "id": 564759,
@@ -8038,7 +8110,16 @@
         "Menos de 2,5 goles": 0.526106
       },
       "capturedAt": "2026-11-14T09:27:42.927768+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 2,
+        "awayGoals": 3,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria visitante": true,
+          "Ambos marcan · No": false,
+          "Menos de 2,5 goles": false
+        }
+      }
     },
     "564760": {
       "id": 564760,
@@ -8081,7 +8162,16 @@
         "Más de 2,5 goles": 0.579269
       },
       "capturedAt": "2026-11-14T09:27:42.927768+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 1,
+        "awayGoals": 2,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria local": false,
+          "Ambos marcan · Sí": true,
+          "Más de 2,5 goles": true
+        }
+      }
     },
     "564767": {
       "id": 564767,
@@ -8098,7 +8188,16 @@
         "Más de 2,5 goles": 0.510729
       },
       "capturedAt": "2026-11-14T09:27:42.927768+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 3,
+        "awayGoals": 4,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria visitante": true,
+          "Ambos marcan · Sí": true,
+          "Más de 2,5 goles": true
+        }
+      }
     },
     "558509": {
       "id": 558509,
@@ -9356,7 +9455,16 @@
         "Más de 2,5 goles": 0.627214
       },
       "capturedAt": "2026-11-23T01:08:41.341783+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 0,
+        "awayGoals": 1,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria local": false,
+          "Ambos marcan · Sí": false,
+          "Más de 2,5 goles": false
+        }
+      }
     },
     "561969": {
       "id": 561969,
@@ -9424,7 +9532,16 @@
         "Menos de 2,5 goles": 0.621043
       },
       "capturedAt": "2026-11-25T03:45:47.372877+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 1,
+        "awayGoals": 0,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria local": true,
+          "Ambos marcan · No": true,
+          "Menos de 2,5 goles": true
+        }
+      }
     },
     "561966": {
       "id": 561966,
@@ -9441,7 +9558,16 @@
         "Más de 2,5 goles": 0.578631
       },
       "capturedAt": "2026-11-25T03:45:47.372877+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 1,
+        "awayGoals": 1,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria local": false,
+          "Ambos marcan · Sí": true,
+          "Más de 2,5 goles": false
+        }
+      }
     },
     "561972": {
       "id": 561972,
@@ -9492,7 +9618,16 @@
         "Más de 2,5 goles": 0.531737
       },
       "capturedAt": "2026-11-25T03:45:47.372877+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 1,
+        "awayGoals": 0,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria local": true,
+          "Ambos marcan · Sí": false,
+          "Más de 2,5 goles": false
+        }
+      }
     },
     "561976": {
       "id": 561976,
@@ -9798,7 +9933,16 @@
         "Más de 2,5 goles": 0.54092
       },
       "capturedAt": "2026-11-26T03:10:46.584481+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 2,
+        "awayGoals": 4,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria local": false,
+          "Ambos marcan · Sí": true,
+          "Más de 2,5 goles": true
+        }
+      }
     },
     "561971": {
       "id": 561971,
@@ -9815,7 +9959,16 @@
         "Más de 2,5 goles": 0.542134
       },
       "capturedAt": "2026-11-26T03:10:46.584481+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 0,
+        "awayGoals": 0,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria local": false,
+          "Ambos marcan · Sí": false,
+          "Más de 2,5 goles": false
+        }
+      }
     },
     "561974": {
       "id": 561974,
@@ -9832,7 +9985,16 @@
         "Más de 2,5 goles": 0.549151
       },
       "capturedAt": "2026-11-26T03:10:46.584481+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 1,
+        "awayGoals": 0,
+        "evaluatedAt": "2026-11-29T01:41:09.620838+00:00",
+        "hits": {
+          "Victoria visitante": false,
+          "Ambos marcan · Sí": false,
+          "Más de 2,5 goles": false
+        }
+      }
     },
     "561981": {
       "id": 561981,
@@ -10411,7 +10573,330 @@
       },
       "capturedAt": "2026-11-28T02:57:52.131588+00:00",
       "result": null
+    },
+    "558489": {
+      "id": 558489,
+      "league": "Serie A",
+      "utcDate": "2026-12-13T19:45:00Z",
+      "homeId": 113,
+      "awayId": 98,
+      "homeName": "Napoli",
+      "awayName": "Milan",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria visitante": 0.404113,
+        "Ambos marcan · Sí": 0.594978,
+        "Más de 2,5 goles": 0.566817
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "558493": {
+      "id": 558493,
+      "league": "Serie A",
+      "utcDate": "2026-12-13T17:00:00Z",
+      "homeId": 112,
+      "awayId": 99,
+      "homeName": "Parma",
+      "awayName": "Fiorentina",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria visitante": 0.453781,
+        "Ambos marcan · Sí": 0.635014,
+        "Más de 2,5 goles": 0.624406
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "558495": {
+      "id": 558495,
+      "league": "Serie A",
+      "utcDate": "2026-12-13T14:00:00Z",
+      "homeId": 108,
+      "awayId": 586,
+      "homeName": "Inter",
+      "awayName": "Torino",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria local": 0.541443,
+        "Ambos marcan · Sí": 0.590089,
+        "Más de 2,5 goles": 0.595544
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "558498": {
+      "id": 558498,
+      "league": "Serie A",
+      "utcDate": "2026-12-13T11:30:00Z",
+      "homeId": 110,
+      "awayId": 100,
+      "homeName": "Lazio",
+      "awayName": "Roma",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria visitante": 0.389101,
+        "Ambos marcan · Sí": 0.65891,
+        "Más de 2,5 goles": 0.648517
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "558801": {
+      "id": 558801,
+      "league": "Eredivisie",
+      "utcDate": "2026-12-13T19:00:00Z",
+      "homeId": 678,
+      "awayId": 1909,
+      "homeName": "Ajax",
+      "awayName": "Cambuur",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria local": 0.440667,
+        "Ambos marcan · Sí": 0.715576,
+        "Más de 2,5 goles": 0.724114
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "558803": {
+      "id": 558803,
+      "league": "Eredivisie",
+      "utcDate": "2026-12-13T13:30:00Z",
+      "homeId": 677,
+      "awayId": 675,
+      "homeName": "Groningen",
+      "awayName": "Feyenoord",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria visitante": 0.489753,
+        "Ambos marcan · Sí": 0.780349,
+        "Más de 2,5 goles": 0.809938
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "558805": {
+      "id": 558805,
+      "league": "Eredivisie",
+      "utcDate": "2026-12-13T11:15:00Z",
+      "homeId": 674,
+      "awayId": 1912,
+      "homeName": "PSV",
+      "awayName": "Telstar",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria local": 0.629519,
+        "Ambos marcan · Sí": 0.644217,
+        "Más de 2,5 goles": 0.70165
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "558806": {
+      "id": 558806,
+      "league": "Eredivisie",
+      "utcDate": "2026-12-13T13:30:00Z",
+      "homeId": 672,
+      "awayId": 680,
+      "homeName": "Willem II",
+      "awayName": "Den Haag",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria visitante": 0.429499,
+        "Ambos marcan · Sí": 0.666422,
+        "Más de 2,5 goles": 0.660643
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "558807": {
+      "id": 558807,
+      "league": "Eredivisie",
+      "utcDate": "2026-12-13T15:45:00Z",
+      "homeId": 682,
+      "awayId": 1915,
+      "homeName": "AZ",
+      "awayName": "NEC",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria local": 0.445372,
+        "Ambos marcan · Sí": 0.70724,
+        "Más de 2,5 goles": 0.714217
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "560682": {
+      "id": 560682,
+      "league": "Premier",
+      "utcDate": "2026-12-13T14:00:00Z",
+      "homeId": 71,
+      "awayId": 351,
+      "homeName": "Sunderland",
+      "awayName": "Nottingham",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria local": 0.371483,
+        "Ambos marcan · No": 0.531115,
+        "Menos de 2,5 goles": 0.593445
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "560683": {
+      "id": 560683,
+      "league": "Premier",
+      "utcDate": "2026-12-13T19:00:00Z",
+      "homeId": 354,
+      "awayId": 66,
+      "homeName": "Crystal Palace",
+      "awayName": "Man United",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria local": 0.429747,
+        "Ambos marcan · Sí": 0.608436,
+        "Más de 2,5 goles": 0.586783
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "560685": {
+      "id": 560685,
+      "league": "Premier",
+      "utcDate": "2026-12-13T14:00:00Z",
+      "homeId": 397,
+      "awayId": 62,
+      "homeName": "Brighton Hove",
+      "awayName": "Everton",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria local": 0.574469,
+        "Ambos marcan · Sí": 0.50828,
+        "Más de 2,5 goles": 0.514781
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "560687": {
+      "id": 560687,
+      "league": "Premier",
+      "utcDate": "2026-12-13T16:30:00Z",
+      "homeId": 1076,
+      "awayId": 58,
+      "homeName": "Coventry City",
+      "awayName": "Aston Villa",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria visitante": 0.397735,
+        "Ambos marcan · Sí": 0.65678,
+        "Más de 2,5 goles": 0.645956
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "560688": {
+      "id": 560688,
+      "league": "Premier",
+      "utcDate": "2026-12-13T14:00:00Z",
+      "homeId": 57,
+      "awayId": 1044,
+      "homeName": "Arsenal",
+      "awayName": "Bournemouth",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria local": 0.425393,
+        "Ambos marcan · Sí": 0.537455,
+        "Menos de 2,5 goles": 0.5033
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "562007": {
+      "id": 562007,
+      "league": "Championship",
+      "utcDate": "2026-12-13T14:00:00Z",
+      "homeId": 1126,
+      "awayId": 68,
+      "homeName": "Lincoln City",
+      "awayName": "Norwich",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria visitante": 0.572813,
+        "Ambos marcan · Sí": 0.584159,
+        "Más de 2,5 goles": 0.602734
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "564780": {
+      "id": 564780,
+      "league": "LaLiga",
+      "utcDate": "2026-12-13T20:00:00Z",
+      "homeId": 86,
+      "awayId": 79,
+      "homeName": "Real Madrid",
+      "awayName": "Osasuna",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria local": 0.569845,
+        "Ambos marcan · Sí": 0.595315,
+        "Más de 2,5 goles": 0.614467
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "564781": {
+      "id": 564781,
+      "league": "LaLiga",
+      "utcDate": "2026-12-13T15:15:00Z",
+      "homeId": 560,
+      "awayId": 77,
+      "homeName": "Deportivo",
+      "awayName": "Athletic",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria visitante": 0.387766,
+        "Ambos marcan · Sí": 0.579232,
+        "Más de 2,5 goles": 0.54571
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "564786": {
+      "id": 564786,
+      "league": "LaLiga",
+      "utcDate": "2026-12-13T17:30:00Z",
+      "homeId": 92,
+      "awayId": 82,
+      "homeName": "Real Sociedad",
+      "awayName": "Getafe",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria local": 0.540367,
+        "Ambos marcan · Sí": 0.534176,
+        "Más de 2,5 goles": 0.528222
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
+    },
+    "564787": {
+      "id": 564787,
+      "league": "LaLiga",
+      "utcDate": "2026-12-13T13:00:00Z",
+      "homeId": 78,
+      "awayId": 95,
+      "homeName": "Atleti",
+      "awayName": "Valencia",
+      "model": "poisson-v10",
+      "predictions": {
+        "Victoria local": 0.453831,
+        "Ambos marcan · Sí": 0.509215,
+        "Menos de 2,5 goles": 0.53215
+      },
+      "capturedAt": "2026-11-29T01:41:09.620838+00:00",
+      "result": null
     }
   },
-  "updatedAt": "2026-11-28T17:12:31.742742+00:00"
+  "updatedAt": "2026-11-29T01:41:09.620838+00:00"
 }
