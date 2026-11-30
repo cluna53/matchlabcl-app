@@ -8725,7 +8725,16 @@
         "Más de 2,5 goles": 0.604755
       },
       "capturedAt": "2026-11-16T10:26:14.472098+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 1,
+        "awayGoals": 2,
+        "evaluatedAt": "2026-11-30T21:41:22.569697+00:00",
+        "hits": {
+          "Victoria visitante": true,
+          "Ambos marcan · Sí": true,
+          "Más de 2,5 goles": true
+        }
+      }
     },
     "564763": {
       "id": 564763,
@@ -11173,5 +11182,5 @@
       "result": null
     }
   },
-  "updatedAt": "2026-11-30T02:13:47.614980+00:00"
+  "updatedAt": "2026-11-30T21:41:22.569697+00:00"
 }
