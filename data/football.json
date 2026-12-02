@@ -1,14 +1,14 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-11-30T20:14:01.843558+00:00",
+  "updatedAt": "2026-12-02T04:28:14.103119+00:00",
   "leagues": {
     "LaLiga": {
       "code": "PD",
-      "count": 24
+      "count": 23
     },
     "Premier": {
       "code": "PL",
-      "count": 30
+      "count": 29
     },
     "Championship": {
       "code": "ELC",
@@ -20,7 +20,7 @@
     },
     "Serie A": {
       "code": "SA",
-      "count": 22
+      "count": 20
     },
     "Eredivisie": {
       "code": "DED",
@@ -28,90 +28,6 @@
     }
   },
   "matches": [
-    {
-      "id": 558516,
-      "league": "Serie A",
-      "utcDate": "2026-11-30T17:30:00Z",
-      "status": "FINISHED",
-      "matchday": 13,
-      "home": {
-        "id": 5890,
-        "name": "Lecce",
-        "crest": "https://crests.football-data.org/5890.png"
-      },
-      "away": {
-        "id": 102,
-        "name": "Atalanta",
-        "crest": "https://crests.football-data.org/102.png"
-      },
-      "score": {
-        "home": 1,
-        "away": 2
-      }
-    },
-    {
-      "id": 558510,
-      "league": "Serie A",
-      "utcDate": "2026-11-30T19:45:00Z",
-      "status": "IN_PLAY",
-      "matchday": 13,
-      "home": {
-        "id": 104,
-        "name": "Cagliari",
-        "crest": "https://crests.football-data.org/104.png"
-      },
-      "away": {
-        "id": 98,
-        "name": "Milan",
-        "crest": "https://crests.football-data.org/98.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 1
-      }
-    },
-    {
-      "id": 564763,
-      "league": "LaLiga",
-      "utcDate": "2026-11-30T20:00:00Z",
-      "status": "IN_PLAY",
-      "matchday": 14,
-      "home": {
-        "id": 80,
-        "name": "Espanyol",
-        "crest": "https://crests.football-data.org/80.png"
-      },
-      "away": {
-        "id": 82,
-        "name": "Getafe",
-        "crest": "https://crests.football-data.org/82.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": 560668,
-      "league": "Premier",
-      "utcDate": "2026-12-01T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 13,
-      "home": {
-        "id": 1076,
-        "name": "Coventry City",
-        "crest": "https://crests.football-data.org/1076.png"
-      },
-      "away": {
-        "id": 349,
-        "name": "Ipswich Town",
-        "crest": "https://crests.football-data.org/349.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
     {
       "id": 564855,
       "league": "LaLiga",
@@ -3484,8 +3400,19 @@
         "points": 15
       },
       {
-        "teamId": 351,
+        "teamId": 1076,
         "position": 14,
+        "played": 13,
+        "won": 5,
+        "draw": 0,
+        "lost": 8,
+        "goalsFor": 15,
+        "goalsAgainst": 24,
+        "points": 15
+      },
+      {
+        "teamId": 351,
+        "position": 15,
         "played": 12,
         "won": 3,
         "draw": 3,
@@ -3496,24 +3423,13 @@
       },
       {
         "teamId": 349,
-        "position": 15,
-        "played": 12,
+        "position": 16,
+        "played": 13,
         "won": 3,
         "draw": 3,
-        "lost": 6,
+        "lost": 7,
         "goalsFor": 17,
-        "goalsAgainst": 24,
-        "points": 12
-      },
-      {
-        "teamId": 1076,
-        "position": 16,
-        "played": 12,
-        "won": 4,
-        "draw": 0,
-        "lost": 8,
-        "goalsFor": 13,
-        "goalsAgainst": 24,
+        "goalsAgainst": 26,
         "points": 12
       },
       {
@@ -5753,6 +5669,14 @@
         "awayId": 559,
         "homeGoals": 2,
         "awayGoals": 4
+      },
+      {
+        "id": 564763,
+        "date": "2026-11-30T20:00:00Z",
+        "homeId": 80,
+        "awayId": 82,
+        "homeGoals": 0,
+        "awayGoals": 0
       }
     ],
     "Premier": [
@@ -6715,6 +6639,14 @@
         "awayId": 65,
         "homeGoals": 2,
         "awayGoals": 2
+      },
+      {
+        "id": 560668,
+        "date": "2026-12-01T20:00:00Z",
+        "homeId": 1076,
+        "awayId": 349,
+        "homeGoals": 2,
+        "awayGoals": 0
       }
     ],
     "Championship": [
@@ -9201,6 +9133,22 @@
         "awayId": 109,
         "homeGoals": 3,
         "awayGoals": 0
+      },
+      {
+        "id": 558516,
+        "date": "2026-11-30T17:30:00Z",
+        "homeId": 5890,
+        "awayId": 102,
+        "homeGoals": 1,
+        "awayGoals": 2
+      },
+      {
+        "id": 558510,
+        "date": "2026-11-30T19:45:00Z",
+        "homeId": 104,
+        "awayId": 98,
+        "homeGoals": 0,
+        "awayGoals": 1
       }
     ],
     "Eredivisie": [
