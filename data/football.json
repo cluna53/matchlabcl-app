@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-03T09:02:11.242426+00:00",
+  "updatedAt": "2026-12-04T09:55:44.571191+00:00",
   "leagues": {
     "LaLiga": {
       "code": "PD",
@@ -8,11 +8,11 @@
     },
     "Premier": {
       "code": "PL",
-      "count": 21
+      "count": 20
     },
     "Championship": {
       "code": "ELC",
-      "count": 36
+      "count": 37
     },
     "Champions League": {
       "code": "CL",
@@ -20,35 +20,14 @@
     },
     "Serie A": {
       "code": "SA",
-      "count": 20
+      "count": 22
     },
     "Eredivisie": {
       "code": "DED",
-      "count": 17
+      "count": 18
     }
   },
   "matches": [
-    {
-      "id": 560662,
-      "league": "Premier",
-      "utcDate": "2026-12-03T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 13,
-      "home": {
-        "id": 73,
-        "name": "Tottenham",
-        "crest": "https://crests.football-data.org/73.png"
-      },
-      "away": {
-        "id": 63,
-        "name": "Fulham",
-        "crest": "https://crests.football-data.org/63.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
     {
       "id": 558812,
       "league": "Eredivisie",
@@ -2820,6 +2799,90 @@
         "home": null,
         "away": null
       }
+    },
+    {
+      "id": 558482,
+      "league": "Serie A",
+      "utcDate": "2026-12-18T17:30:00Z",
+      "status": "TIMED",
+      "matchday": 16,
+      "home": {
+        "id": 470,
+        "name": "Frosinone",
+        "crest": "https://crests.football-data.org/470.png"
+      },
+      "away": {
+        "id": 110,
+        "name": "Lazio",
+        "crest": "https://crests.football-data.org/110.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 558794,
+      "league": "Eredivisie",
+      "utcDate": "2026-12-18T19:00:00Z",
+      "status": "TIMED",
+      "matchday": 17,
+      "home": {
+        "id": 1912,
+        "name": "Telstar",
+        "crest": "https://crests.football-data.org/1912.png"
+      },
+      "away": {
+        "id": 672,
+        "name": "Willem II",
+        "crest": "https://crests.football-data.org/672.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 558486,
+      "league": "Serie A",
+      "utcDate": "2026-12-18T19:45:00Z",
+      "status": "TIMED",
+      "matchday": 16,
+      "home": {
+        "id": 5890,
+        "name": "Lecce",
+        "crest": "https://crests.football-data.org/5890.png"
+      },
+      "away": {
+        "id": 108,
+        "name": "Inter",
+        "crest": "https://crests.football-data.org/108.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 562021,
+      "league": "Championship",
+      "utcDate": "2026-12-18T20:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 22,
+      "home": {
+        "id": 74,
+        "name": "West Brom",
+        "crest": "https://crests.football-data.org/74.png"
+      },
+      "away": {
+        "id": 356,
+        "name": "Sheffield Utd",
+        "crest": "https://crests.football-data.org/356.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
     }
   ],
   "standings": {
@@ -3124,8 +3187,19 @@
         "points": 20
       },
       {
-        "teamId": 61,
+        "teamId": 73,
         "position": 8,
+        "played": 13,
+        "won": 5,
+        "draw": 4,
+        "lost": 4,
+        "goalsFor": 15,
+        "goalsAgainst": 12,
+        "points": 19
+      },
+      {
+        "teamId": 61,
+        "position": 9,
         "played": 13,
         "won": 6,
         "draw": 1,
@@ -3136,7 +3210,7 @@
       },
       {
         "teamId": 67,
-        "position": 9,
+        "position": 10,
         "played": 13,
         "won": 5,
         "draw": 4,
@@ -3147,24 +3221,13 @@
       },
       {
         "teamId": 322,
-        "position": 10,
+        "position": 11,
         "played": 13,
         "won": 4,
         "draw": 6,
         "lost": 3,
         "goalsFor": 17,
         "goalsAgainst": 14,
-        "points": 18
-      },
-      {
-        "teamId": 73,
-        "position": 11,
-        "played": 12,
-        "won": 5,
-        "draw": 3,
-        "lost": 4,
-        "goalsFor": 14,
-        "goalsAgainst": 11,
         "points": 18
       },
       {
@@ -3212,8 +3275,19 @@
         "points": 13
       },
       {
-        "teamId": 349,
+        "teamId": 63,
         "position": 16,
+        "played": 13,
+        "won": 2,
+        "draw": 6,
+        "lost": 5,
+        "goalsFor": 13,
+        "goalsAgainst": 16,
+        "points": 12
+      },
+      {
+        "teamId": 349,
+        "position": 17,
         "played": 13,
         "won": 3,
         "draw": 3,
@@ -3221,17 +3295,6 @@
         "goalsFor": 17,
         "goalsAgainst": 26,
         "points": 12
-      },
-      {
-        "teamId": 63,
-        "position": 17,
-        "played": 12,
-        "won": 2,
-        "draw": 5,
-        "lost": 5,
-        "goalsFor": 12,
-        "goalsAgainst": 15,
-        "points": 11
       },
       {
         "teamId": 71,
@@ -6517,6 +6580,14 @@
         "awayId": 397,
         "homeGoals": 0,
         "awayGoals": 0
+      },
+      {
+        "id": 560662,
+        "date": "2026-12-03T20:00:00Z",
+        "homeId": 73,
+        "awayId": 63,
+        "homeGoals": 1,
+        "awayGoals": 1
       }
     ],
     "Championship": [
