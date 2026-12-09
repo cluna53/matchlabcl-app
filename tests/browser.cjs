@@ -54,6 +54,85 @@ const server = http.createServer(async (req, res) => {
   }
 });
 
+async function checkNavigationAndFilters(page, touch){
+  const nav = page.getByRole('navigation', {name:'Navegación principal'});
+  const destinations = ['Inicio','Histórico','Datos','Noticias'];
+  assert.equal(await nav.getByRole('button').count(), destinations.length);
+  for(const [index,name] of destinations.entries()){
+    assert.equal(await nav.getByRole('button',{name,exact:true}).getAttribute('id'),
+      await nav.getByRole('button').nth(index).getAttribute('id'));
+  }
+  assert.equal(await nav.getByRole('button',{name:'Inicio'}).getAttribute('aria-current'),'page');
+  assert.equal(await page.locator('#viewFiltros').count(), 0);
+
+  const filters=page.getByRole('group',{name:'Filtros de partidos',exact:true});
+  const competition=filters.locator('#leagueFilter');
+  const markets=filters.locator('#marketFilter');
+  const leagueSummary=competition.locator('summary');
+  const marketSummary=markets.locator('summary');
+  const date=filters.getByLabel('Fecha',{exact:true});
+  assert.equal(await date.inputValue(),'7');
+  assert.equal(await competition.locator('#leagueCount').textContent(),'1 de 6');
+  assert.equal(await markets.locator('#marketCount').textContent(),'1 de 6');
+
+  await date.selectOption('all');
+  const matching=calendar.matches.filter(item=>item.league===match.league).length;
+  assert.equal(await page.locator('[data-match]').count(),matching);
+  await leagueSummary.focus();
+  await page.keyboard.press('Enter');
+  assert.equal(await competition.evaluate(node=>node.open),true);
+  await competition.getByRole('button',{name:'Deseleccionar todas'}).click();
+  assert.equal(await competition.locator('#leagueCount').textContent(),'0 de 6');
+  assert.equal(await page.locator('[data-match]').count(),0);
+  await competition.getByRole('button',{name:'Seleccionar todas',exact:true}).click();
+  assert.equal(await page.locator('[data-match]').count(),calendar.matches.length);
+  assert.equal(await competition.locator('#leagueCount').textContent(),'6 de 6');
+  await page.keyboard.press('Escape');
+  assert.equal(await competition.evaluate(node=>node.open),false);
+  assert.equal(await leagueSummary.evaluate(node=>node===document.activeElement),true);
+
+  if(touch)await marketSummary.tap();
+  else await marketSummary.click();
+  await markets.getByRole('button',{name:'Seleccionar todas',exact:true}).click();
+  assert.equal(await markets.locator('#marketCount').textContent(),'6 de 6');
+  await markets.getByRole('button',{name:'Deseleccionar todas'}).click();
+  assert.equal(await markets.locator('#marketCount').textContent(),'0 de 6');
+  const goals=markets.getByRole('checkbox',{name:'Goles',exact:true});
+  await goals.focus();
+  await page.keyboard.press('Space');
+  assert.equal(await goals.isChecked(),true);
+  assert.equal(await markets.locator('#marketCount').textContent(),'1 de 6');
+  await page.keyboard.press('Escape');
+
+  await leagueSummary.click();
+  await competition.getByRole('button',{name:'Deseleccionar todas'}).click();
+  const leagueInputs=competition.locator('[data-league]');
+  const selectedLeagues=[];
+  for(const index of [0,1]){
+    const input=leagueInputs.nth(index);
+    await input.check();
+    selectedLeagues.push(await input.getAttribute('data-league'));
+  }
+  assert.equal(await competition.locator('#leagueCount').textContent(),'2 de 6');
+  assert.equal(await page.locator('[data-match]').count(),calendar.matches.filter(item=>selectedLeagues.includes(item.league)).length);
+  await page.reload();
+  await page.locator('#dataStatus').getByText(/Datos reales/).waitFor();
+  assert.equal(await date.inputValue(),'all');
+  assert.equal(await competition.locator('#leagueCount').textContent(),'2 de 6');
+  assert.equal(await markets.locator('#marketCount').textContent(),'1 de 6');
+  await marketSummary.click();
+  assert.equal(await goals.isChecked(),true);
+  await page.locator('#resetFilters').click();
+  assert.equal(await markets.evaluate(node=>node.open),false);
+  assert.equal(await date.inputValue(),'7');
+  assert.equal(await competition.locator('#leagueCount').textContent(),'6 de 6');
+  assert.equal(await markets.locator('#marketCount').textContent(),'6 de 6');
+  await page.reload();
+  await page.locator('#dataStatus').getByText(/Datos reales/).waitFor();
+  assert.equal(await date.inputValue(),'7');
+  assert.equal(await competition.locator('#leagueCount').textContent(),'6 de 6');
+}
+
 async function check(browserType, device, origin) {
   const browser = await browserType.launch();
   try {
@@ -62,10 +141,17 @@ async function check(browserType, device, origin) {
     const page = await context.newPage();
     const errors = [];
     page.on('pageerror', error => errors.push(error.message));
+    let newsFetches=0;
+    page.on('request', request=>{if(request.url().endsWith('/data/news.json'))newsFetches++;});
+    await page.addInitScript(seed=>{
+      const key='matchlab-filters-v4';
+      if(!localStorage.getItem(key))localStorage.setItem(key,JSON.stringify(seed));
+    },{leagues:[match.league],markets:['BTTS']});
     await page.clock.setFixedTime(new Date(now));
     await page.goto(origin);
     await page.locator('#dataStatus').getByText(/Datos reales/).waitFor();
-    await page.locator('[data-day=all]').click();
+    await checkNavigationAndFilters(page,devices[device].hasTouch);
+    await page.getByLabel('Fecha',{exact:true}).selectOption('all');
     await page.locator(`[data-match="${match.id}"]`).click();
     await page.getByText('Pronóstico archivado', {exact:true}).waitFor();
     await page.locator('#closeModal').click();
@@ -77,11 +163,31 @@ async function check(browserType, device, origin) {
     await page.selectOption('#mdModel','poisson-v10');
     assert.match(await page.locator('.md-selection').innerText(), /383\/717.*Brier Score —.*0\/717/s);
     await page.locator('.md-disclaimer').getByText(/model_evaluation.json/).waitFor();
+    assert.equal(await page.locator('#viewDatos #newsDashboard').count(),0);
+    assert.equal(newsFetches,0);
+    await page.locator('#navNews').click();
     await page.locator('.news-item').first().waitFor();
+    assert.equal(await page.locator('#navNews').getAttribute('aria-current'),'page');
+    assert.equal(await page.locator('#modelDashboard').isVisible(),false);
     assert.equal(await page.getByText('Enlace descartado').count(), 0);
+    const newsLeague=page.locator('#newsLeague');
+    const newsType=page.locator('#newsType');
+    const category=news.items.find(item=>item.category==='lesion');
+    await newsLeague.selectOption(category.league);
+    await newsType.focus();
+    await newsType.selectOption('lesion');
+    const filtered=news.items.filter(item=>item.league===category.league&&item.category==='lesion').slice(0,35);
+    const articles=await page.locator('.news-item a').allTextContents();
+    assert.deepEqual(articles,filtered.map(item=>item.title));
+    assert.equal(await newsType.evaluate(node=>node===document.activeElement),true);
+    assert.match(await page.locator('.news-item').first().innerText(),new RegExp(filtered[0].published.slice(0,10)));
     assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true);
     await page.locator('#navSaved').click();
     await page.locator('.history-card').first().waitFor();
+    assert.equal(await page.locator('.history-card').count(),Object.keys(history.records).length);
+    await page.locator('#navNews').click();
+    assert.equal(await newsLeague.inputValue(),category.league);
+    assert.equal(await newsType.inputValue(),'lesion');
     staleReport = true;
     await page.locator('#navInfo').click();
     await page.locator('.md-disclaimer').getByText(/evaluación local/).waitFor();
@@ -89,7 +195,7 @@ async function check(browserType, device, origin) {
     staleReport = false;
     await page.locator('#navSaved').click();
 
-    if (browserType.name() === 'chromium') {
+    if (device === 'Pixel 7') {
       await page.evaluate(() => navigator.serviceWorker.ready);
       await page.reload();
       await page.waitForFunction(() => !!navigator.serviceWorker.controller);
@@ -114,7 +220,10 @@ async function check(browserType, device, origin) {
 server.listen(0, '127.0.0.1', async () => {
   const origin = `http://127.0.0.1:${server.address().port}/matchlab/`;
   try {
-    if (process.env.BROWSER !== 'webkit') await check(chromium, 'Pixel 7', origin);
+    if (process.env.BROWSER !== 'webkit') {
+      await check(chromium, 'Pixel 7', origin);
+      await check(chromium, 'Desktop Chrome', origin);
+    }
     if (process.env.BROWSER !== 'chromium') await check(webkit, 'iPhone 13', origin);
   } catch (error) {
     console.error(error);

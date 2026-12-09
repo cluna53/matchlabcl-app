@@ -17,8 +17,8 @@ Aplicación estática en español para consultar fútbol real, explicar pronóst
 
 | Ruta | Responsabilidad |
 |---|---|
-| `index.html`, `styles.css`, `app.js` | Inicio, filtros persistentes, análisis de partidos e Histórico. JavaScript nativo, sin compilación. `predict()` contiene el modelo usado en pantalla. |
-| `datos-panel.*`, `noticias-panel.*` | Rendimiento del modelo y titulares contextuales en Datos. |
+| `index.html`, `styles.css`, `app.js` | Navegación Inicio, Histórico, Datos y Noticias. Inicio concentra los filtros persistentes y abre el análisis de partidos. JavaScript nativo, sin compilación. `predict()` contiene el modelo usado en pantalla. |
+| `datos-panel.*`, `noticias-panel.*` | Panel de rendimiento en Datos y titulares contextuales en la pantalla independiente Noticias. |
 | `sw.js`, `manifest.webmanifest`, `icon-*.png` | Instalación y caché de la PWA. |
 | `scripts/update_data.py` → `data/football.json` | API v4 de football-data.org. Calendario de 14 días, primera tabla TOTAL y hasta 120 días de resultados finalizados en seis competiciones. |
 | `scripts/update_news.py` → `data/news.json` | Titulares de Google News RSS, clasificados por palabras clave, con enlaces y etiqueta de noticia sin verificar. El modelo actual prescinde de estos titulares. |
@@ -32,11 +32,18 @@ El Poisson independiente estima tasas local y visitante con goles reales, medias
 ## Desarrollo y comprobaciones
 
 1. Ejecuta `git status --short` y registra el commit de partida. Separa los cambios de código de las regeneraciones de datos. Para cualquier prueba que escriba JSON, usa un checkout descartable o un destino temporal.
-2. Sirve la raíz con `python3 -m http.server 8000` y abre `http://localhost:8000`. Recorre Inicio, filtros, modal, Histórico y Datos. Comprueba errores de red, ausencia de datos y comportamiento de caché tras recargar e instalar la PWA.
+2. Sirve la raíz con `python3 -m http.server 8000` y abre `http://localhost:8000`. Recorre Inicio, sus tres filtros, el modal, Histórico, Datos y Noticias. Comprueba los controles con teclado y pantalla táctil. Comprueba errores de red, ausencia de datos y comportamiento de caché tras recargar e instalar la PWA.
 3. Ejecuta `node --check` para cada JS y valida sintaxis de Python, JSON y workflows según el cambio. Prueba la captura de solo lectura con `node scripts/capture_predictions.js`. Ejecuta `python3 scripts/evaluate_model.py --output /tmp/matchlab-evaluation.json` para revisar la evaluación sin modificar el checkout.
 4. Si cambia un script de datos, prueba en una copia respuestas válidas, parciales, nulas, errores de red y reintentos. Si toca el histórico, compara registros previos y posteriores, prueba duplicados, aplazamientos, un caso de liquidación y una segunda ejecución. Si cambia el modelo, verifica paridad navegador/Node, probabilidades finitas entre 0 y 1, suma por mercado, cortes temporales y compatibilidad con los formatos archivados.
 5. Cada modificación de las probabilidades requiere una versión nueva y una captura previa al partido con hora, versión y referencia al snapshot disponible entonces. Guarda la distribución completa a futuro. Evalúa acierto de la selección cuando el histórico contiene solo esa selección y reserva Brier y métricas de distribución para las capturas completas. Conserva los denominadores y la procedencia.
 6. Antes de solicitar publicación, revisa el diff, los JSON, la conservación del archivo, la ausencia de secretos, la cobertura de pruebas móvil y el impacto sobre el coste. Incluye la revisión exacta y un procedimiento de reversión que preserve las capturas nuevas.
+
+## Interfaz de P0.1
+
+- Inicio contiene los filtros antes del listado. Usa casillas nativas en desplegables de Competiciones y Mercados, y un selector nativo para Fecha. Conserva la clave de preferencias anterior para migrar selecciones guardadas y admite selecciones vacías. Los mercados controlan las selecciones del análisis y del Histórico.
+- Datos muestra solo rendimiento. Noticias carga su propio JSON al entrar, conserva sus filtros al cambiar de vista y construye titulares, fuentes y fechas con DOM y enlaces HTTPS validados. Las categorías siguen siendo etiquetas de titulares.
+- Mantén la navegación y los filtros utilizables por teclado. Al cerrar un desplegable con Escape, devuelve el foco al resumen. Prueba tamaños móviles y de escritorio antes de solicitar publicación.
+- Mantén los SHA de las acciones oficiales compatibles con el runtime Node 24. Conserva las versiones explícitas de Node y Python usadas por la aplicación, así como los permisos, horarios y modos de publicación. Verifica los manifiestos y el CI antes de publicar cambios de dependencias.
 
 ## Captura, sincronización y publicación
 

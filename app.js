@@ -4,14 +4,31 @@ const ALL_MARKETS=['1X2','Goles','BTTS','Córners','Tarjetas','Jugadores'];
 const MODEL_VERSION='poisson-v10';
 const MAX_SNAPSHOT_AGE=30*60*60*1000;
 const STORAGE_KEY='matchlab-filters-v4';
+const DATE_OPTIONS=['today','tomorrow','7','all'];
 let snapshot=null;
 let predictionArchive={records:{}};
 let archiveUnavailable=false, calendarUnavailable=false;
 let archiveCached=false, calendarCached=false, refreshRequest=0;
-let dateFilter="7",historyFilter="all";
+let historyFilter='all';
 let filters=loadFilters();
-function loadFilters(){try{const f=JSON.parse(localStorage.getItem(STORAGE_KEY));if(f&&Array.isArray(f.leagues)&&Array.isArray(f.markets))return {leagues:new Set(f.leagues.filter(x=>ALL_LEAGUES.includes(x))),markets:new Set(f.markets.filter(x=>ALL_MARKETS.includes(x)))};}catch{}return {leagues:new Set(ALL_LEAGUES),markets:new Set(ALL_MARKETS)};}
-function saveFilters(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify({leagues:[...filters.leagues],markets:[...filters.markets]}));}catch{}}
+function defaultFilters(){
+  return {leagues:new Set(ALL_LEAGUES),markets:new Set(ALL_MARKETS),date:'7'};
+}
+function loadFilters(){
+  const defaults=defaultFilters();
+  try{
+    const saved=JSON.parse(localStorage.getItem(STORAGE_KEY));
+    if(Array.isArray(saved?.leagues))defaults.leagues=new Set(saved.leagues.filter(value=>ALL_LEAGUES.includes(value)));
+    if(Array.isArray(saved?.markets))defaults.markets=new Set(saved.markets.filter(value=>ALL_MARKETS.includes(value)));
+    if(DATE_OPTIONS.includes(saved?.date))defaults.date=saved.date;
+  }catch{}
+  return defaults;
+}
+function saveFilters(){
+  try{
+    localStorage.setItem(STORAGE_KEY,JSON.stringify({leagues:[...filters.leagues],markets:[...filters.markets],date:filters.date}));
+  }catch{}
+}
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
 function externalImage(value){
   try{
@@ -26,7 +43,20 @@ function crest(team){
   return `<span class="crest" title="${esc(name)}"><span class="crest-fallback">${esc(initials)}</span>${url?`<img src="${esc(url)}" alt="Escudo de ${esc(name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}</span>`;
 }
 function formatDate(value){if(!value)return 'Hora pendiente';const d=new Date(value);return Number.isNaN(d.valueOf())?'Hora pendiente':new Intl.DateTimeFormat('es-ES',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Madrid'}).format(d)+' (España)';}
-function syncFilters(){document.querySelectorAll('[data-league]').forEach(b=>{const on=filters.leagues.has(b.dataset.league);b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});document.querySelectorAll('[data-market]').forEach(b=>{const on=filters.markets.has(b.dataset.market);b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});document.querySelector('#leagueCount').textContent=`${filters.leagues.size} seleccionadas`;document.querySelector('#marketCount').textContent=`${filters.markets.size} seleccionados`;}
+function syncFilters(){
+  for(const [attribute,selected,countId,total] of [
+    ['league',filters.leagues,'leagueCount',ALL_LEAGUES.length],
+    ['market',filters.markets,'marketCount',ALL_MARKETS.length],
+  ]){
+    document.querySelectorAll(`[data-${attribute}]`).forEach(input=>{
+      input.checked=selected.has(input.dataset[attribute]);
+    });
+    const count=document.getElementById(countId);
+    const label=`${selected.size} de ${total}`;
+    if(count.textContent!==label)count.textContent=label;
+  }
+  document.getElementById('dateFilter').value=filters.date;
+}
 function statusMessage(){const box=document.querySelector('#dataStatus');if(!snapshot||!snapshot.updatedAt){box.innerHTML='<strong>Configuración pendiente</strong><div>Para mostrar partidos reales, añade la clave gratuita en GitHub → Settings → Secrets and variables → Actions y ejecuta la actualización. No mostramos partidos inventados.</div>';return;}const time=new Date(snapshot.updatedAt);const stamp=Number.isNaN(time.valueOf())?'desconocida':time.toLocaleString('es-ES',{dateStyle:'medium',timeStyle:'short',timeZone:'Europe/Madrid'});const errors=Object.keys(snapshot.errors||{});box.innerHTML=`<strong>Datos reales · ${esc(snapshot.source||'football-data.org')}</strong><div>Última sincronización: ${esc(stamp)}. Calendario de los próximos 14 días; no es información en directo.</div>${snapshotIsFresh(snapshot.updatedAt)?'':'<div>Datos desactualizados. Los pronósticos nuevos requieren una sincronización reciente.</div>'}${errors.length?`<div>Advertencia: algunos datos no se pudieron obtener (${esc(errors.join(', '))}).</div>`:''}<div>La disponibilidad de cada competición depende de la cobertura y permisos de tu cuenta API.</div>`;}
 function render(){syncFilters();statusMessage();const list=(snapshot?.matches||[]).filter(m=>filters.leagues.has(m.league)&&matchDateVisible(m));document.querySelector('#resultCount').textContent=`(${list.length})`;document.querySelector('#matches').innerHTML=list.length?list.map(m=>`<article class="match-card"><div class="match-top"><span class="league-label">${esc(m.league.toUpperCase())}</span><span class="kickoff">${esc(formatDate(m.utcDate))}</span></div><div class="teams"><div class="team">${crest(m.home)}<span>${esc(m.home?.name)}</span></div><span class="vs">VS</span><div class="team away"><span>${esc(m.away?.name)}</span>${crest(m.away)}</div></div><div class="match-bottom"><span class="demo-chip">${esc(m.status==='FINISHED'?'FINALIZADO':'PARTIDO REAL')}</span><button class="analyze" data-match="${esc(m.id)}">Ver análisis ↗</button></div></article>`).join(''):`<div class="empty-state">${!snapshot?.updatedAt?'Todavía no hay datos sincronizados. Configura la API en GitHub.':!filters.leagues.size?'Selecciona alguna liga.':'No hay encuentros disponibles para los filtros elegidos en los próximos 14 días. Comprueba el estado de la sincronización y la cobertura de tu cuenta API.'}</div>`;document.querySelectorAll('[data-match]').forEach(b=>b.addEventListener('click',()=>{const m=list.find(x=>String(x.id)===b.dataset.match);if(m)openMatch(m);}));renderHistory();}
 function tableRow(m,side){const id=m[side]?.id;return (snapshot?.standings?.[m.league]||[]).find(r=>r.teamId===id);}
@@ -211,12 +241,12 @@ async function refresh(){
 }
 
 function matchDateVisible(m){
- if(dateFilter==='all')return true;
+ if(filters.date==='all')return true;
  const t=Date.parse(m.utcDate);if(!Number.isFinite(t))return false;
  const now=new Date(),start=new Date(now.getFullYear(),now.getMonth(),now.getDate());
  const plus=n=>{const d=new Date(start);d.setDate(d.getDate()+n);return d.getTime()};
- if(dateFilter==='today')return t>=plus(0)&&t<plus(1);
- if(dateFilter==='tomorrow')return t>=plus(1)&&t<plus(2);
+ if(filters.date==='today')return t>=plus(0)&&t<plus(1);
+ if(filters.date==='tomorrow')return t>=plus(1)&&t<plus(2);
  return t>=plus(0)&&t<plus(7);
 }
 function marketGroup(name){if(name.startsWith('Victoria')||name==='Empate')return '1X2';if(name.includes('2,5 goles'))return 'Goles';if(name.startsWith('Ambos marcan'))return 'BTTS';return 'Otro'}
@@ -245,24 +275,80 @@ function renderHistory(){
 }
 if(typeof module==='object'&&module.exports)module.exports={MODEL_VERSION,canForecast,isPrematch,predict};
 if(typeof document!=='undefined'){
-document.querySelectorAll('[data-day]').forEach(b=>b.addEventListener('click',()=>{dateFilter=b.dataset.day;document.querySelectorAll('[data-day]').forEach(x=>x.classList.toggle('active',x===b));render()}));
-document.querySelectorAll('[data-hstatus]').forEach(b=>b.addEventListener('click',()=>{historyFilter=b.dataset.hstatus;document.querySelectorAll('[data-hstatus]').forEach(x=>x.classList.toggle('active',x===b));renderHistory()}));
+document.querySelectorAll('[data-hstatus]').forEach(button=>button.addEventListener('click',()=>{
+  historyFilter=button.dataset.hstatus;
+  document.querySelectorAll('[data-hstatus]').forEach(other=>other.classList.toggle('active',other===button));
+  renderHistory();
+}));
 
-document.querySelectorAll('[data-league]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.league;filters.leagues.has(k)?filters.leagues.delete(k):filters.leagues.add(k);saveFilters();render();}));
-document.querySelectorAll('[data-market]').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.market;filters.markets.has(k)?filters.markets.delete(k):filters.markets.add(k);saveFilters();render();}));
-document.querySelector('#resetFilters').addEventListener('click',()=>{filters={leagues:new Set(ALL_LEAGUES),markets:new Set(ALL_MARKETS)};saveFilters();render();});
+const disclosures=[...document.querySelectorAll('.filter-dropdown')];
+function closeFilters(except=null){
+  disclosures.forEach(filter=>{if(filter!==except)filter.open=false;});
+}
+disclosures.forEach(filter=>filter.addEventListener('toggle',()=>{
+  if(filter.open)closeFilters(filter);
+}));
+document.addEventListener('click',event=>{
+  if(!disclosures.some(filter=>filter.contains(event.target)))closeFilters();
+});
+function applyFilters(){
+  saveFilters();
+  render();
+}
+for(const [attribute,group] of [['league','leagues'],['market','markets']]){
+  document.querySelectorAll(`[data-${attribute}]`).forEach(input=>input.addEventListener('change',()=>{
+    const option=input.dataset[attribute];
+    if(input.checked)filters[group].add(option);
+    else filters[group].delete(option);
+    applyFilters();
+  }));
+}
+document.querySelectorAll('[data-filter-group]').forEach(button=>button.addEventListener('click',()=>{
+  const {filterGroup,selection}=button.dataset;
+  const options=filterGroup==='leagues'?ALL_LEAGUES:ALL_MARKETS;
+  filters[filterGroup]=new Set(selection==='all'?options:[]);
+  applyFilters();
+}));
+document.getElementById('dateFilter').addEventListener('change',event=>{
+  filters.date=event.target.value;
+  applyFilters();
+});
+document.getElementById('resetFilters').addEventListener('click',()=>{
+  filters=defaultFilters();
+  applyFilters();
+});
 document.querySelector('#closeModal').addEventListener('click',()=>document.querySelector('#modal').hidden=true);
 document.querySelector('#modal').addEventListener('click',e=>{if(e.target.id==='modal')e.currentTarget.hidden=true;});
-document.addEventListener('keydown',e=>{if(e.key==='Escape')document.querySelector('#modal').hidden=true;});
+document.addEventListener('keydown',event=>{
+  if(event.key!=='Escape'||event.defaultPrevented)return;
+  const modal=document.getElementById('modal');
+  if(!modal.hidden){
+    modal.hidden=true;
+    return;
+  }
+  const expanded=disclosures.find(filter=>filter.open);
+  if(expanded){
+    event.preventDefault();
+    expanded.open=false;
+    expanded.querySelector('summary').focus();
+  }
+});
 document.querySelector('#refresh').addEventListener('click',refresh);
+const navButtons=[...document.querySelectorAll('.bottom-nav button')];
 function showView(view){
- document.querySelectorAll('.app-view').forEach(el=>el.hidden=el.id!==view);
- const links={viewInicio:'navHome',viewFiltros:'navMarkets',viewHistorico:'navSaved',viewDatos:'navInfo'};
- document.querySelectorAll('.bottom-nav button').forEach(el=>{const active=el.id===links[view];el.classList.toggle('selected',active);el.setAttribute('aria-current',active?'page':'false');});
- window.scrollTo({top:0,behavior:'instant'});
- if(view==='viewDatos'&&typeof window.matchlabLoadDashboard==='function')window.matchlabLoadDashboard();
+  closeFilters();
+  document.querySelectorAll('.app-view').forEach(element=>element.hidden=element.id!==view);
+  navButtons.forEach(button=>{
+    const active=button.getAttribute('aria-controls')===view;
+    button.classList.toggle('selected',active);
+    if(active)button.setAttribute('aria-current','page');
+    else button.removeAttribute('aria-current');
+  });
+  window.scrollTo({top:0,behavior:'instant'});
+  if(view==='viewDatos')window.matchlabLoadDashboard?.();
+  if(view==='viewNoticias')window.matchlabLoadNews?.();
 }
-[['navHome','viewInicio'],['navMarkets','viewFiltros'],['navSaved','viewHistorico'],['navInfo','viewDatos']].forEach(([id,view])=>document.getElementById(id).addEventListener('click',()=>showView(view)));
+navButtons.forEach(button=>button.addEventListener('click',()=>showView(button.getAttribute('aria-controls'))));
 refresh();
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
 

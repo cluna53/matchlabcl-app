@@ -12,6 +12,13 @@ python3 -m http.server 8000
 
 Abre `http://localhost:8000`. La interfaz usa los snapshots versionados y no requiere claves en el navegador. En el Mac de desarrollo, el acceso directo MatchLab DEV arranca el servidor en `http://127.0.0.1:8765/` con recarga automática y sin caché. Si el calendario ha superado 30 horas, se muestran los datos disponibles y se suspenden los pronósticos nuevos hasta actualizarlo. Cuando existe una captura archivada, el análisis muestra esa captura.
 
+## Interfaz de P0.1
+
+- **Inicio** reúne calendario, análisis y filtros de competición, mercado y fecha. Competiciones y mercados admiten multiselección con controles para seleccionar o deseleccionar todo. Las preferencias se guardan en el navegador.
+- **Histórico** muestra los pronósticos registrados y su liquidación.
+- **Datos** muestra rendimiento por modelo, competición y mercado.
+- **Noticias** tiene filtros propios de competición y tema. Cada titular conserva su fuente y fecha.
+
 ## Histórico y evaluación
 
 - `data/prediction_history.json` conserva la primera captura previa al partido. Las altas incluyen `model`, `capturedAt`, `snapshot.updatedAt`, `snapshot.sha256`, las tres selecciones en `predictions` y las siete probabilidades en `distributions`. Las capturas anteriores conservan su formato.
