@@ -1,6 +1,6 @@
 # MatchLab
 
-Web móvil y PWA de análisis de fútbol con HTML, CSS y JavaScript nativos. Los partidos, resultados y tablas proceden de football-data.org. El modelo Poisson experimental estima 1X2, más/menos 2,5 goles y ambos marcan. Los titulares públicos aportan contexto. Consulta [AGENTS.md](AGENTS.md) para las reglas de desarrollo y la arquitectura.
+Web móvil y PWA de análisis de fútbol con HTML, CSS y JavaScript nativos. Los partidos, resultados y tablas proceden de football-data.org. El modelo Poisson experimental estima 1X2, más/menos 2,5 goles y ambos marcan. Los titulares públicos aportan contexto. Consulta [AGENTS.md](AGENTS.md) para las reglas de desarrollo y la arquitectura y [OPERACION.md](OPERACION.md) para publicación y rollback.
 
 ## Desarrollo local
 
@@ -10,7 +10,7 @@ Requiere Python 3.12 y Node.js 22 para reproducir la configuración de CI. Desde
 python3 -m http.server 8000
 ```
 
-Abre `http://localhost:8000`. La interfaz usa los snapshots versionados y no requiere claves en el navegador. Si el calendario ha superado 30 horas, se muestran los datos disponibles y se suspenden los pronósticos nuevos hasta actualizarlo. Cuando existe una captura archivada, el análisis muestra esa captura.
+Abre `http://localhost:8000`. La interfaz usa los snapshots versionados y no requiere claves en el navegador. En el Mac de desarrollo, el acceso directo MatchLab DEV arranca el servidor en `http://127.0.0.1:8765/` con recarga automática y sin caché. Si el calendario ha superado 30 horas, se muestran los datos disponibles y se suspenden los pronósticos nuevos hasta actualizarlo. Cuando existe una captura archivada, el análisis muestra esa captura.
 
 ## Histórico y evaluación
 
@@ -24,7 +24,7 @@ El workflow **Actualizar datos, noticias y pronósticos** se programa a las 07:1
 
 Configura el secreto `FOOTBALL_DATA_TOKEN` en GitHub Actions y usa el plan gratuito. Los diagnósticos manuales de API-Football y FootyStats tienen sus propios secretos opcionales. Ejecuta los diagnósticos solo cuando necesites verificar una fuente. [Plan gratuito de football-data.org](https://www.football-data.org/pricing)
 
-El despliegue automatizado de Pages requiere aprobación del propietario y dos pasos de configuración. Selecciona **Settings → Pages → Source → GitHub Actions** y establece la variable de repositorio `MATCHLAB_DEPLOY_PAGES=true`. Entonces el workflow desplegará los recursos públicos de la revisión publicada en el entorno `github-pages`. Mantén la variable desactivada hasta aprobar el cambio. Los commits enviados con `GITHUB_TOKEN` no disparan por sí mismos una compilación de Pages configurada desde una rama. [Documentación de GitHub sobre GITHUB_TOKEN](https://docs.github.com/en/actions/concepts/security/github_token)
+El despliegue automatizado de Pages requiere aprobación del propietario y dos pasos de configuración. Selecciona **Settings → Pages → Source → GitHub Actions** y establece la variable de repositorio `MATCHLAB_DEPLOY_PAGES=true`. Entonces el workflow desplegará los recursos públicos de la revisión publicada en el entorno `github-pages`. Mantén la variable desactivada hasta aprobar el cambio. Usa el modo manual `publish_only` para publicar el estado aprobado de `main` sin solicitar datos a los proveedores. El modo `refresh` actualiza los datos y despliega la revisión generada. Los commits enviados con `GITHUB_TOKEN` no disparan por sí mismos una compilación de Pages configurada desde una rama. [Documentación de GitHub sobre GITHUB_TOKEN](https://docs.github.com/en/actions/concepts/security/github_token)
 
 ## Pruebas
 
