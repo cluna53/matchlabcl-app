@@ -1,26 +1,57 @@
 /* MatchLab v1.2. Real fixtures and transparent experimental Poisson probabilities. */
 const ALL_LEAGUES=['LaLiga','Premier','Championship','Champions League','Serie A','Eredivisie'];
 const ALL_MARKETS=['1X2','Goles','BTTS','Córners','Tarjetas','Jugadores'];
+const MODEL_VERSION='poisson-v10';
+const MAX_SNAPSHOT_AGE=30*60*60*1000;
 const STORAGE_KEY='matchlab-filters-v4';
 let snapshot=null;
 let predictionArchive={records:{}};
+let archiveUnavailable=false, calendarUnavailable=false;
+let archiveCached=false, calendarCached=false, refreshRequest=0;
 let dateFilter="7",historyFilter="all";
 let filters=loadFilters();
 function loadFilters(){try{const f=JSON.parse(localStorage.getItem(STORAGE_KEY));if(f&&Array.isArray(f.leagues)&&Array.isArray(f.markets))return {leagues:new Set(f.leagues.filter(x=>ALL_LEAGUES.includes(x))),markets:new Set(f.markets.filter(x=>ALL_MARKETS.includes(x)))};}catch{}return {leagues:new Set(ALL_LEAGUES),markets:new Set(ALL_MARKETS)};}
 function saveFilters(){try{localStorage.setItem(STORAGE_KEY,JSON.stringify({leagues:[...filters.leagues],markets:[...filters.markets]}));}catch{}}
 function esc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
-function crest(team){const name=team?.name||'Equipo';const initials=name.split(' ').map(s=>s[0]).slice(0,2).join('').toUpperCase();const url=team?.crest;const valid=typeof url==='string'&&/^https:\/\//i.test(url);return `<span class="crest" title="${esc(name)}"><span class="crest-fallback">${esc(initials)}</span>${valid?`<img src="${esc(url)}" alt="Escudo de ${esc(name)}" loading="lazy" onerror="this.remove()">`:''}</span>`;}
+function externalImage(value){
+  try{
+    const url=new URL(value);
+    return url.protocol==='https:'&&url.hostname&&!url.username&&!url.password?url.href:null;
+  }catch{return null;}
+}
+function crest(team){
+  const name=team?.name||'Equipo';
+  const initials=name.split(' ').map(part=>part[0]).slice(0,2).join('').toUpperCase();
+  const url=externalImage(team?.crest);
+  return `<span class="crest" title="${esc(name)}"><span class="crest-fallback">${esc(initials)}</span>${url?`<img src="${esc(url)}" alt="Escudo de ${esc(name)}" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}</span>`;
+}
 function formatDate(value){if(!value)return 'Hora pendiente';const d=new Date(value);return Number.isNaN(d.valueOf())?'Hora pendiente':new Intl.DateTimeFormat('es-ES',{day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'Europe/Madrid'}).format(d)+' (España)';}
 function syncFilters(){document.querySelectorAll('[data-league]').forEach(b=>{const on=filters.leagues.has(b.dataset.league);b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});document.querySelectorAll('[data-market]').forEach(b=>{const on=filters.markets.has(b.dataset.market);b.classList.toggle('active',on);b.setAttribute('aria-pressed',String(on));});document.querySelector('#leagueCount').textContent=`${filters.leagues.size} seleccionadas`;document.querySelector('#marketCount').textContent=`${filters.markets.size} seleccionados`;}
-function statusMessage(){const box=document.querySelector('#dataStatus');if(!snapshot||!snapshot.updatedAt){box.innerHTML='<strong>Configuración pendiente</strong><div>Para mostrar partidos reales, añade la clave gratuita en GitHub → Settings → Secrets and variables → Actions y ejecuta la actualización. No mostramos partidos inventados.</div>';return;}const time=new Date(snapshot.updatedAt);const stamp=Number.isNaN(time.valueOf())?'desconocida':time.toLocaleString('es-ES',{dateStyle:'medium',timeStyle:'short'});const errors=Object.keys(snapshot.errors||{});box.innerHTML=`<strong>Datos reales · ${esc(snapshot.source||'football-data.org')}</strong><div>Última sincronización: ${esc(stamp)}. Calendario de los próximos 14 días; no es información en directo.</div>${errors.length?`<div>Advertencia: algunos datos no se pudieron obtener (${esc(errors.join(', '))}).</div>`:''}<div>La disponibilidad de cada competición depende de la cobertura y permisos de tu cuenta API.</div>`;}
+function statusMessage(){const box=document.querySelector('#dataStatus');if(!snapshot||!snapshot.updatedAt){box.innerHTML='<strong>Configuración pendiente</strong><div>Para mostrar partidos reales, añade la clave gratuita en GitHub → Settings → Secrets and variables → Actions y ejecuta la actualización. No mostramos partidos inventados.</div>';return;}const time=new Date(snapshot.updatedAt);const stamp=Number.isNaN(time.valueOf())?'desconocida':time.toLocaleString('es-ES',{dateStyle:'medium',timeStyle:'short',timeZone:'Europe/Madrid'});const errors=Object.keys(snapshot.errors||{});box.innerHTML=`<strong>Datos reales · ${esc(snapshot.source||'football-data.org')}</strong><div>Última sincronización: ${esc(stamp)}. Calendario de los próximos 14 días; no es información en directo.</div>${snapshotIsFresh(snapshot.updatedAt)?'':'<div>Datos desactualizados. Los pronósticos nuevos requieren una sincronización reciente.</div>'}${errors.length?`<div>Advertencia: algunos datos no se pudieron obtener (${esc(errors.join(', '))}).</div>`:''}<div>La disponibilidad de cada competición depende de la cobertura y permisos de tu cuenta API.</div>`;}
 function render(){syncFilters();statusMessage();const list=(snapshot?.matches||[]).filter(m=>filters.leagues.has(m.league)&&matchDateVisible(m));document.querySelector('#resultCount').textContent=`(${list.length})`;document.querySelector('#matches').innerHTML=list.length?list.map(m=>`<article class="match-card"><div class="match-top"><span class="league-label">${esc(m.league.toUpperCase())}</span><span class="kickoff">${esc(formatDate(m.utcDate))}</span></div><div class="teams"><div class="team">${crest(m.home)}<span>${esc(m.home?.name)}</span></div><span class="vs">VS</span><div class="team away"><span>${esc(m.away?.name)}</span>${crest(m.away)}</div></div><div class="match-bottom"><span class="demo-chip">${esc(m.status==='FINISHED'?'FINALIZADO':'PARTIDO REAL')}</span><button class="analyze" data-match="${esc(m.id)}">Ver análisis ↗</button></div></article>`).join(''):`<div class="empty-state">${!snapshot?.updatedAt?'Todavía no hay datos sincronizados. Configura la API en GitHub.':!filters.leagues.size?'Selecciona alguna liga.':'No hay encuentros disponibles para los filtros elegidos en los próximos 14 días. Comprueba el estado de la sincronización y la cobertura de tu cuenta API.'}</div>`;document.querySelectorAll('[data-match]').forEach(b=>b.addEventListener('click',()=>{const m=list.find(x=>String(x.id)===b.dataset.match);if(m)openMatch(m);}));renderHistory();}
 function tableRow(m,side){const id=m[side]?.id;return (snapshot?.standings?.[m.league]||[]).find(r=>r.teamId===id);}
 function fmt(v){return Number.isFinite(v)?String(v):'—';}
 function factorial(n){let out=1;for(let i=2;i<=n;i++)out*=i;return out;}
 function poisson(k,lambda){return Math.exp(-lambda)*Math.pow(lambda,k)/factorial(k);}
-function predict(m){
+function isPrematch(match, now=Date.now()){
+  const kickoff=Date.parse(match.utcDate);
+  return Number.isInteger(match.id)&&['SCHEDULED','TIMED'].includes(match.status)&&kickoff>now;
+}
+function snapshotIsFresh(updatedAt, now=Date.now()){
+  const age=now-Date.parse(updatedAt);
+  return age>=0&&age<=MAX_SNAPSHOT_AGE;
+}
+function canForecast(match, data, now=Date.now()){
+  if(!isPrematch(match,now)||!snapshotIsFresh(data?.updatedAt,now))return false;
+  if(data.history?.[match.league]?.some(result=>result.id===match.id))return false;
+  if(!data.freshness)return !data.errors?.[match.league]&&!data.errors?.[match.league+' history'];
+  const {fixtures,history}=data.freshness[match.league]||{};
+  return !data.errors?.[match.league]&&!data.errors?.[match.league+' history']&&
+    snapshotIsFresh(fixtures,now)&&snapshotIsFresh(history,now);
+}
+function predict(m,data=snapshot,markets=filters.markets){
   const kickoff=Date.parse(m.utcDate||'');
-  const history=(snapshot?.history?.[m.league]||[]).filter(r=>Number.isInteger(r.homeGoals)&&Number.isInteger(r.awayGoals)&&Number.isInteger(r.homeId)&&Number.isInteger(r.awayId)&&Number.isFinite(Date.parse(r.date))&&(!Number.isFinite(kickoff)||Date.parse(r.date)<kickoff));
+  const history=(data?.history?.[m.league]||[]).filter(r=>Number.isInteger(r.homeGoals)&&Number.isInteger(r.awayGoals)&&Number.isInteger(r.homeId)&&Number.isInteger(r.awayId)&&Number.isFinite(Date.parse(r.date))&&(!Number.isFinite(kickoff)||Date.parse(r.date)<kickoff));
   const hId=m.home?.id,aId=m.away?.id;
   const home=history.filter(r=>r.homeId===hId||r.awayId===hId);
   const away=history.filter(r=>r.homeId===aId||r.awayId===aId);
@@ -55,10 +86,10 @@ function predict(m){
   let win=0,draw=0,loss=0,over=0,btts=0;
   for(let i=0;i<16;i++)for(let j=0;j<16;j++){const pr=ph[i]*pa[j];if(i>j)win+=pr;else if(i===j)draw+=pr;else loss+=pr;if(i+j>=3)over+=pr;if(i>0&&j>0)btts+=pr;}
   const candidates=[{market:'1X2',name:'Victoria local',p:win},{market:'1X2',name:'Empate',p:draw},{market:'1X2',name:'Victoria visitante',p:loss},{market:'Goles',name:'Más de 2,5 goles',p:over},{market:'Goles',name:'Menos de 2,5 goles',p:1-over},{market:'BTTS',name:'Ambos marcan · Sí',p:btts},{market:'BTTS',name:'Ambos marcan · No',p:1-btts}];
-  const selected=['1X2','BTTS','Goles'].filter(market=>filters.markets.has(market)).map(market=>candidates.filter(x=>x.market===market).sort((a,b)=>b.p-a.p)[0]).filter(Boolean);
+  const selected=['1X2','BTTS','Goles'].filter(market=>markets.has(market)).map(market=>candidates.filter(x=>x.market===market).sort((a,b)=>b.p-a.p)[0]).filter(Boolean);
   // Cards and corners require verified event-level data and a separately validated model.
   const limited=Math.min(home.length,away.length)<10||Math.min(venueHome.length,venueAway.length)<4;
-  return {selected,xh,xa,homeCount:home.length,awayCount:away.length,total:history.length,limited,venueHomeCount:venueHome.length,venueAwayCount:venueAway.length,leagueHome,leagueAway,hFor,hAgainst,aFor,aAgainst,adjusted:Math.abs(xh-rawHome)>0.001||Math.abs(xa-rawAway)>0.001};
+  return {selected,candidates,xh,xa,homeCount:home.length,awayCount:away.length,total:history.length,limited,venueHomeCount:venueHome.length,venueAwayCount:venueAway.length,leagueHome,leagueAway,hFor,hAgainst,aFor,aAgainst,adjusted:Math.abs(xh-rawHome)>0.001||Math.abs(xa-rawAway)>0.001};
 }
 function explainPrediction(x,p,m){
  const total=p.xh+p.xa;
@@ -105,8 +136,25 @@ function openMatch(m){
   const home=tableRow(m,'home'),away=tableRow(m,'away');
   const rows=[['Posición','position'],['Jugados','played'],['Victorias','won'],['Empates','draw'],['Derrotas','lost'],['Goles a favor','goalsFor'],['Goles en contra','goalsAgainst'],['Puntos','points']];
   let html='<p class="analysis-paragraph">Datos reales de la competición. Las probabilidades son estimaciones experimentales, no cuotas ni recomendaciones de apuesta.</p>';
-  const p=predict(m);
-  if(p.error){html+=`<div class="prediction-warning"><strong>Sin pronóstico</strong><p>${esc(p.error)}</p></div>`;}
+  const blockTimes=snapshot?.freshness?.[m.league];
+  const errors=snapshot?.errors||{};
+  if(errors[m.league]||errors[m.league+' history']||errors[m.league+' standings']){
+    html+=`<p class="analysis-paragraph">Actualización parcial. Calendario: ${esc(formatDate(blockTimes?.fixtures))}. Resultados: ${esc(formatDate(blockTimes?.history))}. Clasificación: ${esc(formatDate(blockTimes?.standings))}.</p>`;
+  }
+  const archived=predictionArchive.records[String(m.id)];
+  const p=archived||calendarUnavailable||calendarCached||!canForecast(m,snapshot)?null:predict(m);
+  if(archived){
+    const selections=canonicalEntries(archived).filter(([name])=>filters.markets.has(canonicalMarket(name)));
+    html+=`<div class="prediction-warning"><strong>Pronóstico archivado</strong><p>${esc(archived.model)} · ${esc(formatDate(archived.capturedAt))}</p></div>`;
+    html+=selections.map(([name,probability])=>`<article class="prediction-card"><div class="prediction-card-main"><strong>${esc(name)}</strong><span class="prediction-percent">${Math.round(probability*100)}%</span></div></article>`).join('')
+      ||'<p class="analysis-paragraph">Activa los mercados correspondientes en Filtros para ver las selecciones.</p>';
+  }
+  else if(!p){
+    const reason=isPrematch(m)?'Los datos de la competición requieren una actualización.':'El partido ha comenzado o carece de un horario y estado válidos.';
+    const archiveNotice=archiveUnavailable?'No se pudo consultar el histórico.':'No hay pronóstico archivado.';
+    html+=`<div class="prediction-warning"><strong>Sin pronóstico disponible</strong><p>${reason} ${archiveNotice}</p></div>`;
+  }
+  else if(p.error){html+=`<div class="prediction-warning"><strong>Sin pronóstico</strong><p>${esc(p.error)}</p></div>`;}
   else if(!p.selected.length){html+='<div class="prediction-warning">Selecciona 1X2, Goles o BTTS en los filtros para ver predicciones.</div>';}
   else{
     html+=`<div class="prediction-summary prediction-summary-v6"><div class="prediction-summary-top"><span class="eyebrow">PROYECCIÓN DE GOLES</span><span class="sample-pill">${p.limited?'Muestra reducida':'Modelo experimental'}</span></div><div class="expected-total"><strong>${(p.xh+p.xa).toFixed(2).replace('.',',')}</strong><span>goles esperados<br>en total</span></div><div class="expected-split"><div><span>${esc(m.home?.name)}</span><b>${p.xh.toFixed(2).replace('.',',')}</b></div><div class="expected-divider">+</div><div><span>${esc(m.away?.name)}</span><b>${p.xa.toFixed(2).replace('.',',')}</b></div></div><small>Basado en ${p.total} resultados de la competición, ${p.homeCount} del local y ${p.awayCount} del visitante (histórico disponible de hasta 120 días). ${p.limited?'La muestra por equipo es reducida: incertidumbre elevada.':'El modelo todavía no está calibrado con resultados futuros.'}</small></div>`;
@@ -121,7 +169,46 @@ function openMatch(m){
   html+='<p class="analysis-paragraph">Córners, tarjetas y jugadores no tienen datos suficientes en esta API. El modelo usa un supuesto Poisson independiente, no incorpora alineaciones, lesiones ni cuotas, y no está validado con backtesting.</p>';
   document.querySelector('#modalContent').innerHTML=html;document.querySelector('#modal').hidden=false;
 }
-async function refresh(){const box=document.querySelector('#dataStatus');box.textContent='Cargando la última publicación…';try{const response=await fetch(`./data/football.json?refresh=${Date.now()}`,{cache:'no-store'});if(!response.ok)throw new Error(`HTTP ${response.status}`);const data=await response.json();if(!data||!Array.isArray(data.matches))throw new Error('Formato de datos inválido');snapshot=data;try{const historyResponse=await fetch(`./data/prediction_history.json?refresh=${Date.now()}`,{cache:'no-store'});if(historyResponse.ok){const archive=await historyResponse.json();predictionArchive=archive&&archive.records?archive:{records:{}};}else predictionArchive={records:{}};}catch{predictionArchive={records:{}};}render();}catch(e){snapshot=null;render();box.innerHTML=`<strong>No se pudieron cargar los datos.</strong><div>${esc(e.message)}. Comprueba que data/football.json está publicado en GitHub Pages.</div>`;}}
+async function loadJSON(url){
+  const response=await fetch(url,{cache:'no-store'});
+  if(!response.ok)throw new Error(`HTTP ${response.status}`);
+  const data=await response.json();
+  const cached=response.headers?.get('X-MatchLab-Cache')==='offline';
+  return {data,cached};
+}
+async function refresh(){
+  const request=++refreshRequest;
+  const box=document.querySelector('#dataStatus');
+  box.textContent='Cargando la última publicación…';
+  const [calendar,archive]=await Promise.allSettled([
+    loadJSON('./data/football.json').then(({data,cached})=>{
+      if(!Array.isArray(data?.matches))throw new Error('Calendario no válido');
+      return {data,cached};
+    }),
+    loadJSON('./data/prediction_history.json').then(({data,cached})=>{
+      if(!data?.records||typeof data.records!=='object'||Array.isArray(data.records))throw new Error('Histórico no válido');
+      return {data,cached};
+    }),
+  ]);
+  if(request!==refreshRequest)return;
+  archiveUnavailable=archive.status==='rejected';
+  calendarUnavailable=calendar.status==='rejected';
+  if(!archiveUnavailable){
+    predictionArchive=archive.value.data;
+    archiveCached=archive.value.cached;
+  }
+  if(!calendarUnavailable){
+    snapshot=calendar.value.data;
+    calendarCached=calendar.value.cached;
+  }
+  render();
+  if(calendar.value?.cached||archive.value?.cached){
+    box.insertAdjacentHTML('beforeend','<div>Sin conexión con la publicación. Se muestran datos guardados en este dispositivo.</div>');
+  }
+  if(calendar.status==='rejected'){
+    box.insertAdjacentHTML('beforeend',`<div role="alert">No se pudo actualizar el calendario. ${snapshot?'Se muestran los datos de la última carga.':'Consulta el Histórico para ver los pronósticos registrados.'}</div>`);
+  }
+}
 
 function matchDateVisible(m){
  if(dateFilter==='all')return true;
@@ -147,7 +234,7 @@ function renderHistory(){
  const results=current.flatMap(r=>canonicalEntries(r).filter(([name])=>filters.markets.has(canonicalMarket(name))&&typeof r.result.hits?.[name]==='boolean').map(([name])=>r.result.hits[name]));
  const hits=results.filter(Boolean).length;
  document.querySelector('#historyCount').textContent=`(${all.length})`;
- document.querySelector('#historySummary').innerHTML=`<div class="history-stat"><b>${current.length}</b><span>Partidos evaluados · modelo v1.0</span></div><div class="history-stat"><b>${results.length?Math.round(hits/results.length*100)+'%':'—'}</b><span>Aciertos v1.0 · ${hits}/${results.length} mercados</span></div>`;
+ document.querySelector('#historySummary').innerHTML=`${archiveUnavailable?'<p role="alert">No se pudo actualizar el histórico. Vuelve a intentarlo en Inicio.</p>':''}${archiveCached?'<p>Histórico guardado en este dispositivo.</p>':''}<div class="history-stat"><b>${current.length}</b><span>Partidos evaluados · modelo v1.0</span></div><div class="history-stat"><b>${results.length?Math.round(hits/results.length*100)+'%':'—'}</b><span>Aciertos v1.0 · ${hits}/${results.length} mercados</span></div>`;
  const rows=all.filter(r=>historyFilter==='all'||(historyFilter==='settled'?!!r.result:!r.result));
  document.querySelector('#historyList').innerHTML=rows.length?rows.map(r=>{
   const done=!!r.result,score=done?`${r.result.homeGoals}–${r.result.awayGoals}`:'Pendiente';
@@ -156,6 +243,8 @@ function renderHistory(){
   return `<details class="history-card"><summary><div class="history-top"><span class="league-label">${esc(r.league||'')}</span><span class="kickoff">${esc(formatDate(r.utcDate))}</span></div><div class="history-title">${esc(r.homeName||'Local')} – ${esc(r.awayName||'Visitante')}</div><div class="history-top"><span>${esc(score)}</span><span>${legacy?'Histórico anterior · ':''}Ver ${entries.length} mercados ▾</span></div></summary><div class="history-markets">${legacy?'<p class="history-legacy">Registro de una versión anterior. Se muestra la opción de mayor probabilidad por mercado; no se incluye en el porcentaje de aciertos de v1.0.</p>':''}${entries.map(([name,prob])=>{const hit=r.result?.hits?.[name],state=hit===true?'hit':hit===false?'miss':'pending';return `<div class="history-market ${state}"><div><strong>${esc(name)}</strong><small>${Math.round(Number(prob)*100)}% antes del partido</small></div><span>${state==='hit'?'✓ Acertado':state==='miss'?'✕ Fallado':'◷ Pendiente'}</span></div>`}).join('')||'<p>Sin mercados seleccionados.</p>'}</div></details>`;
  }).join(''):'<div class="empty-state">No hay pronósticos en esta categoría. Los partidos se evalúan después de finalizar.</div>';
 }
+if(typeof module==='object'&&module.exports)module.exports={MODEL_VERSION,canForecast,isPrematch,predict};
+if(typeof document!=='undefined'){
 document.querySelectorAll('[data-day]').forEach(b=>b.addEventListener('click',()=>{dateFilter=b.dataset.day;document.querySelectorAll('[data-day]').forEach(x=>x.classList.toggle('active',x===b));render()}));
 document.querySelectorAll('[data-hstatus]').forEach(b=>b.addEventListener('click',()=>{historyFilter=b.dataset.hstatus;document.querySelectorAll('[data-hstatus]').forEach(x=>x.classList.toggle('active',x===b));renderHistory()}));
 
@@ -176,3 +265,5 @@ function showView(view){
 [['navHome','viewInicio'],['navMarkets','viewFiltros'],['navSaved','viewHistorico'],['navInfo','viewDatos']].forEach(([id,view])=>document.getElementById(id).addEventListener('click',()=>showView(view)));
 refresh();
 if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
+
+}

@@ -5,9 +5,10 @@ key=os.environ.get('API_FOOTBALL_KEY','').strip()
 if not key:
     raise SystemExit('ERROR: API_FOOTBALL_KEY is not configured.')
 base='https://v3.football.api-sports.io'
-headers={'x-apisports-key':key,'User-Agent':'MatchLab-coverage-check/1.0'}
+headers={'User-Agent':'MatchLab-coverage-check/1.0'}
 def get(path):
     req=urllib.request.Request(base+path,headers=headers)
+    req.add_unredirected_header('x-apisports-key',key)
     try:
         with urllib.request.urlopen(req,timeout=25) as response: return json.load(response)
     except urllib.error.HTTPError as e: return {'errors':{'http':e.code}}

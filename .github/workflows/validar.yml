@@ -1,0 +1,44 @@
+name: Validar MatchLab
+
+on:
+  pull_request:
+  push:
+    branches-ignore:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: matchlab-ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+      - name: Validar sintaxis, histórico y evaluación
+        run: |
+          for f in *.js scripts/*.js; do node --check "$f"; done
+          python -B -m unittest discover -s tests -v
+          node --test tests/*.test.cjs
+      - name: Instalar Chromium y WebKit para pruebas móviles
+        run: |
+          npm install --prefix "$RUNNER_TEMP/browser" --no-audit --no-fund --save-exact playwright@1.62.1
+          "$RUNNER_TEMP/browser/node_modules/.bin/playwright" install --with-deps chromium webkit
+      - name: Probar la aplicación y la PWA en navegadores
+        env:
+          NODE_PATH: ${{ runner.temp }}/browser/node_modules
+        run: node tests/browser.cjs
