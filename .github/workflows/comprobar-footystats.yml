@@ -9,6 +9,7 @@ permissions:
 
 jobs:
   comprobar:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
 
     steps:
@@ -43,7 +44,6 @@ jobs:
 
           if response.get("success") is not True:
               print("La API no confirmó el acceso")
-              print("Respuesta:", response.get("message", "Sin detalle"))
               raise SystemExit(1)
 
           leagues = response.get("data") or []

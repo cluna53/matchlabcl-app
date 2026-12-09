@@ -1,61 +1,95 @@
 #!/usr/bin/env python3
-"""Append-only prematch predictions and delayed settlement, without hindsight.
-Run AFTER update_data.py and commit data/prediction_history.json with football.json.
-"""
+"""Archive original prematch forecasts and settle verified results."""
+import argparse
+from copy import deepcopy
 import datetime as dt
+import hashlib
 import json
 from pathlib import Path
 import subprocess
 
-ROOT=Path(__file__).resolve().parents[1]
-PATH=ROOT/'data'/'prediction_history.json'
-DATA=ROOT/'data'/'football.json'
-now=dt.datetime.now(dt.timezone.utc)
-raw=json.loads(DATA.read_text(encoding='utf-8'))
-archive=json.loads(PATH.read_text(encoding='utf-8')) if PATH.exists() else {'schema':1,'records':{}}
-records=archive.setdefault('records',{})
-finished={}
-for league, rows in (raw.get('history') or {}).items():
-    for row in rows:
-        if isinstance(row.get('id'),int): finished[str(row['id'])]=(row['homeGoals'],row['awayGoals'])
-for match in raw.get('matches',[]):
-    if match.get('status')=='FINISHED':
-        score=match.get('score') or {}
-        if isinstance(score.get('home'),int) and isinstance(score.get('away'),int):
-            finished[str(match['id'])]=(score['home'],score['away'])
+from archive_integrity import MARKETS, actual_choices, atomic_json, instant, valid_score, validate_append
 
-def hit(name,h,a):
-    if name=='Victoria local':return h>a
-    if name=='Empate':return h==a
-    if name=='Victoria visitante':return h<a
-    if name=='Más de 2,5 goles':return h+a>=3
-    if name=='Menos de 2,5 goles':return h+a<=2
-    if name=='Ambos marcan · Sí':return h>0 and a>0
-    if name=='Ambos marcan · No':return h==0 or a==0
-    return None
+ROOT = Path(__file__).resolve().parents[1]
+UPCOMING = {'SCHEDULED', 'TIMED'}
 
-settled=0
-for key,record in records.items():
-    if record.get('result') is not None or key not in finished:continue
-    h,a=finished[key]
-    record['result']={'homeGoals':h,'awayGoals':a,'evaluatedAt':now.isoformat(),
-                      'hits':{name:hit(name,h,a) for name in record['predictions']}}
-    settled+=1
 
-# Predict only games that have NOT started. Never backfill a match after kickoff.
-new_predictions=json.loads(subprocess.check_output(['node',str(ROOT/'scripts'/'capture_predictions.js')],cwd=ROOT,text=True))
-added=0
-for key,record in new_predictions.items():
-    try: kickoff=dt.datetime.fromisoformat(record['utcDate'].replace('Z','+00:00'))
-    except (ValueError,TypeError,KeyError):continue
-    if kickoff<=now or key in records or key in finished:continue
-    # Only record a model result if all seven candidate markets can be computed.
-    if len(record['predictions'])<1:continue
-    record['capturedAt']=now.isoformat()
-    record['result']=None
-    records[key]=record
-    added+=1
-archive['updatedAt']=now.isoformat()
-PATH.parent.mkdir(parents=True,exist_ok=True)
-PATH.write_text(json.dumps(archive,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-print(f'Prediction archive: {added} prematch records added; {settled} settled; {len(records)} total.')
+def update_archive(original, snapshot, candidates, sha256, now):
+    archive = deepcopy(original)
+    records = archive['records']
+    scores = {}
+    conflicts = set()
+
+    def add_score(match_id, home, away):
+        if type(match_id) is not int or not valid_score(home, away):
+            return
+        key = str(match_id)
+        if key in scores and scores[key] != (home, away):
+            conflicts.add(key)
+        scores[key] = (home, away)
+
+    for rows in snapshot.get('history', {}).values():
+        for row in rows:
+            add_score(row.get('id'), row.get('homeGoals'), row.get('awayGoals'))
+    fixtures = {str(match['id']): match for match in snapshot['matches']}
+    for match in fixtures.values():
+        if match.get('status') == 'FINISHED' and instant(match['utcDate']) <= now:
+            score = match.get('score') or {}
+            add_score(match['id'], score.get('home'), score.get('away'))
+
+    settled = 0
+    for key, record in records.items():
+        if record.get('result') is not None or key not in scores or key in conflicts:
+            continue
+        if instant(record['utcDate']) > now:
+            continue
+        home, away = scores[key]
+        actual = actual_choices(home, away)
+        hits = {name: name == actual[market] for market, choices in MARKETS.items()
+                for name in choices if name in record['predictions']}
+        record['result'] = {'homeGoals': home, 'awayGoals': away,
+                            'evaluatedAt': now.isoformat(), 'hits': hits}
+        settled += 1
+
+    added = 0
+    for key, record in candidates.items():
+        fixture = fixtures.get(key)
+        if key in records or key in scores or not fixture or fixture.get('status') not in UPCOMING:
+            continue
+        if record['utcDate'] != fixture['utcDate'] or instant(fixture['utcDate']) <= now:
+            continue
+        if instant(record['capturedAt']) > now:
+            raise ValueError(f'Captura futura en {key}')
+        if record['snapshot'] != {'sha256': sha256, 'updatedAt': snapshot['updatedAt']}:
+            raise ValueError(f'Snapshot distinto durante la captura de {key}')
+        records[key] = record
+        added += 1
+
+    validate_append(original, archive)
+    if added or settled:
+        archive['updatedAt'] = now.isoformat()
+    return archive, added, settled, conflicts
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--snapshot', type=Path, default=ROOT / 'data/football.json')
+    parser.add_argument('--archive', type=Path, default=ROOT / 'data/prediction_history.json')
+    args = parser.parse_args()
+    original = json.loads(args.archive.read_text(encoding='utf-8'))
+    snapshot_bytes = args.snapshot.read_bytes()
+    snapshot = json.loads(snapshot_bytes)
+    candidates = json.loads(subprocess.check_output(
+        ['node', str(ROOT / 'scripts/capture_predictions.js'), str(args.snapshot)], text=True))
+    archive, added, settled, conflicts = update_archive(
+        original, snapshot, candidates, hashlib.sha256(snapshot_bytes).hexdigest(),
+        dt.datetime.now(dt.timezone.utc))
+    if conflicts:
+        print('Marcadores incompatibles pendientes de verificar:', ', '.join(sorted(conflicts)))
+    if added or settled:
+        atomic_json(args.archive, archive)
+    print(f'Histórico: {added} nuevos, {settled} liquidados, {len(archive["records"])} en total.')
+
+
+if __name__ == '__main__':
+    main()

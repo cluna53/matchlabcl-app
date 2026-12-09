@@ -1,39 +1,128 @@
+name: Actualizar datos, noticias y pronósticos
 
-name: Actualizar datos de fútbol
-
-'on':
+on:
   workflow_dispatch:
   schedule:
-    - cron: '15 7,19 * * *'
+    - cron: '15 7,13,19 * * *'
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: matchlab-publication
+  cancel-in-progress: false
 
 jobs:
-  actualizar:
+  preparar:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-
+    timeout-minutes: 20
+    outputs:
+      base: ${{ steps.base.outputs.sha }}
     steps:
-      - name: Descargar repositorio
-        uses: actions/checkout@v4
-
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          python-version: '3.11'
-
-      - name: Instalar dependencias
-        run: pip install requests
-
-      - name: Actualizar datos
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - id: base
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: '22'
+      - name: Probar regresiones y archivar el estado inicial
+        run: |
+          python -B -m unittest discover -s tests -v
+          node --test tests/*.test.cjs
+          cp data/prediction_history.json "$RUNNER_TEMP/archive.before.json"
+      - name: Actualizar calendario y resultados
         env:
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
-        run: python scripts/update_data.py
-
-      - name: Guardar datos actualizados
+        run: python -B scripts/update_data.py
+      - name: Capturar, liquidar y evaluar
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
-          git diff --cached --quiet || git commit -m "Actualizar datos de fútbol"
-          git push
+          python -B scripts/record_predictions.py
+          python -B scripts/archive_integrity.py "$RUNNER_TEMP/archive.before.json" data/prediction_history.json
+          python -B scripts/evaluate_model.py
+      - name: Actualizar titulares
+        run: python -B scripts/update_news.py
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: matchlab-data
+          retention-days: 1
+          if-no-files-found: error
+          path: |
+            data/football.json
+            data/news.json
+            data/prediction_history.json
+            data/model_evaluation.json
+
+  guardar:
+    needs: preparar
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    outputs:
+      revision: ${{ steps.commit.outputs.sha }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ needs.preparar.outputs.base }}
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: matchlab-data
+          path: data
+      - id: commit
+        name: Publicar el conjunto validado en un solo commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for file in football news prediction_history model_evaluation; do
+            test -s "data/$file.json"
+            git add -f -- "data/$file.json"
+          done
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Actualizar datos y pronósticos MatchLab'
+          fi
+          gh auth setup-git --hostname github.com
+          git push origin HEAD:refs/heads/main
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
+  empaquetar-pages:
+    if: vars.MATCHLAB_DEPLOY_PAGES == 'true'
+    needs: guardar
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ needs.guardar.outputs.revision }}
+          persist-credentials: false
+      - name: Preparar únicamente los recursos públicos
+        run: |
+          mkdir -p site/data
+          cp index.html styles.css app.js datos-panel.css datos-panel.js noticias-panel.css noticias-panel.js manifest.webmanifest icon-192.png icon-512.png sw.js site/
+          cp data/{football,news,prediction_history,model_evaluation}.json site/data/
+      - uses: actions/upload-pages-artifact@56afc609e74202658d3ffba0e8f6dda462b719fa # v3
+        with:
+          path: site
+
+  desplegar:
+    needs: empaquetar-pages
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@d6db90164ac5ed86f2b6aed7e0febac5b3c0c03e # v4

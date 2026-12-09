@@ -15,3 +15,4 @@
 .md-subtitle{color:var(--green);font-size:10px;letter-spacing:.12em;margin:-8px 0 16px;text-transform:uppercase}
 .md-selection{display:flex;flex-direction:column;gap:6px;background:#1a3023;border:1px solid #3a5d40;border-radius:15px;padding:16px;margin:16px 0}
 .md-selection>span{font-size:10px;letter-spacing:.12em;color:#c0d2c2}.md-selection strong{font-size:32px;color:var(--green)}.md-selection small{font-size:11px;color:#b8cbbd}
+.md-filters label:last-child{grid-column:1/-1}
