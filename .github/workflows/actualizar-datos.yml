@@ -136,6 +136,7 @@ jobs:
 
   desplegar:
     needs: empaquetar-pages
+    if: ${{ !cancelled() && needs.empaquetar-pages.result == 'success' }}
     runs-on: ubuntu-latest
     permissions:
       pages: write
