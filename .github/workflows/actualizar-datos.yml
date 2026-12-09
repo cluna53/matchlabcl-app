@@ -119,7 +119,8 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
-          ref: ${{ needs.guardar.outputs.revision || github.sha }}
+          # A queued rollback must keep forecasts published by intervening runs.
+          ref: ${{ needs.guardar.outputs.revision || 'main' }}
           persist-credentials: false
       - name: Preparar únicamente los recursos públicos
         run: |
