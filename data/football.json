@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-08T19:31:11.038313+00:00",
+  "updatedAt": "2026-12-09T21:35:53.376067+00:00",
   "leagues": {
     "LaLiga": {
       "code": "PD",
@@ -12,11 +12,11 @@
     },
     "Championship": {
       "code": "ELC",
-      "count": 36
+      "count": 28
     },
     "Champions League": {
       "code": "CL",
-      "count": 18
+      "count": 9
     },
     "Serie A": {
       "code": "SA",
@@ -28,363 +28,6 @@
     }
   },
   "matches": [
-    {
-      "id": 575413,
-      "league": "Champions League",
-      "utcDate": "2026-12-08T17:45:00Z",
-      "status": "IN_PLAY",
-      "matchday": 6,
-      "home": {
-        "id": 94,
-        "name": "Villarreal",
-        "crest": "https://crests.football-data.org/94.png"
-      },
-      "away": {
-        "id": 10233,
-        "name": "Sabah FK",
-        "crest": "https://crests.football-data.org/10233.png"
-      },
-      "score": {
-        "home": 3,
-        "away": 2
-      }
-    },
-    {
-      "id": 575414,
-      "league": "Champions League",
-      "utcDate": "2026-12-08T17:45:00Z",
-      "status": "IN_PLAY",
-      "matchday": 6,
-      "home": {
-        "id": 5720,
-        "name": "Viking",
-        "crest": "https://crests.football-data.org/5720.png"
-      },
-      "away": {
-        "id": 675,
-        "name": "Feyenoord",
-        "crest": "https://crests.football-data.org/675.png"
-      },
-      "score": {
-        "home": 3,
-        "away": 1
-      }
-    },
-    {
-      "id": 561990,
-      "league": "Championship",
-      "utcDate": "2026-12-08T19:45:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "home": {
-        "id": 59,
-        "name": "Blackburn",
-        "crest": "https://crests.football-data.org/59.png"
-      },
-      "away": {
-        "id": 68,
-        "name": "Norwich",
-        "crest": "https://crests.football-data.org/68.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 561991,
-      "league": "Championship",
-      "utcDate": "2026-12-08T19:45:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "home": {
-        "id": 74,
-        "name": "West Brom",
-        "crest": "https://crests.football-data.org/74.png"
-      },
-      "away": {
-        "id": 715,
-        "name": "Cardiff",
-        "crest": "https://crests.football-data.org/715.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 561992,
-      "league": "Championship",
-      "utcDate": "2026-12-08T19:45:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "home": {
-        "id": 404,
-        "name": "Wrexham",
-        "crest": "https://crests.football-data.org/404.png"
-      },
-      "away": {
-        "id": 348,
-        "name": "Charlton",
-        "crest": "https://crests.football-data.org/348.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 561993,
-      "league": "Championship",
-      "utcDate": "2026-12-08T19:45:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "home": {
-        "id": 384,
-        "name": "Millwall",
-        "crest": "https://crests.football-data.org/384.png"
-      },
-      "away": {
-        "id": 356,
-        "name": "Sheffield Utd",
-        "crest": "https://crests.football-data.org/356.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 561994,
-      "league": "Championship",
-      "utcDate": "2026-12-08T19:45:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "home": {
-        "id": 72,
-        "name": "Swansea",
-        "crest": "https://crests.football-data.org/72.png"
-      },
-      "away": {
-        "id": 60,
-        "name": "Bolton",
-        "crest": "https://crests.football-data.org/60.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 561995,
-      "league": "Championship",
-      "utcDate": "2026-12-08T19:45:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "home": {
-        "id": 69,
-        "name": "QPR",
-        "crest": "https://crests.football-data.org/69.png"
-      },
-      "away": {
-        "id": 76,
-        "name": "Wolverhampton",
-        "crest": "https://crests.football-data.org/76.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 561989,
-      "league": "Championship",
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "home": {
-        "id": 563,
-        "name": "West Ham",
-        "crest": "https://crests.football-data.org/563.png"
-      },
-      "away": {
-        "id": 343,
-        "name": "Middlesbrough",
-        "crest": "https://crests.football-data.org/343.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 561996,
-      "league": "Championship",
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "home": {
-        "id": 332,
-        "name": "Birmingham",
-        "crest": "https://crests.football-data.org/332.png"
-      },
-      "away": {
-        "id": 346,
-        "name": "Watford",
-        "crest": "https://crests.football-data.org/346.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 575415,
-      "league": "Champions League",
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "home": {
-        "id": 81,
-        "name": "Barça",
-        "crest": "https://crests.football-data.org/81.png"
-      },
-      "away": {
-        "id": 65,
-        "name": "Man City",
-        "crest": "https://crests.football-data.org/65.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 575416,
-      "league": "Champions League",
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "home": {
-        "id": 58,
-        "name": "Aston Villa",
-        "crest": "https://crests.football-data.org/58.png"
-      },
-      "away": {
-        "id": 524,
-        "name": "PSG",
-        "crest": "https://crests.football-data.org/524.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 575417,
-      "league": "Champions League",
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "home": {
-        "id": 5,
-        "name": "Bayern",
-        "crest": "https://crests.football-data.org/5.png"
-      },
-      "away": {
-        "id": 930,
-        "name": "Slavia Praha",
-        "crest": "https://crests.football-data.org/930.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 575418,
-      "league": "Champions League",
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "home": {
-        "id": 113,
-        "name": "Napoli",
-        "crest": "https://crests.football-data.org/113.png"
-      },
-      "away": {
-        "id": 851,
-        "name": "Club Brugge",
-        "crest": "https://crests.football-data.org/851.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 575419,
-      "league": "Champions League",
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "home": {
-        "id": 100,
-        "name": "Roma",
-        "crest": "https://crests.football-data.org/100.png"
-      },
-      "away": {
-        "id": 498,
-        "name": "Sporting CP",
-        "crest": "https://crests.football-data.org/498.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 575420,
-      "league": "Champions League",
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "home": {
-        "id": 66,
-        "name": "Man United",
-        "crest": "https://crests.football-data.org/66.png"
-      },
-      "away": {
-        "id": 721,
-        "name": "RB Leipzig",
-        "crest": "https://crests.football-data.org/721.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 575421,
-      "league": "Champions League",
-      "utcDate": "2026-12-08T20:00:00Z",
-      "status": "TIMED",
-      "matchday": 6,
-      "home": {
-        "id": 1899,
-        "name": "PAE AEK",
-        "crest": "https://crests.football-data.org/1899.png"
-      },
-      "away": {
-        "id": 610,
-        "name": "Galatasaray",
-        "crest": "https://crests.football-data.org/610.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
     {
       "id": 575422,
       "league": "Champions League",
@@ -431,7 +74,7 @@
       "id": 564698,
       "league": "LaLiga",
       "utcDate": "2026-12-09T19:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 8,
       "home": {
         "id": 87,
@@ -445,14 +88,14 @@
       },
       "score": {
         "home": 0,
-        "away": 0
+        "away": 5
       }
     },
     {
       "id": 561998,
       "league": "Championship",
       "utcDate": "2026-12-09T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 20,
       "home": {
         "id": 1081,
@@ -465,15 +108,15 @@
         "crest": "https://crests.football-data.org/325.png"
       },
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 1
       }
     },
     {
       "id": 561999,
       "league": "Championship",
       "utcDate": "2026-12-09T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 20,
       "home": {
         "id": 1126,
@@ -486,15 +129,15 @@
         "crest": "https://crests.football-data.org/70.png"
       },
       "score": {
-        "home": null,
-        "away": null
+        "home": 2,
+        "away": 0
       }
     },
     {
       "id": 562000,
       "league": "Championship",
       "utcDate": "2026-12-09T19:45:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 20,
       "home": {
         "id": 342,
@@ -507,15 +150,15 @@
         "crest": "https://crests.football-data.org/387.png"
       },
       "score": {
-        "home": null,
-        "away": null
+        "home": 3,
+        "away": 0
       }
     },
     {
       "id": 561997,
       "league": "Championship",
       "utcDate": "2026-12-09T20:00:00Z",
-      "status": "SCHEDULED",
+      "status": "IN_PLAY",
       "matchday": 20,
       "home": {
         "id": 340,
@@ -528,8 +171,8 @@
         "crest": "https://crests.football-data.org/328.png"
       },
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 0
       }
     },
     {
@@ -2859,8 +2502,19 @@
         "points": 25
       },
       {
-        "teamId": 92,
+        "teamId": 77,
         "position": 6,
+        "played": 15,
+        "won": 6,
+        "draw": 5,
+        "lost": 4,
+        "goalsFor": 25,
+        "goalsAgainst": 16,
+        "points": 23
+      },
+      {
+        "teamId": 92,
+        "position": 7,
         "played": 16,
         "won": 7,
         "draw": 1,
@@ -2871,7 +2525,7 @@
       },
       {
         "teamId": 94,
-        "position": 7,
+        "position": 8,
         "played": 15,
         "won": 6,
         "draw": 3,
@@ -2879,17 +2533,6 @@
         "goalsFor": 24,
         "goalsAgainst": 20,
         "points": 21
-      },
-      {
-        "teamId": 77,
-        "position": 8,
-        "played": 14,
-        "won": 5,
-        "draw": 5,
-        "lost": 4,
-        "goalsFor": 20,
-        "goalsAgainst": 16,
-        "points": 20
       },
       {
         "teamId": 263,
@@ -2938,12 +2581,12 @@
       {
         "teamId": 87,
         "position": 13,
-        "played": 14,
+        "played": 15,
         "won": 5,
         "draw": 3,
-        "lost": 6,
+        "lost": 7,
         "goalsFor": 18,
-        "goalsAgainst": 23,
+        "goalsAgainst": 28,
         "points": 18
       },
       {
@@ -3250,663 +2893,663 @@
       {
         "teamId": 76,
         "position": 1,
-        "played": 19,
-        "won": 11,
-        "draw": 5,
-        "lost": 3,
-        "goalsFor": 35,
-        "goalsAgainst": 20,
-        "points": 38
-      },
-      {
-        "teamId": 74,
-        "position": 2,
-        "played": 19,
-        "won": 11,
-        "draw": 5,
-        "lost": 3,
-        "goalsFor": 31,
-        "goalsAgainst": 18,
-        "points": 38
-      },
-      {
-        "teamId": 70,
-        "position": 3,
-        "played": 19,
+        "played": 20,
         "won": 12,
-        "draw": 2,
-        "lost": 5,
-        "goalsFor": 28,
+        "draw": 5,
+        "lost": 3,
+        "goalsFor": 36,
         "goalsAgainst": 20,
-        "points": 38
+        "points": 41
       },
       {
         "teamId": 343,
-        "position": 4,
-        "played": 19,
-        "won": 10,
+        "position": 2,
+        "played": 20,
+        "won": 11,
         "draw": 6,
         "lost": 3,
-        "goalsFor": 35,
+        "goalsFor": 37,
         "goalsAgainst": 23,
-        "points": 36
+        "points": 39
       },
       {
-        "teamId": 72,
-        "position": 5,
-        "played": 19,
-        "won": 10,
-        "draw": 3,
-        "lost": 6,
+        "teamId": 74,
+        "position": 3,
+        "played": 20,
+        "won": 11,
+        "draw": 6,
+        "lost": 3,
         "goalsFor": 32,
-        "goalsAgainst": 24,
-        "points": 33
+        "goalsAgainst": 19,
+        "points": 39
+      },
+      {
+        "teamId": 70,
+        "position": 4,
+        "played": 20,
+        "won": 12,
+        "draw": 2,
+        "lost": 6,
+        "goalsFor": 28,
+        "goalsAgainst": 22,
+        "points": 38
+      },
+      {
+        "teamId": 340,
+        "position": 5,
+        "played": 20,
+        "won": 11,
+        "draw": 5,
+        "lost": 4,
+        "goalsFor": 36,
+        "goalsAgainst": 20,
+        "points": 34
       },
       {
         "teamId": 332,
         "position": 6,
-        "played": 19,
+        "played": 20,
         "won": 9,
-        "draw": 5,
+        "draw": 6,
         "lost": 5,
-        "goalsFor": 33,
-        "goalsAgainst": 21,
-        "points": 32
+        "goalsFor": 36,
+        "goalsAgainst": 24,
+        "points": 33
       },
       {
-        "teamId": 340,
+        "teamId": 72,
         "position": 7,
-        "played": 19,
+        "played": 20,
         "won": 10,
-        "draw": 5,
-        "lost": 4,
-        "goalsFor": 35,
-        "goalsAgainst": 20,
-        "points": 31
+        "draw": 3,
+        "lost": 7,
+        "goalsFor": 33,
+        "goalsAgainst": 26,
+        "points": 33
+      },
+      {
+        "teamId": 356,
+        "position": 8,
+        "played": 20,
+        "won": 7,
+        "draw": 8,
+        "lost": 5,
+        "goalsFor": 30,
+        "goalsAgainst": 24,
+        "points": 29
       },
       {
         "teamId": 69,
-        "position": 8,
-        "played": 19,
+        "position": 9,
+        "played": 20,
         "won": 7,
         "draw": 8,
-        "lost": 4,
+        "lost": 5,
         "goalsFor": 27,
-        "goalsAgainst": 21,
+        "goalsAgainst": 22,
+        "points": 29
+      },
+      {
+        "teamId": 404,
+        "position": 10,
+        "played": 20,
+        "won": 7,
+        "draw": 8,
+        "lost": 5,
+        "goalsFor": 24,
+        "goalsAgainst": 22,
+        "points": 29
+      },
+      {
+        "teamId": 325,
+        "position": 11,
+        "played": 20,
+        "won": 8,
+        "draw": 5,
+        "lost": 7,
+        "goalsFor": 23,
+        "goalsAgainst": 22,
+        "points": 29
+      },
+      {
+        "teamId": 59,
+        "position": 12,
+        "played": 20,
+        "won": 8,
+        "draw": 5,
+        "lost": 7,
+        "goalsFor": 29,
+        "goalsAgainst": 30,
         "points": 29
       },
       {
         "teamId": 563,
-        "position": 9,
-        "played": 19,
+        "position": 13,
+        "played": 20,
         "won": 7,
         "draw": 7,
-        "lost": 5,
+        "lost": 6,
         "goalsFor": 40,
-        "goalsAgainst": 26,
-        "points": 28
-      },
-      {
-        "teamId": 356,
-        "position": 10,
-        "played": 19,
-        "won": 7,
-        "draw": 7,
-        "lost": 5,
-        "goalsFor": 28,
-        "goalsAgainst": 22,
-        "points": 28
-      },
-      {
-        "teamId": 59,
-        "position": 11,
-        "played": 19,
-        "won": 8,
-        "draw": 4,
-        "lost": 7,
-        "goalsFor": 27,
         "goalsAgainst": 28,
         "points": 28
       },
       {
         "teamId": 68,
-        "position": 12,
-        "played": 19,
-        "won": 8,
-        "draw": 3,
-        "lost": 8,
-        "goalsFor": 37,
-        "goalsAgainst": 28,
-        "points": 27
-      },
-      {
-        "teamId": 404,
-        "position": 13,
-        "played": 19,
-        "won": 6,
-        "draw": 8,
-        "lost": 5,
-        "goalsFor": 22,
-        "goalsAgainst": 22,
-        "points": 26
-      },
-      {
-        "teamId": 325,
         "position": 14,
-        "played": 19,
-        "won": 7,
-        "draw": 5,
-        "lost": 7,
-        "goalsFor": 22,
-        "goalsAgainst": 22,
-        "points": 26
+        "played": 20,
+        "won": 8,
+        "draw": 4,
+        "lost": 8,
+        "goalsFor": 39,
+        "goalsAgainst": 30,
+        "points": 28
       },
       {
         "teamId": 60,
         "position": 15,
-        "played": 19,
-        "won": 7,
+        "played": 20,
+        "won": 8,
         "draw": 3,
         "lost": 9,
-        "goalsFor": 29,
-        "goalsAgainst": 36,
-        "points": 24
+        "goalsFor": 31,
+        "goalsAgainst": 37,
+        "points": 27
       },
       {
         "teamId": 348,
         "position": 16,
-        "played": 19,
+        "played": 20,
         "won": 6,
         "draw": 5,
-        "lost": 8,
+        "lost": 9,
         "goalsFor": 20,
-        "goalsAgainst": 27,
+        "goalsAgainst": 29,
         "points": 23
       },
       {
         "teamId": 384,
         "position": 17,
-        "played": 19,
+        "played": 20,
         "won": 6,
-        "draw": 3,
+        "draw": 4,
         "lost": 10,
-        "goalsFor": 26,
-        "goalsAgainst": 32,
-        "points": 21
+        "goalsFor": 28,
+        "goalsAgainst": 34,
+        "points": 22
       },
       {
         "teamId": 715,
         "position": 18,
-        "played": 19,
+        "played": 20,
         "won": 5,
-        "draw": 6,
+        "draw": 7,
         "lost": 8,
-        "goalsFor": 31,
-        "goalsAgainst": 38,
-        "points": 21
+        "goalsFor": 32,
+        "goalsAgainst": 39,
+        "points": 22
+      },
+      {
+        "teamId": 1126,
+        "position": 19,
+        "played": 20,
+        "won": 5,
+        "draw": 4,
+        "lost": 11,
+        "goalsFor": 19,
+        "goalsAgainst": 34,
+        "points": 19
       },
       {
         "teamId": 387,
-        "position": 19,
-        "played": 19,
+        "position": 20,
+        "played": 20,
         "won": 5,
         "draw": 4,
-        "lost": 10,
+        "lost": 11,
         "goalsFor": 19,
-        "goalsAgainst": 32,
+        "goalsAgainst": 35,
         "points": 19
       },
       {
         "teamId": 346,
-        "position": 20,
-        "played": 19,
-        "won": 4,
-        "draw": 4,
-        "lost": 11,
-        "goalsFor": 14,
-        "goalsAgainst": 30,
-        "points": 16
-      },
-      {
-        "teamId": 1126,
         "position": 21,
-        "played": 19,
+        "played": 20,
         "won": 4,
-        "draw": 4,
+        "draw": 5,
         "lost": 11,
         "goalsFor": 17,
-        "goalsAgainst": 34,
-        "points": 16
+        "goalsAgainst": 33,
+        "points": 17
       },
       {
         "teamId": 328,
         "position": 22,
-        "played": 19,
+        "played": 20,
         "won": 2,
         "draw": 9,
-        "lost": 8,
+        "lost": 9,
         "goalsFor": 26,
+        "goalsAgainst": 37,
+        "points": 15
+      },
+      {
+        "teamId": 342,
+        "position": 23,
+        "played": 20,
+        "won": 3,
+        "draw": 6,
+        "lost": 11,
+        "goalsFor": 18,
         "goalsAgainst": 36,
         "points": 15
       },
       {
         "teamId": 1081,
-        "position": 23,
-        "played": 19,
+        "position": 24,
+        "played": 20,
         "won": 3,
         "draw": 5,
-        "lost": 11,
+        "lost": 12,
         "goalsFor": 20,
-        "goalsAgainst": 33,
+        "goalsAgainst": 34,
         "points": 14
-      },
-      {
-        "teamId": 342,
-        "position": 24,
-        "played": 19,
-        "won": 2,
-        "draw": 6,
-        "lost": 11,
-        "goalsFor": 15,
-        "goalsAgainst": 36,
-        "points": 12
       }
     ],
     "Champions League": [
       {
         "teamId": 86,
         "position": 1,
-        "played": 5,
-        "won": 5,
+        "played": 6,
+        "won": 6,
         "draw": 0,
         "lost": 0,
-        "goalsFor": 18,
+        "goalsFor": 22,
+        "goalsAgainst": 10,
+        "points": 18
+      },
+      {
+        "teamId": 81,
+        "position": 2,
+        "played": 6,
+        "won": 5,
+        "draw": 0,
+        "lost": 1,
+        "goalsFor": 20,
         "goalsAgainst": 8,
         "points": 15
       },
       {
-        "teamId": 524,
-        "position": 2,
-        "played": 5,
-        "won": 4,
-        "draw": 1,
-        "lost": 0,
-        "goalsFor": 22,
-        "goalsAgainst": 7,
-        "points": 13
-      },
-      {
-        "teamId": 7397,
+        "teamId": 64,
         "position": 3,
-        "played": 5,
-        "won": 4,
-        "draw": 0,
-        "lost": 1,
-        "goalsFor": 20,
-        "goalsAgainst": 6,
-        "points": 12
-      },
-      {
-        "teamId": 81,
-        "position": 4,
-        "played": 5,
-        "won": 4,
+        "played": 6,
+        "won": 5,
         "draw": 0,
         "lost": 1,
         "goalsFor": 18,
-        "goalsAgainst": 7,
-        "points": 12
+        "goalsAgainst": 10,
+        "points": 15
       },
       {
-        "teamId": 64,
-        "position": 5,
-        "played": 5,
+        "teamId": 524,
+        "position": 4,
+        "played": 6,
         "won": 4,
-        "draw": 0,
+        "draw": 2,
+        "lost": 0,
+        "goalsFor": 23,
+        "goalsAgainst": 8,
+        "points": 14
+      },
+      {
+        "teamId": 7397,
+        "position": 5,
+        "played": 6,
+        "won": 4,
+        "draw": 1,
         "lost": 1,
-        "goalsFor": 17,
-        "goalsAgainst": 10,
-        "points": 12
+        "goalsFor": 20,
+        "goalsAgainst": 6,
+        "points": 13
       },
       {
         "teamId": 90,
         "position": 6,
-        "played": 5,
+        "played": 6,
         "won": 4,
-        "draw": 0,
+        "draw": 1,
         "lost": 1,
         "goalsFor": 10,
         "goalsAgainst": 6,
-        "points": 12
-      },
-      {
-        "teamId": 57,
-        "position": 7,
-        "played": 5,
-        "won": 3,
-        "draw": 2,
-        "lost": 0,
-        "goalsFor": 9,
-        "goalsAgainst": 4,
-        "points": 11
-      },
-      {
-        "teamId": 65,
-        "position": 8,
-        "played": 5,
-        "won": 3,
-        "draw": 1,
-        "lost": 1,
-        "goalsFor": 14,
-        "goalsAgainst": 9,
-        "points": 10
+        "points": 13
       },
       {
         "teamId": 498,
-        "position": 9,
-        "played": 5,
+        "position": 7,
+        "played": 6,
         "won": 3,
-        "draw": 1,
+        "draw": 2,
         "lost": 1,
         "goalsFor": 10,
         "goalsAgainst": 6,
-        "points": 10
+        "points": 11
+      },
+      {
+        "teamId": 57,
+        "position": 8,
+        "played": 6,
+        "won": 3,
+        "draw": 2,
+        "lost": 1,
+        "goalsFor": 11,
+        "goalsAgainst": 8,
+        "points": 11
       },
       {
         "teamId": 4,
-        "position": 10,
-        "played": 5,
+        "position": 9,
+        "played": 6,
         "won": 3,
-        "draw": 1,
+        "draw": 2,
         "lost": 1,
-        "goalsFor": 8,
-        "goalsAgainst": 6,
-        "points": 10
+        "goalsFor": 9,
+        "goalsAgainst": 7,
+        "points": 11
       },
       {
         "teamId": 58,
-        "position": 11,
-        "played": 5,
+        "position": 10,
+        "played": 6,
         "won": 3,
-        "draw": 0,
+        "draw": 1,
         "lost": 2,
-        "goalsFor": 12,
-        "goalsAgainst": 7,
-        "points": 9
+        "goalsFor": 13,
+        "goalsAgainst": 8,
+        "points": 10
+      },
+      {
+        "teamId": 65,
+        "position": 11,
+        "played": 6,
+        "won": 3,
+        "draw": 1,
+        "lost": 2,
+        "goalsFor": 15,
+        "goalsAgainst": 11,
+        "points": 10
       },
       {
         "teamId": 108,
         "position": 12,
-        "played": 5,
+        "played": 6,
         "won": 3,
-        "draw": 0,
-        "lost": 2,
-        "goalsFor": 10,
-        "goalsAgainst": 6,
-        "points": 9
-      },
-      {
-        "teamId": 851,
-        "position": 13,
-        "played": 5,
-        "won": 3,
-        "draw": 0,
+        "draw": 1,
         "lost": 2,
         "goalsFor": 11,
-        "goalsAgainst": 10,
-        "points": 9
+        "goalsAgainst": 7,
+        "points": 10
+      },
+      {
+        "teamId": 78,
+        "position": 13,
+        "played": 6,
+        "won": 3,
+        "draw": 1,
+        "lost": 2,
+        "goalsFor": 7,
+        "goalsAgainst": 5,
+        "points": 10
       },
       {
         "teamId": 610,
         "position": 14,
-        "played": 5,
+        "played": 6,
         "won": 3,
-        "draw": 0,
+        "draw": 1,
         "lost": 2,
-        "goalsFor": 9,
-        "goalsAgainst": 9,
-        "points": 9
+        "goalsFor": 12,
+        "goalsAgainst": 12,
+        "points": 10
       },
       {
-        "teamId": 94,
+        "teamId": 851,
         "position": 15,
         "played": 6,
         "won": 3,
         "draw": 0,
         "lost": 3,
         "goalsFor": 12,
+        "goalsAgainst": 12,
+        "points": 9
+      },
+      {
+        "teamId": 94,
+        "position": 16,
+        "played": 6,
+        "won": 3,
+        "draw": 0,
+        "lost": 3,
+        "goalsFor": 13,
         "goalsAgainst": 16,
         "points": 9
       },
       {
+        "teamId": 613,
+        "position": 17,
+        "played": 6,
+        "won": 2,
+        "draw": 3,
+        "lost": 1,
+        "goalsFor": 8,
+        "goalsAgainst": 12,
+        "points": 9
+      },
+      {
         "teamId": 5,
-        "position": 16,
-        "played": 5,
+        "position": 18,
+        "played": 6,
         "won": 2,
         "draw": 2,
-        "lost": 1,
-        "goalsFor": 13,
-        "goalsAgainst": 7,
+        "lost": 2,
+        "goalsFor": 16,
+        "goalsAgainst": 12,
         "points": 8
       },
       {
-        "teamId": 613,
-        "position": 17,
-        "played": 5,
+        "teamId": 66,
+        "position": 19,
+        "played": 6,
         "won": 2,
         "draw": 2,
-        "lost": 1,
-        "goalsFor": 7,
+        "lost": 2,
+        "goalsFor": 11,
         "goalsAgainst": 11,
         "points": 8
       },
       {
-        "teamId": 10,
-        "position": 18,
-        "played": 5,
+        "teamId": 1887,
+        "position": 20,
+        "played": 6,
         "won": 2,
         "draw": 1,
-        "lost": 2,
+        "lost": 3,
         "goalsFor": 7,
-        "goalsAgainst": 6,
-        "points": 7
-      },
-      {
-        "teamId": 78,
-        "position": 19,
-        "played": 5,
-        "won": 2,
-        "draw": 1,
-        "lost": 2,
-        "goalsFor": 6,
         "goalsAgainst": 5,
         "points": 7
       },
       {
-        "teamId": 66,
-        "position": 20,
-        "played": 5,
-        "won": 2,
-        "draw": 1,
-        "lost": 2,
-        "goalsFor": 10,
-        "goalsAgainst": 10,
-        "points": 7
-      },
-      {
-        "teamId": 5720,
+        "teamId": 2016,
         "position": 21,
         "played": 6,
         "won": 2,
         "draw": 1,
         "lost": 3,
+        "goalsFor": 11,
+        "goalsAgainst": 11,
+        "points": 7
+      },
+      {
+        "teamId": 10,
+        "position": 22,
+        "played": 6,
+        "won": 2,
+        "draw": 1,
+        "lost": 3,
+        "goalsFor": 7,
+        "goalsAgainst": 7,
+        "points": 7
+      },
+      {
+        "teamId": 5720,
+        "position": 23,
+        "played": 6,
+        "won": 2,
+        "draw": 1,
+        "lost": 3,
         "goalsFor": 12,
+        "goalsAgainst": 14,
+        "points": 7
+      },
+      {
+        "teamId": 113,
+        "position": 24,
+        "played": 6,
+        "won": 2,
+        "draw": 1,
+        "lost": 3,
+        "goalsFor": 10,
+        "goalsAgainst": 14,
+        "points": 7
+      },
+      {
+        "teamId": 721,
+        "position": 25,
+        "played": 6,
+        "won": 2,
+        "draw": 1,
+        "lost": 3,
+        "goalsFor": 9,
         "goalsAgainst": 13,
         "points": 7
       },
       {
-        "teamId": 5721,
-        "position": 22,
-        "played": 5,
+        "teamId": 521,
+        "position": 26,
+        "played": 6,
         "won": 2,
         "draw": 1,
-        "lost": 2,
-        "goalsFor": 5,
-        "goalsAgainst": 9,
+        "lost": 3,
+        "goalsFor": 7,
+        "goalsAgainst": 11,
         "points": 7
       },
       {
-        "teamId": 2016,
-        "position": 23,
-        "played": 5,
+        "teamId": 5721,
+        "position": 27,
+        "played": 6,
         "won": 2,
-        "draw": 0,
+        "draw": 1,
         "lost": 3,
-        "goalsFor": 10,
+        "goalsFor": 5,
+        "goalsAgainst": 13,
+        "points": 7
+      },
+      {
+        "teamId": 100,
+        "position": 28,
+        "played": 6,
+        "won": 1,
+        "draw": 3,
+        "lost": 2,
+        "goalsFor": 12,
         "goalsAgainst": 10,
         "points": 6
       },
       {
         "teamId": 503,
-        "position": 24,
-        "played": 5,
+        "position": 29,
+        "played": 6,
         "won": 2,
         "draw": 0,
-        "lost": 3,
+        "lost": 4,
         "goalsFor": 7,
-        "goalsAgainst": 7,
+        "goalsAgainst": 8,
         "points": 6
       },
       {
-        "teamId": 721,
-        "position": 25,
-        "played": 5,
+        "teamId": 546,
+        "position": 30,
+        "played": 6,
         "won": 2,
         "draw": 0,
-        "lost": 3,
-        "goalsFor": 8,
-        "goalsAgainst": 12,
+        "lost": 4,
+        "goalsFor": 9,
+        "goalsAgainst": 19,
         "points": 6
       },
       {
-        "teamId": 100,
-        "position": 26,
-        "played": 5,
-        "won": 1,
-        "draw": 2,
-        "lost": 2,
-        "goalsFor": 12,
-        "goalsAgainst": 10,
-        "points": 5
-      },
-      {
-        "teamId": 1887,
-        "position": 27,
-        "played": 5,
+        "teamId": 930,
+        "position": 31,
+        "played": 6,
         "won": 1,
         "draw": 1,
-        "lost": 3,
-        "goalsFor": 4,
-        "goalsAgainst": 5,
-        "points": 4
-      },
-      {
-        "teamId": 113,
-        "position": 28,
-        "played": 5,
-        "won": 1,
-        "draw": 1,
-        "lost": 3,
-        "goalsFor": 8,
+        "lost": 4,
+        "goalsFor": 10,
         "goalsAgainst": 13,
         "points": 4
       },
       {
-        "teamId": 521,
-        "position": 29,
-        "played": 5,
-        "won": 1,
-        "draw": 1,
-        "lost": 3,
-        "goalsFor": 6,
-        "goalsAgainst": 11,
-        "points": 4
-      },
-      {
         "teamId": 674,
-        "position": 30,
-        "played": 5,
+        "position": 32,
+        "played": 6,
         "won": 1,
         "draw": 1,
-        "lost": 3,
+        "lost": 4,
         "goalsFor": 4,
-        "goalsAgainst": 9,
+        "goalsAgainst": 10,
         "points": 4
       },
       {
         "teamId": 1899,
-        "position": 31,
-        "played": 5,
+        "position": 33,
+        "played": 6,
+        "won": 1,
+        "draw": 1,
+        "lost": 4,
+        "goalsFor": 8,
+        "goalsAgainst": 15,
+        "points": 4
+      },
+      {
+        "teamId": 675,
+        "position": 34,
+        "played": 6,
         "won": 1,
         "draw": 0,
-        "lost": 4,
-        "goalsFor": 5,
-        "goalsAgainst": 12,
+        "lost": 5,
+        "goalsFor": 6,
+        "goalsAgainst": 15,
         "points": 3
       },
       {
         "teamId": 10233,
-        "position": 32,
+        "position": 35,
         "played": 6,
         "won": 1,
         "draw": 0,
         "lost": 5,
         "goalsFor": 7,
-        "goalsAgainst": 17,
+        "goalsAgainst": 18,
         "points": 3
-      },
-      {
-        "teamId": 675,
-        "position": 33,
-        "played": 6,
-        "won": 1,
-        "draw": 0,
-        "lost": 5,
-        "goalsFor": 5,
-        "goalsAgainst": 15,
-        "points": 3
-      },
-      {
-        "teamId": 546,
-        "position": 34,
-        "played": 5,
-        "won": 1,
-        "draw": 0,
-        "lost": 4,
-        "goalsFor": 5,
-        "goalsAgainst": 19,
-        "points": 3
-      },
-      {
-        "teamId": 930,
-        "position": 35,
-        "played": 5,
-        "won": 0,
-        "draw": 1,
-        "lost": 4,
-        "goalsFor": 5,
-        "goalsAgainst": 10,
-        "points": 1
       },
       {
         "teamId": 7509,
         "position": 36,
-        "played": 5,
+        "played": 6,
         "won": 0,
         "draw": 0,
-        "lost": 5,
+        "lost": 6,
         "goalsFor": 1,
-        "goalsAgainst": 19,
+        "goalsAgainst": 22,
         "points": 0
       }
     ],
@@ -7498,6 +7141,70 @@
         "awayId": 1081,
         "homeGoals": 1,
         "awayGoals": 1
+      },
+      {
+        "id": 561990,
+        "date": "2026-12-08T19:45:00Z",
+        "homeId": 59,
+        "awayId": 68,
+        "homeGoals": 2,
+        "awayGoals": 2
+      },
+      {
+        "id": 561991,
+        "date": "2026-12-08T19:45:00Z",
+        "homeId": 74,
+        "awayId": 715,
+        "homeGoals": 1,
+        "awayGoals": 1
+      },
+      {
+        "id": 561992,
+        "date": "2026-12-08T19:45:00Z",
+        "homeId": 404,
+        "awayId": 348,
+        "homeGoals": 2,
+        "awayGoals": 0
+      },
+      {
+        "id": 561993,
+        "date": "2026-12-08T19:45:00Z",
+        "homeId": 384,
+        "awayId": 356,
+        "homeGoals": 2,
+        "awayGoals": 2
+      },
+      {
+        "id": 561994,
+        "date": "2026-12-08T19:45:00Z",
+        "homeId": 72,
+        "awayId": 60,
+        "homeGoals": 1,
+        "awayGoals": 2
+      },
+      {
+        "id": 561995,
+        "date": "2026-12-08T19:45:00Z",
+        "homeId": 69,
+        "awayId": 76,
+        "homeGoals": 0,
+        "awayGoals": 1
+      },
+      {
+        "id": 561989,
+        "date": "2026-12-08T20:00:00Z",
+        "homeId": 563,
+        "awayId": 343,
+        "homeGoals": 0,
+        "awayGoals": 2
+      },
+      {
+        "id": 561996,
+        "date": "2026-12-08T20:00:00Z",
+        "homeId": 332,
+        "awayId": 346,
+        "homeGoals": 3,
+        "awayGoals": 3
       }
     ],
     "Champions League": [
@@ -8220,6 +7927,78 @@
         "awayId": 613,
         "homeGoals": 0,
         "awayGoals": 1
+      },
+      {
+        "id": 575413,
+        "date": "2026-12-08T17:45:00Z",
+        "homeId": 94,
+        "awayId": 10233,
+        "homeGoals": 4,
+        "awayGoals": 2
+      },
+      {
+        "id": 575414,
+        "date": "2026-12-08T17:45:00Z",
+        "homeId": 5720,
+        "awayId": 675,
+        "homeGoals": 3,
+        "awayGoals": 2
+      },
+      {
+        "id": 575415,
+        "date": "2026-12-08T20:00:00Z",
+        "homeId": 81,
+        "awayId": 65,
+        "homeGoals": 2,
+        "awayGoals": 1
+      },
+      {
+        "id": 575416,
+        "date": "2026-12-08T20:00:00Z",
+        "homeId": 58,
+        "awayId": 524,
+        "homeGoals": 1,
+        "awayGoals": 1
+      },
+      {
+        "id": 575417,
+        "date": "2026-12-08T20:00:00Z",
+        "homeId": 5,
+        "awayId": 930,
+        "homeGoals": 3,
+        "awayGoals": 5
+      },
+      {
+        "id": 575418,
+        "date": "2026-12-08T20:00:00Z",
+        "homeId": 113,
+        "awayId": 851,
+        "homeGoals": 2,
+        "awayGoals": 1
+      },
+      {
+        "id": 575419,
+        "date": "2026-12-08T20:00:00Z",
+        "homeId": 100,
+        "awayId": 498,
+        "homeGoals": 0,
+        "awayGoals": 0
+      },
+      {
+        "id": 575420,
+        "date": "2026-12-08T20:00:00Z",
+        "homeId": 66,
+        "awayId": 721,
+        "homeGoals": 1,
+        "awayGoals": 1
+      },
+      {
+        "id": 575421,
+        "date": "2026-12-08T20:00:00Z",
+        "homeId": 1899,
+        "awayId": 610,
+        "homeGoals": 3,
+        "awayGoals": 3
       }
     ],
     "Serie A": [
@@ -10347,5 +10126,37 @@
       }
     ]
   },
-  "errors": {}
+  "errors": {},
+  "freshness": {
+    "LaLiga": {
+      "fixtures": "2026-12-09T21:35:53.376067+00:00",
+      "standings": "2026-12-09T21:35:53.376067+00:00",
+      "history": "2026-12-09T21:35:53.376067+00:00"
+    },
+    "Premier": {
+      "fixtures": "2026-12-09T21:35:53.376067+00:00",
+      "standings": "2026-12-09T21:35:53.376067+00:00",
+      "history": "2026-12-09T21:35:53.376067+00:00"
+    },
+    "Championship": {
+      "fixtures": "2026-12-09T21:35:53.376067+00:00",
+      "standings": "2026-12-09T21:35:53.376067+00:00",
+      "history": "2026-12-09T21:35:53.376067+00:00"
+    },
+    "Champions League": {
+      "fixtures": "2026-12-09T21:35:53.376067+00:00",
+      "standings": "2026-12-09T21:35:53.376067+00:00",
+      "history": "2026-12-09T21:35:53.376067+00:00"
+    },
+    "Serie A": {
+      "fixtures": "2026-12-09T21:35:53.376067+00:00",
+      "standings": "2026-12-09T21:35:53.376067+00:00",
+      "history": "2026-12-09T21:35:53.376067+00:00"
+    },
+    "Eredivisie": {
+      "fixtures": "2026-12-09T21:35:53.376067+00:00",
+      "standings": "2026-12-09T21:35:53.376067+00:00",
+      "history": "2026-12-09T21:35:53.376067+00:00"
+    }
+  }
 }
