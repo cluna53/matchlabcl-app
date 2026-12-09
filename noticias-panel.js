@@ -1,13 +1,94 @@
 (()=>{
-const root=document.getElementById('newsDashboard');if(!root)return;
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const leagues={Premier:'Premier League'};let news=[], updatedAt=null, feedsFailed=0;let league='all';let type='all';
+'use strict';
+const controls=document.getElementById('newsControls');
+if(!controls)return;
+const leagueSelect=document.getElementById('newsLeague');
+const typeSelect=document.getElementById('newsType');
+const status=document.getElementById('newsStatus');
+const updated=document.getElementById('newsUpdated');
+const list=document.getElementById('newsItems');
+
+const leagueName=name=>name==='Premier'?'Premier League':name;
+const tags={lesion:'Posible lesión',sancion:'Posible sanción',alineacion:'Alineaciones',rotacion:'Rotaciones'};
+let news=null;
+let loading=false;
+
 function safeLink(value){
   try{
     const url=new URL(value);
     return url.protocol==='https:'&&url.hostname&&!url.username&&!url.password?url.href:null;
   }catch{return null;}
 }
-function render(){const leaguesFound=[...new Set(news.map(n=>n.league))].sort();const items=news.filter(n=>(league==='all'||n.league===league)&&(type==='all'||n.category===type));root.innerHTML=`<div class="eyebrow">INFORMACIÓN CONTEXTUAL</div><h2>Noticias deportivas</h2><p>Noticias relacionadas con próximos partidos. Detección automática por palabras clave: <strong>no confirma lesiones ni alineaciones</strong> y todavía no cambia los pronósticos.</p><div class="news-controls"><select id="newsLeague" aria-label="Filtrar liga"><option value="all">Todas las competiciones</option>${leaguesFound.map(l=>`<option value="${esc(l)}" ${league===l?'selected':''}>${esc(leagues[l]||l)}</option>`).join('')}</select><select id="newsType" aria-label="Filtrar tipo de noticia"><option value="all">Todos los temas</option>${[['lesion','Lesiones'],['sancion','Sanciones'],['alineacion','Alineaciones'],['rotacion','Rotaciones'],['general','Otras noticias']].map(([v,t])=>`<option value="${v}" ${type===v?'selected':''}>${t}</option>`).join('')}</select></div><p class="news-refresh">${news.length} noticias detectadas · ${Math.min(35,items.length)} mostradas</p>${updatedAt?`<p class="news-meta">Actualización: ${esc(new Date(updatedAt).toLocaleString('es-ES',{timeZone:'Europe/Madrid'}))} (España)${Date.now()-Date.parse(updatedAt)>30*3600000?' · Noticias desactualizadas':''}${feedsFailed?` · ${feedsFailed} consultas fallidas`:''}</p>`:''}${items.length?items.slice(0,35).map(n=>`<article class="news-item"><a href="${esc(safeLink(n.url))}" target="_blank" rel="noopener noreferrer">${esc(n.title)}</a><div class="news-meta"><span class="news-tag">${esc(({lesion:'Posible lesión',sancion:'Posible sanción',alineacion:'Alineaciones',rotacion:'Rotaciones',general:'Noticia'}[n.category])||'Noticia')}</span>${esc(n.team)} · ${esc(leagues[n.league]||n.league)} · ${esc(n.source)} · ${esc((n.published||'').slice(0,10))}${n.stale?' · Fuente pendiente de actualizar':''}</div></article>`).join(''):'<p class="news-empty">No hay noticias disponibles con estos filtros. Esto no significa que no haya bajas.</p>'}<p>Fuente: titulares y enlaces de RSS públicos. Verifica siempre la noticia en su medio y su fecha. No se extraen artículos completos ni se presenta un rumor como confirmado.</p>`;root.querySelector('#newsLeague').onchange=e=>{league=e.target.value;render()};root.querySelector('#newsType').onchange=e=>{type=e.target.value;render()}}
-root.innerHTML='<p>Consultando noticias publicadas…</p>';fetch('./data/news.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{if(!Array.isArray(data.items))throw Error('Noticias no válidas');news=data.items.filter(n=>n&&safeLink(n.url));updatedAt=Number.isFinite(Date.parse(data.updatedAt))?data.updatedAt:null;feedsFailed=Number.isInteger(data.feedsFailed)&&data.feedsFailed>0?data.feedsFailed:0;render()}).catch(()=>{root.innerHTML='<div class="eyebrow">NOTICIAS DEPORTIVAS</div><h2>Noticias</h2><p class="news-empty">No se pudieron cargar las noticias. Puedes seguir consultando los pronósticos.</p>'});
+
+function element(tag,className,text){
+  const node=document.createElement(tag);
+  if(className)node.className=className;
+  if(text)node.textContent=text;
+  return node;
+}
+
+function newsCard(item){
+  const article=element('article','news-item');
+  const link=element('a','',item.title);
+  link.href=item.url;
+  link.target='_blank';
+  link.rel='noopener noreferrer';
+  const meta=element('div','news-meta');
+  const tag=element('span','news-tag',tags[item.category]||'Noticia');
+  meta.append(tag,[item.team,leagueName(item.league),item.source].join(' · '));
+  if(typeof item.published==='string'&&item.published){
+    const time=element('time','',item.published.slice(0,10));
+    time.dateTime=item.published;
+    meta.append(' · ',time);
+  }
+  if(item.stale)meta.append(' · Fuente pendiente de actualizar');
+  article.append(link,meta);
+  return article;
+}
+
+function render(){
+  const items=news.filter(item=>(leagueSelect.value==='all'||item.league===leagueSelect.value)&&
+    (typeSelect.value==='all'||item.category===typeSelect.value)).slice(0,35);
+  status.textContent=`${news.length} noticias detectadas · ${items.length} mostradas`;
+  list.replaceChildren(...items.map(newsCard));
+  if(!items.length)list.append(element('p','news-empty','No hay noticias disponibles con estos filtros.'));
+}
+
+async function load(){
+  if(loading||news!==null)return;
+  loading=true;
+  status.textContent='Consultando noticias publicadas…';
+  try{
+    const response=await fetch('./data/news.json',{cache:'no-store'});
+    if(!response.ok)throw Error('Noticias no disponibles');
+    const data=await response.json();
+    if(!Array.isArray(data.items))throw Error('Noticias no válidas');
+    news=data.items.flatMap(item=>{
+      const url=safeLink(item?.url);
+      return url?[{...item,url}]:[];
+    });
+
+    const leagues=[...new Set(news.map(item=>item.league).filter(Boolean))].sort();
+    leagueSelect.append(...leagues.map(name=>new Option(leagueName(name),name)));
+    controls.hidden=false;
+    const date=Date.parse(data.updatedAt);
+    const notes=[];
+    if(Number.isFinite(date)){
+      notes.push(`Actualización: ${new Date(date).toLocaleString('es-ES',{timeZone:'Europe/Madrid'})} (España)`);
+      if(Date.now()-date>30*3600000)notes.push('Noticias desactualizadas');
+    }
+    if(Number.isInteger(data.feedsFailed)&&data.feedsFailed>0)notes.push(`${data.feedsFailed} consultas fallidas`);
+    updated.textContent=notes.join(' · ');
+    updated.hidden=!notes.length;
+    render();
+  }catch{
+    news=null;
+    status.textContent='No se pudieron cargar las noticias. Vuelve a abrir la sección para reintentar.';
+  }finally{
+    loading=false;
+  }
+}
+leagueSelect.addEventListener('change',render);
+typeSelect.addEventListener('change',render);
+window.matchlabLoadNews=load;
 })();

@@ -1,4 +1,4 @@
-const CACHE = 'matchlab-pwa-v15';
+const CACHE = 'matchlab-pwa-v16';
 const root = new URL('./', self.location.href);
 const assetPaths = [
   './', './index.html', './styles.css', './app.js', './datos-panel.js',

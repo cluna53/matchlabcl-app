@@ -21,33 +21,102 @@
 
 <section class="section" id="games">
     <div class="section-head"><div><div class="eyebrow">DATOS DE FOOTBALL-DATA.ORG</div><h2>Partidos <span class="result-count" id="resultCount"></span></h2></div><button class="text-button" id="refresh">↻ Actualizar</button></div>
-    <div class="filter-label">FECHA</div><div class="filter-options" id="dateFilters"><button class="filter-chip" data-day="today">Hoy</button><button class="filter-chip" data-day="tomorrow">Mañana</button><button class="filter-chip active" data-day="7">7 días</button><button class="filter-chip" data-day="all">Todos</button></div><div class="date-strip"><span>PRÓXIMOS ENCUENTROS</span><span id="dateLabel">Actualización programada</span></div>
-    <div id="dataStatus" class="data-status" role="status">Comprobando datos publicados…</div><div id="matches" class="matches"></div>
+    <div class="date-strip"><span>PRÓXIMOS ENCUENTROS</span><span id="dateLabel">Actualización programada</span></div>
+    <div id="dataStatus" class="data-status" role="status">Comprobando datos publicados…</div>
+    <div class="fixture-filters" role="group" aria-label="Filtros de partidos">
+      <div class="fixture-filters-head">
+        <span class="filter-label">Filtros</span>
+        <button type="button" class="text-button" id="resetFilters">Restablecer filtros</button>
+      </div>
+      <div class="fixture-filter-grid">
+          <details class="filter-dropdown" id="leagueFilter">
+            <summary><span>Competiciones</span><small id="leagueCount" aria-live="polite">6 de 6</small></summary>
+            <div class="filter-popover">
+              <div class="filter-bulk" role="group" aria-label="Cambiar todas las opciones de competiciones">
+                <button type="button" class="text-button" data-filter-group="leagues" data-selection="all">Seleccionar todas</button>
+                <button type="button" class="text-button" data-filter-group="leagues" data-selection="none">Deseleccionar todas</button>
+              </div>
+              <fieldset class="filter-choices">
+                <legend class="visually-hidden">Competiciones</legend>
+                <label><input type="checkbox" data-league="LaLiga" checked> LaLiga</label>
+                <label><input type="checkbox" data-league="Premier" checked> Premier League</label>
+                <label><input type="checkbox" data-league="Championship" checked> Championship</label>
+                <label><input type="checkbox" data-league="Champions League" checked> Champions League</label>
+                <label><input type="checkbox" data-league="Serie A" checked> Serie A</label>
+                <label><input type="checkbox" data-league="Eredivisie" checked> Eredivisie</label>
+              </fieldset>
+            </div>
+          </details>
+          <details class="filter-dropdown" id="marketFilter">
+            <summary><span>Mercados</span><small id="marketCount" aria-live="polite">6 de 6</small></summary>
+            <div class="filter-popover">
+              <div class="filter-bulk" role="group" aria-label="Cambiar todas las opciones de mercados">
+                <button type="button" class="text-button" data-filter-group="markets" data-selection="all">Seleccionar todas</button>
+                <button type="button" class="text-button" data-filter-group="markets" data-selection="none">Deseleccionar todas</button>
+              </div>
+              <fieldset class="filter-choices">
+                <legend class="visually-hidden">Mercados</legend>
+                <label><input type="checkbox" data-market="1X2" checked> Resultado 1X2</label>
+                <label><input type="checkbox" data-market="Goles" checked> Goles</label>
+                <label><input type="checkbox" data-market="BTTS" checked> Ambos marcan</label>
+                <label><input type="checkbox" data-market="Córners" checked> Córners</label>
+                <label><input type="checkbox" data-market="Tarjetas" checked> Tarjetas</label>
+                <label><input type="checkbox" data-market="Jugadores" checked> Jugadores</label>
+              </fieldset>
+            </div>
+          </details>
+          <div class="fixture-date">
+            <label for="dateFilter">Fecha</label>
+            <select id="dateFilter">
+              <option value="today">Hoy</option>
+              <option value="tomorrow">Mañana</option>
+              <option value="7" selected>7 días</option>
+              <option value="all">Todos</option>
+            </select>
+          </div>
+      </div>
+    </div>
+    <div id="matches" class="matches"></div>
+  </section></div>
+<div class="app-view" id="viewHistorico" hidden><section class="section" id="historySection"><div class="section-head"><div><div class="eyebrow">PRONÓSTICOS REGISTRADOS</div><h2>Histórico <span class="result-count" id="historyCount"></span></h2></div></div><div class="filter-options"><button class="filter-chip active" data-hstatus="all">Todos</button><button class="filter-chip" data-hstatus="settled">Evaluados</button><button class="filter-chip" data-hstatus="pending">Pendientes</button></div><div id="historySummary" class="history-summary"></div><div id="historyList" class="history-list"></div></section></div>
+<div class="app-view" id="viewDatos" hidden>
+  <section class="section" id="datosSection"><div id="modelDashboard" class="md-panel"></div></section>
+</div>
+<div class="app-view" id="viewNoticias" hidden>
+  <section class="section" id="noticiasSection">
+    <div id="newsDashboard" class="news-panel">
+      <div class="eyebrow">INFORMACIÓN CONTEXTUAL</div>
+      <h2>Noticias deportivas</h2>
+      <p>Titulares relacionados con próximos partidos. Las categorías proceden de palabras clave y requieren verificación en la fuente.</p>
+      <div class="news-controls" id="newsControls" hidden>
+        <label for="newsLeague">Competición
+          <select id="newsLeague"><option value="all">Todas</option></select>
+        </label>
+        <label for="newsType">Tema
+          <select id="newsType">
+            <option value="all">Todos</option>
+            <option value="lesion">Lesiones</option>
+            <option value="sancion">Sanciones</option>
+            <option value="alineacion">Alineaciones</option>
+            <option value="rotacion">Rotaciones</option>
+            <option value="general">Otras noticias</option>
+          </select>
+        </label>
+      </div>
+      <p class="news-refresh" id="newsStatus" role="status"></p>
+      <p class="news-meta" id="newsUpdated" hidden></p>
+      <div id="newsItems"></div>
+      <p>Fuente: titulares y enlaces de RSS públicos.</p>
+    </div>
   </section>
-</div><div class="app-view" id="viewFiltros" hidden><section class="section" id="filters">
-    <div class="section-head"><div><div class="eyebrow">PERSONALIZA TU ANÁLISIS</div><h2>Filtros</h2></div><button class="text-button" id="resetFilters">Restablecer</button></div>
-    <div class="filter-label">COMPETICIONES <span id="leagueCount">6 seleccionadas</span></div>
-    <div class="filter-options" id="leagueFilters" aria-label="Filtrar competiciones">
-      <button class="filter-chip active" data-league="LaLiga" aria-pressed="true">🇪🇸 LaLiga</button>
-      <button class="filter-chip active" data-league="Premier" aria-pressed="true">🏴 Premier League</button>
-      <button class="filter-chip active" data-league="Championship" aria-pressed="true">🏴 Championship</button>
-      <button class="filter-chip active" data-league="Champions League" aria-pressed="true">🏆 Champions League</button>
-      <button class="filter-chip active" data-league="Serie A" aria-pressed="true">🇮🇹 Serie A</button>
-      <button class="filter-chip active" data-league="Eredivisie" aria-pressed="true">🇳🇱 Eredivisie</button>
-    </div>
-    <div class="filter-label">MERCADOS <span id="marketCount">6 seleccionados</span></div>
-    <div class="filter-options" id="marketFilters" aria-label="Filtrar mercados">
-      <button class="filter-chip active" data-market="1X2" aria-pressed="true">↔ Resultado 1X2</button>
-      <button class="filter-chip active" data-market="Goles" aria-pressed="true">◎ Goles</button>
-      <button class="filter-chip active" data-market="BTTS" aria-pressed="true">⚽ Ambos marcan</button>
-      <button class="filter-chip active" data-market="Córners" aria-pressed="true">⌁ Córners</button>
-      <button class="filter-chip active" data-market="Tarjetas" aria-pressed="true">▰ Tarjetas</button>
-      <button class="filter-chip active" data-market="Jugadores" aria-pressed="true">♙ Jugadores</button>
-    </div>
-    <p class="filter-help">Selecciona varias ligas y mercados. Tu elección se guarda en este dispositivo.</p>
-  </section></div><div class="app-view" id="viewHistorico" hidden><section class="section" id="historySection"><div class="section-head"><div><div class="eyebrow">PRONÓSTICOS REGISTRADOS</div><h2>Histórico <span class="result-count" id="historyCount"></span></h2></div></div><div class="filter-options"><button class="filter-chip active" data-hstatus="all">Todos</button><button class="filter-chip" data-hstatus="settled">Evaluados</button><button class="filter-chip" data-hstatus="pending">Pendientes</button></div><div id="historySummary" class="history-summary"></div><div id="historyList" class="history-list"></div></section></div><div class="app-view" id="viewDatos" hidden><section class="section" id="datosSection"><div id="modelDashboard" class="md-panel"></div><div id="newsDashboard" class="news-panel" aria-live="polite"></div></section><section class="notice"><span class="notice-icon">ⓘ</span><div><strong>Transparencia primero</strong><p>Partidos, resultados y clasificación proceden de football-data.org cuando la sincronización está configurada. No hay cuotas, córners, tarjetas, estadísticas de jugadores ni estadísticas avanzadas de jugadores en este plan. Las noticias son enlaces externos y pueden contener rumores; no alteran el modelo. La disponibilidad de cada competición depende del acceso concedido por la API. Las probabilidades 1X2, goles y BTTS proceden de un modelo Poisson experimental sin validación histórica. No son cuotas ni consejos de apuesta. Datos sujetos a retrasos y disponibilidad.</p></div></section></div>
+</div>
 </main>
-<nav class="bottom-nav"><button id="navHome" class="selected"><span>⌂</span>Inicio</button><button id="navMarkets"><span>▦</span>Filtros</button><button id="navSaved"><span>◷</span>Histórico</button><button id="navInfo"><span>ⓘ</span>Datos</button></nav>
+<nav class="bottom-nav" aria-label="Navegación principal">
+  <button type="button" id="navHome" class="selected" aria-controls="viewInicio" aria-current="page"><span aria-hidden="true">⌂</span>Inicio</button>
+  <button type="button" id="navSaved" aria-controls="viewHistorico"><span aria-hidden="true">◷</span>Histórico</button>
+  <button type="button" id="navInfo" aria-controls="viewDatos"><span aria-hidden="true">ⓘ</span>Datos</button>
+  <button type="button" id="navNews" aria-controls="viewNoticias"><span aria-hidden="true">▤</span>Noticias</button>
+</nav>
 <div class="modal-backdrop" id="modal" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="close" id="closeModal">×</button><div class="eyebrow" id="modalLeague">ANÁLISIS DE PARTIDO</div><h2 id="modalTitle">Local vs Visitante</h2><p class="muted" id="modalSub">Datos de demostración</p><div id="modalContent"></div><div class="modal-note">Probabilidades experimentales no validadas, no recomendaciones de apuesta. No incluyen cuotas, lesiones ni alineaciones.</div></div></div>
 <script src="app.js"></script>
 <script src="datos-panel.js"></script>
