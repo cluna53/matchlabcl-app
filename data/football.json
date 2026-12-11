@@ -1,10 +1,10 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-09T22:07:21.735115+00:00",
+  "updatedAt": "2026-12-11T00:13:45.216060+00:00",
   "leagues": {
     "LaLiga": {
       "code": "PD",
-      "count": 21
+      "count": 20
     },
     "Premier": {
       "code": "PL",
@@ -12,11 +12,11 @@
     },
     "Championship": {
       "code": "ELC",
-      "count": 28
+      "count": 24
     },
     "Champions League": {
       "code": "CL",
-      "count": 9
+      "count": 0
     },
     "Serie A": {
       "code": "SA",
@@ -28,300 +28,6 @@
     }
   },
   "matches": [
-    {
-      "id": 575422,
-      "league": "Champions League",
-      "utcDate": "2026-12-09T17:45:00Z",
-      "status": "FINISHED",
-      "matchday": 6,
-      "home": {
-        "id": 90,
-        "name": "Real Betis",
-        "crest": "https://crests.football-data.org/90.png"
-      },
-      "away": {
-        "id": 7397,
-        "name": "Como 1907",
-        "crest": "https://crests.football-data.org/7397.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 0
-      }
-    },
-    {
-      "id": 575423,
-      "league": "Champions League",
-      "utcDate": "2026-12-09T17:45:00Z",
-      "status": "FINISHED",
-      "matchday": 6,
-      "home": {
-        "id": 7509,
-        "name": "Sl. Bratislava",
-        "crest": "https://crests.football-data.org/7509.png"
-      },
-      "away": {
-        "id": 1887,
-        "name": "Shaktar",
-        "crest": "https://crests.football-data.org/1887.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 3
-      }
-    },
-    {
-      "id": 564698,
-      "league": "LaLiga",
-      "utcDate": "2026-12-09T19:00:00Z",
-      "status": "FINISHED",
-      "matchday": 8,
-      "home": {
-        "id": 87,
-        "name": "Rayo Vallecano",
-        "crest": "https://crests.football-data.org/87.png"
-      },
-      "away": {
-        "id": 77,
-        "name": "Athletic",
-        "crest": "https://crests.football-data.org/77.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 5
-      }
-    },
-    {
-      "id": 561998,
-      "league": "Championship",
-      "utcDate": "2026-12-09T19:45:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "home": {
-        "id": 1081,
-        "name": "Preston NE",
-        "crest": "https://crests.football-data.org/1081.png"
-      },
-      "away": {
-        "id": 325,
-        "name": "Portsmouth",
-        "crest": "https://crests.football-data.org/325.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 561999,
-      "league": "Championship",
-      "utcDate": "2026-12-09T19:45:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "home": {
-        "id": 1126,
-        "name": "Lincoln City",
-        "crest": "https://crests.football-data.org/1126.png"
-      },
-      "away": {
-        "id": 70,
-        "name": "Stoke",
-        "crest": "https://crests.football-data.org/70.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 562000,
-      "league": "Championship",
-      "utcDate": "2026-12-09T19:45:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "home": {
-        "id": 342,
-        "name": "Derby County",
-        "crest": "https://crests.football-data.org/342.png"
-      },
-      "away": {
-        "id": 387,
-        "name": "Bristol City",
-        "crest": "https://crests.football-data.org/387.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 561997,
-      "league": "Championship",
-      "utcDate": "2026-12-09T20:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 20,
-      "home": {
-        "id": 340,
-        "name": "Southampton",
-        "crest": "https://crests.football-data.org/340.png"
-      },
-      "away": {
-        "id": 328,
-        "name": "Burnley",
-        "crest": "https://crests.football-data.org/328.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 575280,
-      "league": "Champions League",
-      "utcDate": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
-      "matchday": 6,
-      "home": {
-        "id": 57,
-        "name": "Arsenal",
-        "crest": "https://crests.football-data.org/57.png"
-      },
-      "away": {
-        "id": 86,
-        "name": "Real Madrid",
-        "crest": "https://crests.football-data.org/86.png"
-      },
-      "score": {
-        "home": 2,
-        "away": 4
-      }
-    },
-    {
-      "id": 575286,
-      "league": "Champions League",
-      "utcDate": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
-      "matchday": 6,
-      "home": {
-        "id": 4,
-        "name": "Dortmund",
-        "crest": "https://crests.football-data.org/4.png"
-      },
-      "away": {
-        "id": 108,
-        "name": "Inter",
-        "crest": "https://crests.football-data.org/108.png"
-      },
-      "score": {
-        "home": 2,
-        "away": 1
-      }
-    },
-    {
-      "id": 575290,
-      "league": "Champions League",
-      "utcDate": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
-      "matchday": 6,
-      "home": {
-        "id": 674,
-        "name": "PSV",
-        "crest": "https://crests.football-data.org/674.png"
-      },
-      "away": {
-        "id": 78,
-        "name": "Atleti",
-        "crest": "https://crests.football-data.org/78.png"
-      },
-      "score": {
-        "home": 1,
-        "away": 1
-      }
-    },
-    {
-      "id": 575295,
-      "league": "Champions League",
-      "utcDate": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
-      "matchday": 6,
-      "home": {
-        "id": 64,
-        "name": "Liverpool",
-        "crest": "https://crests.football-data.org/64.png"
-      },
-      "away": {
-        "id": 503,
-        "name": "Porto",
-        "crest": "https://crests.football-data.org/503.png"
-      },
-      "score": {
-        "home": 1,
-        "away": 2
-      }
-    },
-    {
-      "id": 575315,
-      "league": "Champions League",
-      "utcDate": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
-      "matchday": 6,
-      "home": {
-        "id": 546,
-        "name": "RC Lens",
-        "crest": "https://crests.football-data.org/546.png"
-      },
-      "away": {
-        "id": 5721,
-        "name": "Bodø/Glimt",
-        "crest": "https://crests.football-data.org/5721.png"
-      },
-      "score": {
-        "home": 4,
-        "away": 0
-      }
-    },
-    {
-      "id": 575317,
-      "league": "Champions League",
-      "utcDate": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
-      "matchday": 6,
-      "home": {
-        "id": 2016,
-        "name": "LASK",
-        "crest": "https://crests.football-data.org/2016.png"
-      },
-      "away": {
-        "id": 613,
-        "name": "Fenerbahçe",
-        "crest": "https://crests.football-data.org/613.png"
-      },
-      "score": {
-        "home": 2,
-        "away": 2
-      }
-    },
-    {
-      "id": 575322,
-      "league": "Champions League",
-      "utcDate": "2026-12-09T20:00:00Z",
-      "status": "FINISHED",
-      "matchday": 6,
-      "home": {
-        "id": 10,
-        "name": "Stuttgart",
-        "crest": "https://crests.football-data.org/10.png"
-      },
-      "away": {
-        "id": 521,
-        "name": "Lille",
-        "crest": "https://crests.football-data.org/521.png"
-      },
-      "score": {
-        "home": 0,
-        "away": 1
-      }
-    },
     {
       "id": 558491,
       "league": "Serie A",
@@ -5185,6 +4891,14 @@
         "awayId": 84,
         "homeGoals": 6,
         "awayGoals": 1
+      },
+      {
+        "id": 564698,
+        "date": "2026-12-09T19:00:00Z",
+        "homeId": 87,
+        "awayId": 77,
+        "homeGoals": 0,
+        "awayGoals": 5
       }
     ],
     "Premier": [
@@ -7205,6 +6919,38 @@
         "awayId": 346,
         "homeGoals": 3,
         "awayGoals": 3
+      },
+      {
+        "id": 561998,
+        "date": "2026-12-09T19:45:00Z",
+        "homeId": 1081,
+        "awayId": 325,
+        "homeGoals": 0,
+        "awayGoals": 1
+      },
+      {
+        "id": 561999,
+        "date": "2026-12-09T19:45:00Z",
+        "homeId": 1126,
+        "awayId": 70,
+        "homeGoals": 2,
+        "awayGoals": 0
+      },
+      {
+        "id": 562000,
+        "date": "2026-12-09T19:45:00Z",
+        "homeId": 342,
+        "awayId": 387,
+        "homeGoals": 3,
+        "awayGoals": 0
+      },
+      {
+        "id": 561997,
+        "date": "2026-12-09T20:00:00Z",
+        "homeId": 340,
+        "awayId": 328,
+        "homeGoals": 1,
+        "awayGoals": 1
       }
     ],
     "Champions League": [
@@ -7999,6 +7745,78 @@
         "awayId": 610,
         "homeGoals": 3,
         "awayGoals": 3
+      },
+      {
+        "id": 575422,
+        "date": "2026-12-09T17:45:00Z",
+        "homeId": 90,
+        "awayId": 7397,
+        "homeGoals": 0,
+        "awayGoals": 0
+      },
+      {
+        "id": 575423,
+        "date": "2026-12-09T17:45:00Z",
+        "homeId": 7509,
+        "awayId": 1887,
+        "homeGoals": 0,
+        "awayGoals": 3
+      },
+      {
+        "id": 575280,
+        "date": "2026-12-09T20:00:00Z",
+        "homeId": 57,
+        "awayId": 86,
+        "homeGoals": 2,
+        "awayGoals": 4
+      },
+      {
+        "id": 575286,
+        "date": "2026-12-09T20:00:00Z",
+        "homeId": 4,
+        "awayId": 108,
+        "homeGoals": 2,
+        "awayGoals": 1
+      },
+      {
+        "id": 575290,
+        "date": "2026-12-09T20:00:00Z",
+        "homeId": 674,
+        "awayId": 78,
+        "homeGoals": 1,
+        "awayGoals": 1
+      },
+      {
+        "id": 575295,
+        "date": "2026-12-09T20:00:00Z",
+        "homeId": 64,
+        "awayId": 503,
+        "homeGoals": 1,
+        "awayGoals": 2
+      },
+      {
+        "id": 575315,
+        "date": "2026-12-09T20:00:00Z",
+        "homeId": 546,
+        "awayId": 5721,
+        "homeGoals": 4,
+        "awayGoals": 0
+      },
+      {
+        "id": 575317,
+        "date": "2026-12-09T20:00:00Z",
+        "homeId": 2016,
+        "awayId": 613,
+        "homeGoals": 2,
+        "awayGoals": 2
+      },
+      {
+        "id": 575322,
+        "date": "2026-12-09T20:00:00Z",
+        "homeId": 10,
+        "awayId": 521,
+        "homeGoals": 0,
+        "awayGoals": 1
       }
     ],
     "Serie A": [
@@ -10129,34 +9947,34 @@
   "errors": {},
   "freshness": {
     "LaLiga": {
-      "fixtures": "2026-12-09T22:07:21.735115+00:00",
-      "standings": "2026-12-09T22:07:21.735115+00:00",
-      "history": "2026-12-09T22:07:21.735115+00:00"
+      "fixtures": "2026-12-11T00:13:45.216060+00:00",
+      "standings": "2026-12-11T00:13:45.216060+00:00",
+      "history": "2026-12-11T00:13:45.216060+00:00"
     },
     "Premier": {
-      "fixtures": "2026-12-09T22:07:21.735115+00:00",
-      "standings": "2026-12-09T22:07:21.735115+00:00",
-      "history": "2026-12-09T22:07:21.735115+00:00"
+      "fixtures": "2026-12-11T00:13:45.216060+00:00",
+      "standings": "2026-12-11T00:13:45.216060+00:00",
+      "history": "2026-12-11T00:13:45.216060+00:00"
     },
     "Championship": {
-      "fixtures": "2026-12-09T22:07:21.735115+00:00",
-      "standings": "2026-12-09T22:07:21.735115+00:00",
-      "history": "2026-12-09T22:07:21.735115+00:00"
+      "fixtures": "2026-12-11T00:13:45.216060+00:00",
+      "standings": "2026-12-11T00:13:45.216060+00:00",
+      "history": "2026-12-11T00:13:45.216060+00:00"
     },
     "Champions League": {
-      "fixtures": "2026-12-09T22:07:21.735115+00:00",
-      "standings": "2026-12-09T22:07:21.735115+00:00",
-      "history": "2026-12-09T22:07:21.735115+00:00"
+      "fixtures": "2026-12-11T00:13:45.216060+00:00",
+      "standings": "2026-12-11T00:13:45.216060+00:00",
+      "history": "2026-12-11T00:13:45.216060+00:00"
     },
     "Serie A": {
-      "fixtures": "2026-12-09T22:07:21.735115+00:00",
-      "standings": "2026-12-09T22:07:21.735115+00:00",
-      "history": "2026-12-09T22:07:21.735115+00:00"
+      "fixtures": "2026-12-11T00:13:45.216060+00:00",
+      "standings": "2026-12-11T00:13:45.216060+00:00",
+      "history": "2026-12-11T00:13:45.216060+00:00"
     },
     "Eredivisie": {
-      "fixtures": "2026-12-09T22:07:21.735115+00:00",
-      "standings": "2026-12-09T22:07:21.735115+00:00",
-      "history": "2026-12-09T22:07:21.735115+00:00"
+      "fixtures": "2026-12-11T00:13:45.216060+00:00",
+      "standings": "2026-12-11T00:13:45.216060+00:00",
+      "history": "2026-12-11T00:13:45.216060+00:00"
     }
   }
 }

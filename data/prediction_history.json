@@ -10675,7 +10675,16 @@
         "Más de 2,5 goles": 0.647478
       },
       "capturedAt": "2026-11-25T03:45:47.372877+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 1,
+        "awayGoals": 1,
+        "evaluatedAt": "2026-12-11T00:16:03.309222+00:00",
+        "hits": {
+          "Victoria local": false,
+          "Más de 2,5 goles": false,
+          "Ambos marcan · Sí": true
+        }
+      }
     },
     "561998": {
       "id": 561998,
@@ -10692,7 +10701,16 @@
         "Menos de 2,5 goles": 0.544377
       },
       "capturedAt": "2026-11-25T03:45:47.372877+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 0,
+        "awayGoals": 1,
+        "evaluatedAt": "2026-12-11T00:16:03.309222+00:00",
+        "hits": {
+          "Victoria local": false,
+          "Menos de 2,5 goles": true,
+          "Ambos marcan · Sí": false
+        }
+      }
     },
     "562000": {
       "id": 562000,
@@ -10709,7 +10727,16 @@
         "Más de 2,5 goles": 0.555399
       },
       "capturedAt": "2026-11-25T03:45:47.372877+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 3,
+        "awayGoals": 0,
+        "evaluatedAt": "2026-12-11T00:16:03.309222+00:00",
+        "hits": {
+          "Victoria visitante": false,
+          "Más de 2,5 goles": true,
+          "Ambos marcan · Sí": false
+        }
+      }
     },
     "564698": {
       "id": 564698,
@@ -10986,7 +11013,16 @@
         "Más de 2,5 goles": 0.524634
       },
       "capturedAt": "2026-11-26T03:10:46.584481+00:00",
-      "result": null
+      "result": {
+        "homeGoals": 2,
+        "awayGoals": 0,
+        "evaluatedAt": "2026-12-11T00:16:03.309222+00:00",
+        "hits": {
+          "Victoria visitante": false,
+          "Más de 2,5 goles": false,
+          "Ambos marcan · Sí": false
+        }
+      }
     },
     "558491": {
       "id": 558491,
@@ -12706,5 +12742,5 @@
       "result": null
     }
   },
-  "updatedAt": "2026-12-09T21:38:09.464258+00:00"
+  "updatedAt": "2026-12-11T00:16:03.309222+00:00"
 }
