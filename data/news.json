@@ -1,8 +1,278 @@
 {
-  "updatedAt": "2026-12-11T00:16:03.456659+00:00",
+  "updatedAt": "2026-12-12T00:34:47.287417+00:00",
   "source": "Google News RSS headlines",
-  "calendarUpdatedAt": "2026-12-11T00:13:45.216060+00:00",
+  "calendarUpdatedAt": "2026-12-12T00:32:29.862310+00:00",
   "items": [
+    {
+      "title": "Ipswich Town vs Newcastle: estadísticas previas y datos | Premier League 2026/2027 - EL PAÍS",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc0F0NExRQjB5bzRNTE0yVEhLamhuekNvZmRURkpVN3p0blVhWEIwVXZHRUhXOU9CMDVWYTZyOWsxcDUzbUx3NXNvVGU3aG1BMmdhREZCQ0tJdjBVV2NWM1pyZXR3bGp5dHN0TjMweVlYUzhnQ0tqWTJyalJmTnUxOVgzY21fNXNONkZ5ZU40NWNhWlU0LUFHRU53Z3AwUno1SnJLNU1UVQ?oc=5",
+      "source": "EL PAÍS",
+      "published": "2026-12-11T21:36:50+00:00",
+      "team": "Ipswich Town",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Stoke City y West Brom, con ocho bajas para su duelo en el bet365 Stadium - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBfX2lqT0FHRUZKTWt3U3lKNzZvT2JpeG5iTHpOMTdmbmpkaGlybjJjWkZYVVhYREVaX3k1ejRmdHdXbTRXNmFCMmJPMUFZazQ?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-11T21:12:25+00:00",
+      "team": "Stoke",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Liverpool FC - Leeds United | Pronóstico y cuotas 12.12.2026 - Diario AS",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQem9HRHZXUVFnVXlCSVBUVXAtSU4xdlhPYnpYQlFkTlprNmlkeEtOWF9lVkc0NjQzNzNBMGE5YzZhRFdlOFVwM0pBaENlaXR1VlM1S2RZU0JiSnhPVlNNMm53dU9YVElCX0c1U0NGLVhDdkpsSWxkR2VEclBMMWl3d1dRLUdVQURJdzNEbWJJOHc?oc=5",
+      "source": "Diario AS",
+      "published": "2026-12-11T20:42:56+00:00",
+      "team": "Leeds United",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Blackburn Rovers contra Ipswich Town: resumen, goles y jugadas clave (2-0) | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xTWhsM0FmdGY1SFRJSmtpcHMxUVo0bVFSV2V6czduRm51b0lVSWg2R0k5d3AzOS1DYndNazlKdkxIZjRzNEtOZ0ZSdWRxUzR2c1VuN3BBNVdDZw?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-11T18:25:11+00:00",
+      "team": "Ipswich Town",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Blackburn Rovers contra Hull City: resumen, goles y jugadas clave (0-2) | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwbndObkJHQW5ZaklnOTR2ekZucGx4R1FEMExHclFrVl9fWWQ0SWt5dnZpYTJVN2NXemVyVlVXWVRfMW1IQjJ4Y3U0MUVrNjA0Q3BJbUdVVXR1dw?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-11T17:46:42+00:00",
+      "team": "Blackburn",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "West Ham-Bristol City, sábado: el Bristol City pierde cuatro de cinco - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPb1kyVkFpNl81MzN6UVNHOFBlSHhqX1c1cUlaWlRRa3AzdnVGb19DMHdrUGN1VlFSMGhEMVNCcGVxWS0wcmgxdVNWNnIwZ2hwUi1tdG9YRlQyQ09jNXlJdWIzQmJsMGJiN3hZSFhvMTdhTkFudUQ2SFlNVDVWQ1hlbjFNR2JEaDVoVWxtZ185NDJIdXVfYmw0VWxsOG4wTndvQUVHcUw5NGo?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-11T17:09:36+00:00",
+      "team": "Bristol City",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Stoke contra Middlesbrough: resumen, goles y jugadas clave (2-0) | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0wY3QzTHpIVmk3cjR5NXlPRnlMUjVoS1kzVzU2dFBvOWNDemozMlJhRXZhS3RjT0wzUVVrSXFlN2dReWllVzlOTkpxaFNHSENqQlJsc3V4ZElKQQ?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-11T17:04:27+00:00",
+      "team": "Stoke",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "¿Cómo formarán los equipos de la Premier League en la Fecha 15? - Premier League",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZDFCdEFWanlwanJlYWVyWWZuTU9sQ0M3Y0RtdHBUWXZqaEFib2ljZzNIc2g5WWMyemxWWmFBR0pES1pQZTI2VVNhRWwxZ3ZRT0VQbUpCOHFwTWplR2V5UmlmMzJkUV9VczlwMUVEYzFMTGlwZFZmMndFOU1jZHc5M1RtYmRfLTJzRTl2ZWhRUXdub2xqbS00M2Q0eVRPT29SemZkZTZLSU4?oc=5",
+      "source": "Premier League",
+      "published": "2026-12-11T16:35:18+00:00",
+      "team": "Brentford",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Álex Baena dice adiós al 2026: parte médico, lesión y tiempo de baja con el Atlético de Madrid - El Desmarque",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWGxySDlhemcwcW5pLW02czRWN252SjBRYURIWjQzTXdRNkVfTXE1SkRfbUxQTHhOTE1vY3dtVnNUeDlnOV96c1FzeGZ3dV9aai10UmtWdHZFazJ2T0NKR3BXVlpQbm5iZWt1YmNfVVZLZlRrUEpOTVJIeGljUVB0YUEwcUpKLVNnVmNxbDVjWW41Y1ZMM2dZdEtVckVyUVQ1TGc1T2ZVMU42Mk9DRm9TQ3psR3BsY09DYkxzTUpjdG5ZVXdRZkZFWmMwT0FkbmpiNkVCY0E0T1VCcnhYZkhmRTdn?oc=5",
+      "source": "El Desmarque",
+      "published": "2026-12-11T16:18:50+00:00",
+      "team": "Newcastle",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Blackburn Rovers contra Wolves: resumen, goles y jugadas clave (1-2) | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9tWlJDdV9pS2x0cENLVks4Ul9CRTREUGhYT3l4b1JBYS1aTXFJWkxmWXA2bGlNa09vX3M5V3JmM1JoYVF2aFY0cmVGcFUxRUpfZlZvMjZ6VDFmdw?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-11T16:01:48+00:00",
+      "team": "Blackburn",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Brighton contra Blackburn Rovers: resumen, goles y jugadas clave (1-0) | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4yWDFEM0Npczk1dno1bklyeFRhSWtENk1OVmFKa1BZUzNzR0hRcF9IOXFfZlZwTHVQWHV6bjlvVzlUbmtKMU5hWDB5UEJaR2JLb3pVcjdiY1dkUQ?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-11T16:01:44+00:00",
+      "team": "Blackburn",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Liverpool vs Leeds: Pronósticos de Apuestas, Cuotas y Alineaciones 12/12/2026 - Oddschecker",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVWVCN3hUQkZ3VHJiZHlfNFhfMFZoOF84MlQ5NTR5TWg3ZTk5ZUFWSGhXMXZ0YWZiVkRra0oxYkR0Tnlkd3NNZUhITEhFYmlVWk1YQnVWalpNRE5sMGczaHFnZjZIcXVISWt4M25uRm1Pa3hCQ3NKXzFUMkVOSVZsdVhsWkZVUGlnVVJsaUFDSUIyWnpKbDJ3MWxFbWpkcEtNTzNlU0stNnlZSmZab2ZJ?oc=5",
+      "source": "Oddschecker",
+      "published": "2026-12-11T15:32:00+00:00",
+      "team": "Liverpool",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Ipswich Town-Newcastle United: dónde verlo, canal de TV, streaming y hora de inicio | Goal.com Espana - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPWnBYNkxGVEFJNWFhZlZjSkp1U0FSOS0yNnNyNXRYZXpzWmJCWFBNZTdWSnZ1YUhUb0hTSG9wV3FCZ05VNEhXRi0wWlFaaGNiZWpsdDFfM1JzTllKQUI5VDNCZ2MtUmQtTWZ6aGk0bEQyeXdvaE0zRnNVakZfNlRPY1Z6am9jS1ZnMVNSNldjNEo1WW1qRGZsZlBvSlVGX2lRc0NUUUQ0MFpsZFhTeTJzREMtUk1ZR1k1X1hneUlQVjJycGExcXhKbFJQLTlTSl9SdHIteTdUQ2tZa2F0WkxrUTdsRmpsR0hRbDFxOWk3OVVjekl5b3FXOU5JN0hHVEtLT1NQakJnWHI?oc=5",
+      "source": "Goal.com",
+      "published": "2026-12-11T15:12:00+00:00",
+      "team": "Ipswich Town",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Parte de bajas: así están los cinco lesionados del Real Betis | Zona Mixta - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBJWmdKODZBRnlLb01zd2JfZXVLQ2xEdnEwNDBIbGV3dndlU0Y4SFNNWUlxS1FsbHBVaXlR?oc=5",
+      "source": "Howl.Link",
+      "published": "2026-12-11T14:54:03+00:00",
+      "team": "Venezia FC",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Stoke City-West Brom, sábado: cuarto contra tercero, a un punto - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOTRDMEkzakFtZFhrTEwxN0ZOVmFtS1gtdmVrU2tCdllFRXVvQjM1TWNhUERseEIxMm9xT1hBWlR2SmZ3NGdWcFZaLUdRejlsOU9UMUZPb1l4ZWJBa0hVQVFXbFU4aU45R1QzaU1IT2xaeVJfRmJGeGNQLXFJUHo2VXhPQWxVRk5vTWlXSkhhYmxaZ0lmaEpsaDFlczQ2ZFFUSk01V2tJQ24?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-11T14:40:00+00:00",
+      "team": "West Brom",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "En Directo: Cagliari Calcio - UC Sampdoria. Partido de la Serie A 2010-2011 | Fútbol en El Correo - El Correo",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYzVYWDZ2b3dLbnN1M3VGNnYzdGdKY2xCdFpUYjNpTFBaaHVzLWttRE5NeFRXWkMwTndGSlFUUkNaRmpnVEtxWHRKbGotQndVODNNb1ViY3B1V3ZqOGlwS09fUTQzVGsyTzNWdG9ETjlybTlWbGkzZFJ3VERPS2pvdW9hLVpGQXhNQk4wcldlb0pZYUV5Nmx1ejdZZUdiUFViNlFyQmVqRjVhZ0JKME9WeG5PQnk?oc=5",
+      "source": "El Correo",
+      "published": "2026-12-11T14:29:04+00:00",
+      "team": "Cagliari",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "West Ham contra Sunderland: resumen, goles y jugadas clave (3-1) | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1odUl4RkJ6NkQ5c3dod1lnbFpYOGxMblUyUU53Rnh0cXdUQ3p6cGhoVkdaaXRLUkpKNzRVdm1sQXFQaEJCYW9SZUYxNXduNGdjb0xHWWdfSEtzZw?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-11T14:23:53+00:00",
+      "team": "West Ham",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Arbeloa confirmó tres bajas por lesión en el Fulham - Premier League",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTUotSXppbzMwMVFmZUI4N09YN0VEb1ZCS3RiOUFlOU1UUDVRbjRhNFpzWEc1aUMtenVTSGRJaWl6eHplT01yMnI1UHZ6eWQ0dW9VejFCOVktRm1US3FEV3NsUW9DbzZHMnJTTWtaeXpheDdtalhPZGwtRzRfMDhMbzd6bjMwVU1ueFQ2ZG5GTTdDazRwMGpF?oc=5",
+      "source": "Premier League",
+      "published": "2026-12-11T13:38:41+00:00",
+      "team": "Fulham",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Hugo Goñi: \"Siempre hemos tenido ganas de jugar en el Mini Estadi\" - Levante UD | Web Oficial",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGc1blkzdHVJM0cxU3J4VFA4NzZlSFNIR2Jxck1nY0lDVlNzX1RQeTRKa2lCcm4zVU5STlN6N3h5M2JJZUtqSWNoMmxxQkQ1WFBKaXlacGJudWFZUzVjaGlSZHFzQlItUkRybjNyUDRRb1pmQ2p3bkJ0T1VoWFl6M3dSSkJLV3RpS2J2VUlIWmpFTXktVnRuWE9kZjU0M1U?oc=5",
+      "source": "Levante UD | Web Oficial",
+      "published": "2026-12-11T13:30:22+00:00",
+      "team": "Levante",
+      "league": "LaLiga",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Stoke contra Crystal Palace: resumen, goles y jugadas clave (1-2) | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBaUUNHLTlvRFVDQ0lVTnNPM3dWQ0k3UllSRWx6SVBrRXVuZjFuS1BwQTE0QkN0d1JPaVVZZTNyM2NWakJOTS10WF9kU0JSOXY4YzhGd0FGbF82UQ?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-11T12:55:27+00:00",
+      "team": "Stoke",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Virgil van Dijk, duda ante el Leeds United: Andoni Iraola informa sobre su lesión de rodilla - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZVFSOWJsLWg0cjdhNjgzSV84RHNnVzg0a01YX2w5SHAwU0UxOUNSQzBzM0pxSW8zNWI5OF92UDFOaGdTRDM5MjNqYXBtUk12bmhBcHBKNENoN0Z1N2xJRGowcHpmakduNExrNW52YUFkakRpZFdzb0pvb0xmU0xMWU94WmVpRzZZRU1xRjVHZWE1Qi1DdkFHNGVKLUpxRTZ2X3dualZKZVVPQy1BY0FLMXRHQ0FrQ3V5Q1Q3azBFZDNNMG5Nd1A0b3lMWmVacE5LYzBXVVBmSDVoQTA?oc=5",
+      "source": "Goal.com",
+      "published": "2026-12-11T12:17:43+00:00",
+      "team": "Leeds United",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Bristol City contra Sheff Utd: resumen, goles y jugadas clave (1-0) | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aVllvWTE5YVZxSHdFcy1UVHAtYkdTem5nY1I1a3FlclhkY1BlQXNWNnNhZWtRMWlUN0poZ1Jod21zS1NuNW03STBVS1JIbW0yblVyRmtPWDJ1QQ?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-11T11:51:13+00:00",
+      "team": "Bristol City",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Turki Alalshikh y Derby County: nuevas dudas sobre la compra - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZm41Tjhma3o3Z2gzOThYN0RJeXNfYXBoOWF1UGZIQU9oQkZTcFZzdGREX29KME9CQVFhMXhHWXlqaHY5QlZZb0dwQ1R3SXItUU9kc1ladDJxY0dKN05maldudjNacWppRzN3UGRfbkNlb2VPQXZROHA1bnJEM3hSdUVtdDFjMTZXcVJoMnFUb1JvT1h2Q3RaVF9JUWpzWk41enM5NF9RTXdtTFlRM1FCWlcwYlBqQzBYNVNV?oc=5",
+      "source": "KarloBag.eu",
+      "published": "2026-12-11T11:08:23+00:00",
+      "team": "Derby County",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Ya hay sanción para Monchi tras las palabras sobre el VAR: “Es socio del Alavés, como mínimo” - CatalunyaPress",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOUFc1clBKR05DNG9IUGd5N1ZGRjVKVGhOZUFsLXBSZTdpY2Q0TGZ5eDJoVE8yMC0zQlY2QnV0MVVDNFlrTHRIblJGcFd5WXZxay1YU2FMRDhZZDdjMnpLaWtJaHJSSkNTM1c3eFdwSmJDV3RXemxiU2VMR1N0Z1RRY1NHZllFS0pKeHhIdnRpZnUzQzJicjVISFc2MFRJOWRmdU9BN3E2bWVZVmxFMHpKRzVlakpCdjFNYnA5clJLbXdkdVNXTVVpNg?oc=5",
+      "source": "CatalunyaPress",
+      "published": "2026-12-11T11:00:00+00:00",
+      "team": "Alavés",
+      "league": "LaLiga",
+      "category": "sancion",
+      "status": "unverified"
+    },
+    {
+      "title": "Lankshear anota su primer tiro libre y Middlesbrough vence 2-0 al West Ham - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0tcWRJR1NPbHB3RXFNOFVYbGhQTTVvaGZNV1NaSDRQVG1QeFZ4WGEwbW1tMW9ad0hoaVY3SFVBV2h2dEpHekRSUGJkZjNlWHc?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-11T10:48:19+00:00",
+      "team": "Middlesbrough",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Stoke contra Newcastle: resumen, goles y jugadas clave (1-0) | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0RmF0M25COUIxZlZCaGNVU25ySm9aWXRaek15Q1AxYTFiQWFnY2pvNThpZC1TZXhwSDliN1hNR3hLbjFQQUQway1OSzhYRFU2UlVTMHZEQjNxdw?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-11T10:33:02+00:00",
+      "team": "Newcastle",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Próximo Partido de Portsmouth: Portsmouth vs Birmingham City Horario, Marcador en Vivo y Agenda | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Cc3ZGeWdFNkhjd01yYWZVMVpzd00zQlhxVjBvX2ZuQXc1TFd2QlZQNUpLaUFFYnJseV9FRF9vUDAxNHE1aHBhQnVoZk1UWVFOQ3cwaFkxMWMwUVZFYzRMODB4VndvUQ?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-11T10:11:06+00:00",
+      "team": "Portsmouth",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
     {
       "title": "Ipswich Town - Newcastle United | Pronóstico y cuotas 12.12.2026 - Diario AS",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekRHU25MNnlDMUZ5eW8wWUM4bUVRZzhPOWtoQkFKVXBORnJoaFR6bGJtQ0owbVBvRXpyLUlzakZDYlFtZFNXcjVPQlNvVEcxMG5SNFR5emRBZlI4OTVXWDFucUtLbWxuZlQzYnM3dU5PUU1RUWpSRTk5N1RvR2FIcDBsOEtMRmNWWDh1Zkh5ZmlldUJmaFE?oc=5",
@@ -10,6 +280,16 @@
       "published": "2026-12-10T22:23:17+00:00",
       "team": "Ipswich Town",
       "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Nathan Jones no descarta fichar a un delantero en enero por las dudas con Leaburn y Mbick - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBvU3FNcDNzSW1UOHVCSVF0RmhUNW5sWnRQNzZRdS13MUxoWldDcHFRV21EQ05ZdEQ1dlJzaDFjRkxzTHB5RVltTTVFcXo2akU?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-10T21:10:27+00:00",
+      "team": "Charlton",
+      "league": "Championship",
       "category": "general",
       "status": "unverified"
     },
@@ -34,23 +314,13 @@
       "status": "unverified"
     },
     {
-      "title": "Guridi, Fofana y Agoumé entran en la lista para el duelo ante el Elche | Zona Mixta - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1FQWtiVW1PZFVmS095Snp4ZmhVQWo4SWZGTHp6T0ZFRzRIR2YwMF9fV2tLZWNTaEl3bTFv?oc=5",
-      "source": "Howl.Link",
-      "published": "2026-12-10T17:47:38+00:00",
-      "team": "Venezia FC",
-      "league": "Serie A",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "🚨 Sigue en directo la Junta General de Accionistas del Sevilla FC | Zona Mixta - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1XUXJBci1OdHBSaWNKZDZGY1dDMmVYV0FqY3N3LXh4TFBDTHFrUkh4dlU2Q1ZXSUMwZDF3?oc=5",
-      "source": "Howl.Link",
-      "published": "2026-12-10T17:47:37+00:00",
-      "team": "Venezia FC",
-      "league": "Serie A",
-      "category": "general",
+      "title": "Manu Sánchez, intervenido con éxito de su lesión de rodilla - Plaza Deportiva",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVWNVOTV6MkdGcWRIYkF1TmV2X2FCSmlrQ2R0RktSeUJpNmZscXROdGNnRzUtbDl4VHJCUWhKSnBoREQwTmVjX2otNTFHQ2dRN2tlRGtyMkRqUkJRdWFqOEpORm01QVdBZlFvcldnVjJudU00dDJBMHIwU0hsSXJDaE5YTzBvcEhuWmtKXzlkbDh6T0lCQnFOSlhvdTE5RE1EcC1PWXJoOFRXYndiSnpwRjAtektITExSUjVHellzT09ZQQ?oc=5",
+      "source": "Plaza Deportiva",
+      "published": "2026-12-10T17:56:29+00:00",
+      "team": "Levante",
+      "league": "LaLiga",
+      "category": "lesion",
       "status": "unverified"
     },
     {
@@ -64,12 +334,62 @@
       "status": "unverified"
     },
     {
+      "title": "Portsmouth vs Birmingham City: Pronóstico y Apuestas — Championship 12 dic 2026 - PrensaFútbol",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTmtnVjBfYTVuU2ZvWkhOX19zNWdoT3k0T3ltZUZrYWpPem0xOUhCeXpLWFl6elRRTzlwS1kxX2tQRmVEN1lhTWtKX1BUNXlaZGM1T3dRWGhYdllSNFVHMW9SOFdvSzBhV1N6Wms2alZGcVpYM2gyWmUycGtPVDl1ZGEzMmVpcWo3Q1ZYV3VpWDNZcE92SmdLN3JPbzN5LUhjTy14ag?oc=5",
+      "source": "PrensaFútbol",
+      "published": "2026-12-10T15:01:33+00:00",
+      "team": "Portsmouth",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
       "title": "Charlton Athletic vs Swansea City: Pronóstico y Apuestas — Championship 12 dic 2026 - PrensaFútbol",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR0NrSmlnOUZ3WUVmSnlWS2I1RFRSSHoyZVNMWHBhQUVTVlRqZTZBeXh5c1BzRmtXYmZYaWZja0FNbGtCZS1HT3hsQUlhZDZVVDROZjFEdWt3QkpwUGZSR00xdFhKWUl0TzFzeUIyZW03M0h2bTNLM1NlTGEwa0k5dWNnRGVIM2NaSUlQZ2lFMVhhVXgtU3RhU3VBeVhkMkdfQWpn?oc=5",
       "source": "PrensaFútbol",
       "published": "2026-12-10T15:01:24+00:00",
       "team": "Swansea",
       "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "West Ham United vs Bristol City: Pronóstico y Apuestas — Championship 12 dic 2026 - PrensaFútbol",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTlp2TmotU3FzV0FQdDlfVUdUZnpGai1JQXFUTTUzd05kY2Z5WldIMW1yMjFvOWZSdktfSDhTdHFSekczcENxUmVMQlZnUUNJRVdfcVlEc1ZPVDVQWmJBbFRLSFdoTXhxc0dSUGt5NWJkQVNsaDJTcHhhN1RtYll5bG1TZk0zcHNPVVBBTHhyQi1PcjkzVGtuaGdIRDFFc2dnVVctVTJkMA?oc=5",
+      "source": "PrensaFútbol",
+      "published": "2026-12-10T15:01:18+00:00",
+      "team": "Bristol City",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Blackburn Rovers vs Derby County: Pronóstico y Apuestas — Championship 12 dic 2026 - PrensaFútbol",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZ3RFazlyQldzWGRBSFlsTTBkLWZ5aGFFb1p1Q3UtNzk0SWNZRDF4VlhyU1RBVmRvVGVwMm1Xc0JjX3ZEajl6U1dsWmJpdFZpSTRJaUJEZFNkLS1zaTM4RjhQNUVvdlhuNXliOWwwdGR1dWVKaGhTNXVTcW1Bd09hWk40c0RkeWtfaGl0NzdBaFU1OUp1Z2FJa0tsTEpWNEdxakE?oc=5",
+      "source": "PrensaFútbol",
+      "published": "2026-12-10T15:01:13+00:00",
+      "team": "Derby County",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Virgil van Dijk y Liverpool: novedades sobre su rodilla - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOalN2YUZVV2NqcWNZNDZwWWpXMTdmeFpQdmgwUi1FdjJEd0ZSMkdEYnUxbHFwSWVEdXZJMjlPamdSVjdjU3BTOFluX1c2OGRiREh2N21HcXNWN25WQjBLYzZBVEV5TEZBOEZoY1FGbXJkdFdzd3RLZThlajN1dUV4R2VWa0NRTkUycUlZUmZ4WmpSWXVmdFczSnlidjdvVlRLMDNKN0UxOHI2THFockZ5MG9Zb0lDRFBFWjcw?oc=5",
+      "source": "KarloBag.eu",
+      "published": "2026-12-10T14:21:30+00:00",
+      "team": "Liverpool",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Luis García Plaza: \"Tenemos que evolucionar sin perder nuestra identidad\" | Zona Mixta - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1Eek9UOG04RjlhX3BXLUJvcUFxa2E1clFJZ3JheWFxSk1KaDhxQTFQdHpSZ2t6VmNXRTdN?oc=5",
+      "source": "Howl.Link",
+      "published": "2026-12-10T12:50:38+00:00",
+      "team": "Venezia FC",
+      "league": "Serie A",
       "category": "general",
       "status": "unverified"
     },
@@ -104,21 +424,11 @@
       "status": "unverified"
     },
     {
-      "title": "Alineación probable del Sevilla FC para enfrentarse al Elche CF - Diario de Sevilla",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZzVRZGRUR3ZRM1FQcGZ4SFpjdTZyN1J0S1dWdVlka1NKRmpMeWpyUjE5Y18xcnU5TXRuWjVvVTdNQ2VnZnZNakYwUU4tUUJMMlNfTzZCUnotRDdWRkNVS25iUG85US13OVppcThYamIwVEdSeWVvUUJKU1ZucVY0a3JJcHRjUHVqYVZHZnlpeExqcXBQbFBORnctX1hDQk9FeDRWbjRwRG9tdGc?oc=5",
-      "source": "Diario de Sevilla",
-      "published": "2026-12-10T12:05:25+00:00",
-      "team": "Elche",
-      "league": "LaLiga",
-      "category": "alineacion",
-      "status": "unverified"
-    },
-    {
-      "title": "Bolton Wanderers vs Wrexham: Pronóstico y Apuestas — Championship 11 dic 2026 - PrensaFútbol",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOd3REUlJzSlVxTkViOWljQWZBd0RSeXZUM1RidUcwS0JoYTUtZThDZVV0UG5CVUJyX3NRV3J0elVNdXVNc3JVVnBqOVVsQUhlYlc5U3huTThKS1Jyb3pVZzE1UmlwUU10RkZ1ZTZXRVJWbkJvakE2N0hwZnpWWlBXZm1jeWM0eDNPb2tIZ1JyVTRxcldUdDFSdGloOGpkb2x4WHc?oc=5",
-      "source": "PrensaFútbol",
-      "published": "2026-12-09T23:48:28+00:00",
-      "team": "Wrexham",
+      "title": "Jack Black se suma a la campaña para que el aeropuerto de Birmingham lleve el nombre de Ozzy Osbourne - COPE",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUkxwRXNqM0VKcnNaQmRua3lXTzFWek1Jd3hTZlNnMjRNb3RudUdyNlhHU1BqTF91WFF5ODQ2Z1ZsUllwOGl2YXlRZjZWcTF0WWU1VldsZU9zTzc0RUlVelhiQjhlZnUyX3FoZk15X1ZLXzV5WjQ0RndXUFpwLThXeXhicE9vYS01bGFlLVRsclVId2ZLeFRsMkhzVzNXOVdxR094eU1hQ1BlT0dSVXBhY3hLNXItWmR0WFRhWGJja2VwYUdCQm8tOUFTZUJFdUJIc1FzQmpWb2ZTd9IB3wFBVV95cUxOYzhNYjdJNVB4aG9wNHVqT2w5aWFSRWFLcG92NXlwYlMyTDNCSlpmRHhOZXZkY2dKNXZOaG81SXNDbGVUdDROMGYzbkRJdm9sOXZqTDRlY3hqSWc0bkRFNXhrenozcTkwbThvZVN5Tk1leVh5S0NhNzdPVTRxZG5temNvUFJyUjA5ZHpKNnpGcVJTVDZyQUJWMWFVTmQ2bEZNNlAxZkNoR1AwZ1liZHY1a0l6X1FPaUo4Y3dONlF6aUdzb05rem56NGF6aFZJOVdITm1YajItR3FmZkF3VWxz?oc=5",
+      "source": "COPE",
+      "published": "2026-12-10T09:43:00+00:00",
+      "team": "Birmingham",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
@@ -144,22 +454,42 @@
       "status": "unverified"
     },
     {
-      "title": "Ipswich Town vs Newcastle: estadísticas previas y datos | Premier League 2026/2027 - EL PAÍS",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQc0F0NExRQjB5bzRNTE0yVEhLamhuekNvZmRURkpVN3p0blVhWEIwVXZHRUhXOU9CMDVWYTZyOWsxcDUzbUx3NXNvVGU3aG1BMmdhREZCQ0tJdjBVV2NWM1pyZXR3bGp5dHN0TjMweVlYUzhnQ0tqWTJyalJmTnUxOVgzY21fNXNONkZ5ZU40NWNhWlU0LUFHRU53Z3AwUno1SnJLNU1UVQ?oc=5",
-      "source": "EL PAÍS",
-      "published": "2026-12-09T18:23:55+00:00",
-      "team": "Ipswich Town",
-      "league": "Premier",
+      "title": "Levante vs Alavés: estadísticas previas y datos en directo | LALIGA EA Sports 2026/2027 - Diario AS",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVWdiTmktbWpKYUk2dU9IZFFVa0lKeVlFR3NMNWNlRVliVTM3c1lHRUYwN19PMFcySnlWWVQxbnJnUjFYbmFaaTNBMlBtSzByODVHQzZ4bnhsVlc3ZHo2a0tZSkFIRVVUdnd3SVNpOHNSdmNmRkFQSlAxb1lGc3BTWEJ6d05USERrOGdKZ21WREs5UQ?oc=5",
+      "source": "Diario AS",
+      "published": "2026-12-09T18:16:41+00:00",
+      "team": "Alavés",
+      "league": "LaLiga",
       "category": "general",
       "status": "unverified"
     },
     {
-      "title": "Dituro, baja en el entrenamiento del Elche por gripe, ¿duda para la J16? - Jornada Perfecta",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DdVJXc1NTNFpyLXoybEpneVVrVWoxdUViMGJpekE4TWNvNmRFemlXdjlFSnlzRUlhbVVzTkNKQmpnOXJNWUVvc3ZyTDdOSHRpQzlSdk03UXRja0RaUlB5eWtoVmVYQQ?oc=5",
-      "source": "Jornada Perfecta",
-      "published": "2026-12-09T12:09:55+00:00",
-      "team": "Elche",
-      "league": "LaLiga",
+      "title": "Pellegrini cambia a más de la mitad de la alineación que ganó en el Metropolitano - HolaNews",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQXJDSjN5Nkg4R29acEJCSEQ3clJKVkUzSFIxYm40Q05zYWhRNV9WN3hjVjE0dUl0eldya1B2ZzRHWVM4aTZ0RU9vaDVxZDlUZG13X0o2YXgzcEtzZjdNZkNZU3Z4MkFpWUx6WFlwblpCM1hyazdxVFNYVTRackFlSFh6T3hXUFg4aVk5b3I5Nk1iZEVfV1dsbE1GaUphVEZiX096RWFB?oc=5",
+      "source": "HolaNews",
+      "published": "2026-12-09T17:16:35+00:00",
+      "team": "Birmingham",
+      "league": "Championship",
+      "category": "alineacion",
+      "status": "unverified"
+    },
+    {
+      "title": "Tottenham vs Charlton - marcador en vivo, alineaciones previstas y estadísticas H2H - FotMob",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdXZLV3R5cnRaR0NzaUpubTdHdENtQU1tQ1IyU3htdGUtcW5vbEVkOVZWOG9aUTR3WDFmWHd3QlUtSGtHQUVDWUh0UW51Qk03Qzg4X0pDQ0cxdnVmSWZlMFRVR3p0dXZHQkZTOUR5M0pBTjNySmx6clZJeVItWncyeGZsZFNLTUFmTE9n?oc=5",
+      "source": "FotMob",
+      "published": "2026-12-09T13:40:37+00:00",
+      "team": "Charlton",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Resultado Derby County vs Bristol City (3-0): alineaciones, posiciones y estadísticas – Championship | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPb2JqRnR0QlRMMWNQV3JjMmNQOS16Ynl3bVBrVFBoM3hEMDNDRlQyaW9NMnRiVWxNSXROWmk4T3pIb3d2Q0hOcktDZHA0UERRM3U0?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-09T12:45:00+00:00",
+      "team": "Derby County",
+      "league": "Championship",
       "category": "general",
       "status": "unverified"
     },
@@ -174,12 +504,52 @@
       "status": "unverified"
     },
     {
-      "title": "Ipswich Town vs Newcastle United | Pronóstico y cuotas 12.12.2026 - Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNVXFlSDNDLXdySVJQQ3N5cXRnS3ZRWE5ISlZnMHNhbHppanpqaVZaOHhTbmJ4Zm9CZ0FTeGJKa0lrS2dfVXZRQXJORzl5SFhHMHNJWklwdGo0MFBJNmxjRExmV1I2SV9aMkVsdm11dlRWWjY1bjdVb1cyY2I3NnV6UE4tdjFfTXM2ZExxTDctWndwWVFzaWl5SWczUjRZVC0xZW9KSXlPVWttZC03cUsyOHZ5X0FNUU1vN1VOTG1vNUNNd2M?oc=5",
-      "source": "Transfermarkt",
-      "published": "2026-12-09T10:25:30+00:00",
-      "team": "Ipswich Town",
-      "league": "Premier",
+      "title": "Alineaciones probables y previa fantasy del Levante – Alavés (J16) - Jornada Perfecta",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT0JoUjNHUnFIRG5XVFNOSElKaVVNcEFWV2NYSEVqUmRMYzh3d3QzQ2t0QUI2TjNIOEdUVEphVUtXWEEzSVNONWw1eXZ4czl0cHgwa1VHYTM5Q0dDclRKR3ZYWGVIZEVkNGROTW5PZERlQVpBM3YwYnlDX0ZGZ1ZmOQ?oc=5",
+      "source": "Jornada Perfecta",
+      "published": "2026-12-09T08:05:29+00:00",
+      "team": "Levante",
+      "league": "LaLiga",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Bristol City contra Derby County: resumen, goles y jugadas clave (1-1) | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00bldjVXhXa1lHYWpkeDdTcWl4YWhmSUdrZzB4YlcyWC1udFNYZkEzU2NPbHJZbDdHUFRGN2RVOVBGSWhtNG1raTVnMnlOYmZSd2RvSi1uMVl6dw?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-09T08:00:00+00:00",
+      "team": "Bristol City",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Edson Álvarez trae el santo de espaldas y vuelve a lesionarse con el West Ham - La Opinión",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPU3VTTjZmeHlYY1pjcHdnVmVjR1d1aHRLeFdNUG5EVmVzUm95ZlFiSHdUZ0tqZXRXeEoxcmdKVkRxVjVCRExpY25aZlYtSDdmRm9fVHFyX0czdlJhT1FCU2NWSWF2eTFsZy11Zl9FMGt4bGZXQ00yX0NtMXBzTkpWc19RemhUOFl0bW9CLUdkX3Y5WmptT05XVnhxdXE5VVRUREJyVDI5UHpPY0llbUMxNw?oc=5",
+      "source": "La Opinión",
+      "published": "2026-12-09T01:57:00+00:00",
+      "team": "West Ham",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Millwall 2-2 Sheffield Utd: Tanganga empata en el 90+3 - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSEhMTVFjOXVDZmItUlZPeGFKRW91dDZydjRPd1JVejhrRW9RMHNXLVZHS0FqVGhFNXkyUWFZb29kcVZkQmpYSjRjZGhkVUwxTEduS29RMVhTT244aUQ2TFRmU3g4eF8zeXIxZHcxYmZwdXlST1ZzWFFmRS1ZRkQ5cWZSVXNmRVE2a21qcGs5NGhSak1hOG1mOTM3QTVEOGc?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-08T23:40:30+00:00",
+      "team": "Sheffield Utd",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Luis Enrique, sobre el punto en Birmingham: \"Estoy contento porque ha sido uno de los peores partidos que hemos jugado\" - MARCA",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONWdTaklyY1FUa0FkTXlJa0VzNXp5Ul93WlJyU0NpNVJKWkl5UzFnWEs0UERlYncyUllQQ2tjaDN4Wnd2anliNEQ3cm81MDRFM3RWRVBsV0pIRkFGZ0o4YndsQzk2Y2pIRUNaSjgtS3dGNHV6c25DU2RNOXJiQnRjQm51RG1NcUgxSDgyVExPdmxCVmJ3SFlrZVd3NGxtcTFsTExHYjltNGw1ZnIxRUp6MTVDZlhCNksx0gG4AUFVX3lxTE5BYW9EVjktbWk2ejVtWjBjenkxS09ES0tiUnRnVFc3VFRWLWNwZ25VVnVPUDRaRUMxRm1vV3FaN3owRzFXamJjdnZ5TlNRRkh5b0doUUI0YldEZ3pJZTR1cTBwSWMwd0o5a2ViTS0xWXo0b1Z0QXZrdnBycWU3dmdsWUNGMHktdkpxZkxYSkROWHdjR2lkSEljZTNYT2ZXZ0hlS0U4SWJ3czZ0MGZNbkd4MVByQ29GVE8?oc=5",
+      "source": "MARCA",
+      "published": "2026-12-08T23:01:00+00:00",
+      "team": "Birmingham",
+      "league": "Championship",
       "category": "general",
       "status": "unverified"
     },
@@ -189,6 +559,26 @@
       "source": "MARCA",
       "published": "2026-12-08T22:27:18+00:00",
       "team": "Middlesbrough",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Derby-Bristol City, miércoles: el Derby llega con siete bajas - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdFBfUlBKN1p2cHZVSXV1ZGc5bmlHMW9VTGhvUFJmNF9yRmdtN1RDdmUtN0x4RDlWWUpia3F2OWQ0ekJxRnlLYnZMTEVlczF4MVl1N0hnczlIZGpjdktOM3BUT2EwcGZOakRYVGp6MmFGWEExcGxkeDE4bC11QTJPX0dWZFJ5ZVRyY3N3QlphYXl3eVBPYkNDekdtYWp6TTB0ZnV3bVFFaw?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-08T22:15:58+00:00",
+      "team": "Bristol City",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Preston-Portsmouth, miércoles: el Preston recibe con seis bajas - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNnBDdlVWUnBxQTExRllhck5mMzJuV1hNQVpmUHN0YlZLa1pMblYwWVIxT1FJUXdXMlpGSlBiODRRTWRGV2xEYTFxRlNkaUFzVk9OTmRLZGxtMXRlcXZDNDRKYkhPVWpJeGJIaW1JS3BSbDFCaTR1YUcyYjlLZk50UDVFLVpUT3Y4NHc1S3Fzc0NiX2xGR3Z2bm9uOUhSVjB4V19EV0JpWUo?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-08T22:15:15+00:00",
+      "team": "Portsmouth",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
@@ -204,21 +594,11 @@
       "status": "unverified"
     },
     {
-      "title": "Trott brilla y el Cardiff suma un punto en casa del West Brom - OneFootball",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc2dBNzlHbW44TU5YeE5oSWZjcDZwN3FRQVdNUWlFZnU0UEZrQVhrUUJ3ekxYNjg5OFl2clBUUUlWc2R1TTBKNUxPRXJfYmZ4QjBXTlVUdTdIa09vbmRDOHRkLUpRdXl1SF9tS2ZOMjNYV0xXcndCZWN6dTdGMUhuMEUwOU43a09MbDJDOGJ6OXc3Q3k5MHhOWU8yVEwwRk9oakl4bk5uY0g1QQ?oc=5",
-      "source": "OneFootball",
-      "published": "2026-12-08T21:56:01+00:00",
-      "team": "West Brom",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
       "title": "¡Mal y de malas! Edson Álvarez es titular pero se lesiona con West Ham - TUDN",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOUjBsVG5rbXQ4QjB2VWo1SE9oeDV3T0dySDU2RlZJT2lYajQzMDlyX1BRRV9ENjFURE02aWtFUk5RRVI1dndVYjV4Uzg2Y0JmSE1zZ1pNWGIzMWVaeERPR09QTGd6YTVTbmEyZUdNRy03UDMySGlpTlVNcFFBSGxsejZ6eHVOWGk5R2VqajgtVE1TWTh2TFVtMmFsZ28?oc=5",
       "source": "TUDN",
       "published": "2026-12-08T21:48:41+00:00",
-      "team": "Middlesbrough",
+      "team": "West Ham",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
@@ -227,9 +607,19 @@
       "title": "Cagliari-Venezia: a la venta la grada visitante desde 25 euros - Tu Futbolero",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbmtDNGN3Q3NXOXIyaDMxTGotY3RmLVdUWDlzV0VfXzExVXp6ZHlYc3AzZ1QzZ2Z1VHZBa3czTEFWZXRkajR2UEJBUG5uRHpnMi04UDNPN0lIcEtFd3gtYXVpVmdMdHlHWGpGc1RjVE41Q2p6WEhxdWJPLU8xU19jNVlLbWJsTFFMbTdkcE9SRG1ENmYwX2hSdkRSRHlkUjFSTEtNU3NVMzI?oc=5",
       "source": "Tu Futbolero",
-      "published": "2026-12-08T21:27:24+00:00",
+      "published": "2026-12-08T21:16:25+00:00",
       "team": "Venezia FC",
       "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Santiago Giménez, una preocupación menos para Liverpool en Champions League - MARCA",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSTFvd1I2OFYyQjdyM29aUjN3OGpDZlFSQV9pYmh6YTJrOFdJUGJtSXEyZ0pLUERwdlVJTWF1ekpnMkNSbjhmR0JaVnJET1NuQ3BEWld3aWxzMTR4RG5nTFp0b1dvbkU2RDNtekNISWx3ZlVNakp0d0tBTVdHbm5VRVF1cVN5dTVSR3J6S0NPZlMxbXRURXExNjROVHpQODRkMkt3ZEVrVGpGZldMbXViSDNqT3dyMFotUFUzQ9IBvAFBVV95cUxOMF90QmoxTW5JVVJSNENVRkNSNDJwekZ1Z1p5NHNPQ2x5Uk9NQi1oOHlZeldFY09zTmFjb1lmZjR4UG5NVWJZekhHSzZDSU56TmdKbzdxay1TemF3b185aFFMSms3V3kwRmJ0S0dzUEVKeEg3S3ZSSXpHNjM3NW85a0pkcGhNbXlqektIOWxTUGlJSm02ZXd2Vms5azNNbWN1YlJHLWQ5enQ5ajBHOGF0dHN3UXpqWmJQS2gxcw?oc=5",
+      "source": "MARCA",
+      "published": "2026-12-08T21:13:02+00:00",
+      "team": "Liverpool",
+      "league": "Premier",
       "category": "general",
       "status": "unverified"
     },
@@ -254,39 +644,28 @@
       "status": "unverified"
     },
     {
-      "title": "Wolves visita a QPR con la mira puesta en mantener el liderato del Championship - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1RVWtMWG5VX01kOV9YSUlFejh0aXFrUEVzSElNUW9sNVlhaTRNMmZITW00eXhUZDc1YU5qUlZUMzlRM1R6UE4yRkVHYm12anc?oc=5",
-      "source": "懂球帝",
-      "published": "2026-12-08T14:38:15+00:00",
-      "team": "Stoke",
-      "league": "Championship",
+      "title": "Fecha 14 de la Premier League: el Equipo de la Semana según los Fans - Premier League",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUmdDeUxUQ2NvUFNKUEg0ZE16MVJPVEttd2o2UHJfUEJydnFDc2FyUFBpTzZQcnNvMlZXNWdsT1QwcDhLX3FFMG9DWlBzOHlRU0Fqd2Z5eVU3TmhuSFZuaFcyYUpIMEttaUg1R201YWlRREgxVlZscndsc1ZVYV85TTZJSEV3dF91cGtCSkdTWHB5Z29qOTROcndnTWVXUUJWbjJiaGdOX1U4NTNyMjRDSVJ0MA?oc=5",
+      "source": "Premier League",
+      "published": "2026-12-08T16:25:30+00:00",
+      "team": "Leeds United",
+      "league": "Premier",
       "category": "general",
       "status": "unverified"
     },
     {
-      "title": "Udinese vs Frosinone | Pronóstico y cuotas 11.12.2026 - Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQd3Q3UmFOS0IwYjkxQ1h6aGdTOGJVX2Y5VE1wQzNXOU05dno3TTZvb2V0WS1rR0Z0LVhtRDRWYVRYMTR1S2hLb3pySXdsT3RZYnZhcmZvUjJkNEY4c0Z2THhJSlJ2U0YyOURuWWFwVUZJY0I0amhuT0dMaVAtRHdBRlA3TzZIRkg5RTZtcGRKSlBwWEV0bWxoWmljMW94ZXNHY3k0S2IwVWY3YmFPWDBfVjZBUQ?oc=5",
-      "source": "Transfermarkt",
-      "published": "2026-12-08T12:51:19+00:00",
-      "team": "Udinese",
-      "league": "Serie A",
-      "category": "general",
-      "status": "unverified",
-      "stale": true
-    },
-    {
-      "title": "Swansea vs Bolton Wanderers en vivo - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1jNlg1bmx0VXNvMVdjUm9BZ2c1OHdKOEh6RGg2TlAzTEZIOUM2TDhiTzVVYjZHNWdLQ2tQdnJUZWo3b0JSTXBoNmFvSm5Pdnha?oc=5",
+      "title": "Peterborough XI contra Charlton Athletic: resumen, goles y jugadas clave (2-2) | All Football - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5iUzRqbFkzczB2QklFX3l1WVVpWmNibmlzTDhlbUItNEJ6Q1piOWRheHZncko5SVF6Vm92Mjl3Vnp3TzhRaW5FTkZtaWxEdVRtMzQ1VzRJNjZxUQ?oc=5",
       "source": "懂球帝",
-      "published": "2026-12-08T12:45:00+00:00",
-      "team": "Swansea",
+      "published": "2026-12-08T12:00:45+00:00",
+      "team": "Charlton",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
     },
     {
       "title": "El Alavés descarta una rotura de Lucas Boyé - Cadena SER",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZHcxT3N1a0EwTEh0eFB6cmNzTVdXM3hhbk1mVkVITFN2N1l3TjQ2TTdLUWpMbS1VMnhBQThaSHBsX25vTWkzOE1BV0hXdXkwNFUycHFXczVJM25zTDVXaTRaMlcwRWw4S2RqYVo0TVFWU2VtQ2YwR0RwbzljYzlmRUZINkNkWkZ0dHlrRFRGMVBlTFByY2laUjNleGFmd9IBsgFBVV95cUxNYkVMMjhGYUtpZ1FrNFFIaGQ1OTl6QTRMR1BMaXRfeDRMTl92X0djVVlTWmNVN3ZIODhsaFd1aUJPM2tOY21RZnZsdklicFlTN04tQXdHS1FRejhRWkJlXzMzUmRMVkVNbFZwTUp6c1JmNEVYSDlSNHFGQnZ0MlRMdFo1bWZjNENQb2REQ281eGkzemNwY0J3R3RHamxzci1HSkVBTnI2ZmktNHlzQVlPSlhn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYkVMMjhGYUtpZ1FrNFFIaGQ1OTl6QTRMR1BMaXRfeDRMTl92X0djVVlTWmNVN3ZIODhsaFd1aUJPM2tOY21RZnZsdklicFlTN04tQXdHS1FRejhRWkJlXzMzUmRMVkVNbFZwTUp6c1JmNEVYSDlSNHFGQnZ0MlRMdFo1bWZjNENQb2REQ281eGkzemNwY0J3R3RHamxzci1HSkVBTnI2ZmktNHlzQVlPSlhn0gGyAUFVX3lxTE1iRUwyOEZhS2lnUWs0UUhoZDU5OXpBNExHUExpdF94NExOX3ZfR2NVWVNaY1U3dkg4OGxoV3VpQk8za05jbVFmdmx2SWJwWVM3Ti1Bd0dLUVF6OFFaQmVfMzNSZExWRU1sVnBNSnpzUmY0RVhIOVI0cUZCdnQyVEx0WjVtZmM0Q1BvZERDbzV4aTN6Y3BjQndHdEdqbHNyLUdKRUFOcjZmaS00eXNBWU9KWGc?oc=5",
       "source": "Cadena SER",
       "published": "2026-12-08T11:30:00+00:00",
       "team": "Alavés",
@@ -295,42 +674,12 @@
       "status": "unverified"
     },
     {
-      "title": "Miguel Sierra vuelve a entrenarse con el Sevilla FC y recorta plazos de su lesión - ABC",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaUdxczRqbWVWSFNyS2FBSl91eV9oNDZqUGFxMHlBRXRyanZzOThfWE5LZXBCOUV0TFlhREZSeG1nLXdsa2VEd296SkNpRndteFNQM2RKbTVINzhKaFJZdUN6NlRKZ09vazZOdWRUOFVpYnZFNEZIUWtpUGRrMjFicWw2RHFMRTI0V0V1YUE3YVR4VnU2S0ZOYVdfellvNGpNTEhINWE2UnB0NEQzY080WWVtUHByTWoxdUFjNXdKbkdYV3JiQWxyQnBIZkN3RFUzUTNZMXFHQUF3ZnPSAeABQVVfeXFMTjBoVnk5NVBhLTQ1cklqZWZlY2lUN1oxRF8xT2FkQ3VOUlhodk5KcVNDY0U5WEx5QmpINHZVU3l2NGt0bDZjQ28zY1dWVFN6YjlyZFA0ZElvSXZLZldSVko0NWtIbXhpdFY5cXIxbWRZYlBUOG1XSWNuamlON1A3RWtKTmdPVHBBdkhxNlR1SklUMGg5OG9JQmlDM2pPTHdzYTBjY3JhZktJdXNIbXBJX0s3OTl5OENlWDlVZzJKbUs4ei02NHB4RER4OFp1alIyYzhrc0dpQUVxdGk0dHJyRFE?oc=5",
-      "source": "ABC",
-      "published": "2026-12-08T11:00:23+00:00",
-      "team": "Sevilla FC",
-      "league": "LaLiga",
-      "category": "lesion",
-      "status": "unverified"
-    },
-    {
-      "title": "Wrexham vs Watford | Partido en Directo - 3ra Ronda de Copa FA 2026/2027 09/01 - Fichajes.com",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoSTJsSllwMHpQWHJtTGVycG5ESzd4MThOVk9vLWgwXzFmcGZCcHMwWnA3WnNZc2JSNVVlTFExSV96STdmdHpIRTRzVkNvNnJXODlmdlg1ZlhTRXFiNFc1andkY01remkxZk13d0Z2LUVVY2VvUHJFZVBSMA?oc=5",
+      "title": "Blackburn vs Newcastle | Partido en Directo - 3ra Ronda de Copa FA 2026/2027 09/01 - Fichajes.com",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVjFmZXBmNTRjV3Z4MEhUQ1R2SzRESExoNG05YWVNLUpWZmNUa0JkOVB5WnFyZzlLZy1BV2NZa3YxbnBJQ1c1RGxWRjhWNU1DamZzLTVXNDUzZ191TGZLeEhaRnRzUFNkcXo5dG5RZWZxLVhNVHJtNVloSW1PS2RROFRIRTFJdDk4QVpsUklZZjA3NDA?oc=5",
       "source": "Fichajes.com",
-      "published": "2026-12-08T10:03:17+00:00",
-      "team": "Wrexham",
+      "published": "2026-12-08T10:03:16+00:00",
+      "team": "Blackburn",
       "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Ben Johnson, titular en los 18 partidos con el Stoke City líder del Championship - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmWmdUcUExN0lHSElVZm1VMDdlQnlIVFF5T281dlo3WmJtd3BTMGZCbURNR0llazVFR0FUaWktOVdmRmRKbkZyeUFPWmRBdjQ?oc=5",
-      "source": "懂球帝",
-      "published": "2026-12-08T09:34:00+00:00",
-      "team": "Stoke",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Lucas Boyé sigue sin entrenar con el grupo y apunta a baja - Jornada Perfecta",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBQQ25femJEYUJlR3hfNWdoSHRtWXl6d2laN2h1Y2dNLURnSVRGQml4M0Uwa19tNEZEdVFUeEItYjJnOEI5ZGJ0SGdlUW9HM3dqZm0zeWdneHhWa1A1N2dwNzZkZEhfNkVVNEtYZG1mWUVVbVRzTTZPZQ?oc=5",
-      "source": "Jornada Perfecta",
-      "published": "2026-12-08T08:00:00+00:00",
-      "team": "Alavés",
-      "league": "LaLiga",
       "category": "general",
       "status": "unverified"
     },
@@ -345,6 +694,16 @@
       "status": "unverified"
     },
     {
+      "title": "Marlon Pack y la opción de jugar de central en Portsmouth ante Preston - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAtcVZ2Z2VoSkVzbWhFSkx1OGhQMlhxZzNsbEtmZTh3cTRwVmpSbEppS0hhdWVVdVgzTC1CbURsRk13SHVERmplQUw4cVQ2UkE?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-08T05:11:31+00:00",
+      "team": "Portsmouth",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
       "title": "Beadle, portero del Birmingham, recibe un partido extra de sanción por insultar al árbitro - 懂球帝",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8yaEJUS2xFRUtOZ1N1OXVGNzUySk5ubUtGSDI0VHVVUWFmbGJyakJ2NDRkcldvX1FWaGstbm5YTzhUQWhyS0t5OEN6ZFBWd18yRUpUUW1Rcw?oc=5",
       "source": "懂球帝",
@@ -355,21 +714,31 @@
       "status": "unverified"
     },
     {
-      "title": "6-1: GOLEADA EN UNA NOCHE REDONDA EN NERVIÓN - Sevilla FC",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNU0dabkhGbS1MUlRSQUlJR1JCNllqVmhCVVY5U0hPdVNXQ3JpY2tDYWVCTk1wUVo4MmMyTFYwUEt0T2wtMGc0eVh5M1lqWXc4dkZ4NlJnekZkNjNoV1NDSXdlekRJTGFZa2hUc3RJSzhfR1dJMXZKRHpnR04tSjhUMDZMUUhmTExDUTMzb0RMalQzWWVBR1E?oc=5",
-      "source": "Sevilla FC",
-      "published": "2026-12-07T23:18:32+00:00",
-      "team": "Sevilla FC",
-      "league": "LaLiga",
+      "title": "Fiorentina - Cagliari, en directo | Serie A - Mundo Deportivo",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ0ZyVjJSOGNKYkd2MVY0c0ZVb0lJd2lsWGZKTThNOHR0OTYtcW5UM3pPTC1CQVJsY29mVGl4blhod0xXNFpqSUdlWUNDTkdpTUdMOHBrb0w0N3BlSk11Y19YM2JrNTZMakM1MmtLYlFUeHQ0LVpfVXhkLVRsVjlFNFJBdUlxVlc4ZktqZ3RzWi1vSWFqdjJLcXNheVh4ODRYWmJrMXZFONIBtAFBVV95cUxOZVhBczF5c3RkbmRPNWg5UTJNY0VRZVk5LTFXNWZpM3NLOWxsMnF0aFpPYThPMzZMeEx2aGRibnpuVHZRUEpEMkw5WF8wZ1p6Q2xKbkhGUURqcTNhaTZuREgzSm02dDNHdUJiUzFoMzc4SHVUSVR1RFNfNXJhS0pyeDJMWC0yRk1IQnZoeWRCb3ZoaTNvNUo0bTR6UFZDMXBsLW1ZVTcwVzQ5SmtianNZeGY4NGI?oc=5",
+      "source": "Mundo Deportivo",
+      "published": "2026-12-08T00:36:30+00:00",
+      "team": "Cagliari",
+      "league": "Serie A",
       "category": "general",
       "status": "unverified"
     },
     {
-      "title": "West Brom-Cardiff, martes: el Cardiff llega con cuatro bajas - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUE5HQV9CTzdpZWRTdEtZYWVNSFoxTVE0Yy1JMWdSXzBxODlEUm5IQjNrLTRiNDc4dVhnYnFSR1A1RjVHZmp5RzI4Sk9rNDVoSEV4dGUzN1lpQmlFcl9Ldi1FYTE0RFNhUVJheXhpclRJXzVMV1VBUHFtSFQ3Y2pxMmxvcW5ELWotc2EzZFBuZHdreHVlLS13eTctX3Jhb1lITDNueWJB?oc=5",
+      "title": "West Ham-Middlesbrough, martes: el West Ham llega con cuatro bajas - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdVRDeUZKdHUwczg4eDNyVFpqczB0SUlYNk5lZ1pzeUtmZTJrUkFoRkp0TGliU0tBTk9fWFdlaDQzTU1tSlJ6TVQzdUE3OEdCcHVZRVQ5NWZzaDNkaVZfMkduRlZDbE1fZmwzNU1JckJTVXB0RmFSSEtqdHV3aVJoM0FPVFFVZTJFcklXbWo5N0VNMzVZam10Y2ZDNFJabkUyd2JBLXdMNDQ?oc=5",
       "source": "Tu Futbolero",
-      "published": "2026-12-07T22:39:32+00:00",
-      "team": "West Brom",
+      "published": "2026-12-07T22:41:08+00:00",
+      "team": "Middlesbrough",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "QPR-Wolves, martes en la Championship: Wolves sin tres jugadores - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTHNqSkdNcllubHRCaGNwMm5WWWQxTjFUdHZVZTR0bC1QOFFadU1jMl9JajdyUzlUb2J1OWNoa2prN3dyaURiOXVJcGxyQmoxMHpiNngtX3d2b3VjV1V2cVJGcDV4SU03RWk5R3FUcFpuaEZLOWpvcG8tRkhUb0RoZ3JDcVhrNEdSZEpKcFRDV1JOTW8wbkR1cENzRUI0am5XQnNyS2UyZUU?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-07T22:39:26+00:00",
+      "team": "Sheffield Utd",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
@@ -379,7 +748,7 @@
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeEh2TlVaLTdQdmppb3Q4Q3p5b0EwbDdyUjVJWFJFdUpxRW5pcnh6dTAwSjlKSUJnRzBfY2ZsS1J0WmpQQlFrRFlLRUt2ZGlFYl9zX0lUcjFkYno0dDFVMEwtaWJWd2tFc0hTbmdKQVVQejFIejlURWZrU3Y1NmtHbXN0VnA1WTBQRE93c3Z6ckk3blZPUGhobkpiUXBQSFRiYVE?oc=5",
       "source": "Tu Futbolero",
       "published": "2026-12-07T22:39:25+00:00",
-      "team": "Wrexham",
+      "team": "Charlton",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
@@ -395,43 +764,73 @@
       "status": "unverified"
     },
     {
-      "title": "Bolton Wanderers contra Peterborough XI: resumen, goles y jugadas clave (1-0) | All Football - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zUU84UUJyZ1daT1VtVWo1cWRLSThMTkRrV1NHZU4tYS12NFQwUWRmODYwWjNfd0RrRFgzWExpQm5HVF84VHhuRkJxMTc2WW9ueWFYcGFocWk5QQ?oc=5",
-      "source": "懂球帝",
-      "published": "2026-12-07T22:05:36+00:00",
-      "team": "Bolton",
+      "title": "Millwall-Sheffield Utd, martes: ambos llegan con cinco bajas - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM3FrN3dES1c1VXFjV0xpaXBHYlNHOHY2cUtybk1rVmxyM0R4YTRTd3QwYVZlVW1OeF9PS2lVc1BiU2NzRjVtcWJNbGFscUM3ckpqbklVZ2VMMkRuS3YzektMbTNYS3NoY0t0U2h6clNfc28xV01scVk0aUYxcXJwUGVCUk9LdEphdC11b2VWOC0xcklyNzNiUDQ3YWRWekh5UmhKeVdn?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-07T22:39:14+00:00",
+      "team": "Sheffield Utd",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
     },
     {
-      "title": "Guridi, baja de última hora en el Sevilla FC - Jornada Perfecta",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4RDh6ZzV0QXl1VzJkTWVLVU8yQkhzVVNWOUswWmFOWk5iX0NRMENieXF5eUZyYzZSeW1QcXNUdlJTTzBCMDNSdzRlRy13a1B3RXVwSnlRNndUR3N0Y2FhLTNBRUZvWDg1dWFiTzlB?oc=5",
-      "source": "Jornada Perfecta",
-      "published": "2026-12-07T20:08:48+00:00",
-      "team": "Sevilla FC",
-      "league": "LaLiga",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Lincoln City vs Stoke City: Pronóstico 09 dic 2026 - PrensaFútbol",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0VfVzVjd2V0eGNzVmRUVU5sNjNRTndWTlRRN2QzcDVEN1k4NmZETW9rU3otak10M216TzZJcVV2VEd4bTVHZVRXMW5rUTlZbEhzTmluWGxQVU4yb1VRVG53OXJsLUlGNXVGZnVZclB0ZDlCQ2x3RUtRdzVwMjJVbV9lbDRiNEI3VUlDcDB2LWRSMFRmal9KYWFYcUhqVjdv?oc=5",
-      "source": "PrensaFútbol",
-      "published": "2026-12-07T19:45:37+00:00",
-      "team": "Stoke",
+      "title": "Birmingham-Watford, martes: el Watford llega con tres bajas - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRGlXMGlxOVlUOE0xc003blJLTFNQQ3M1SnpyT3ZrZzJUOTRDdnUtMVN4ZzFYUHhuSENVV0VrZnFUYjRwZnFBcmZraERDSV9NR3dmemRVd3dyRlJrVkk1UVMyU3Zyak5FT1pnR3F5SlZBaTVRWGtTRkNnd2wwczZEVVpvZGpZLUlWRFJzMkRIM2ptN3prSmEydG5ISmo2Wk5KcGhyRA?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-07T22:39:11+00:00",
+      "team": "Watford",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
     },
     {
-      "title": "'Soñaba con esto': Leoni saborea su regreso al Liverpool tras su lesión - FotMob",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeEs4Wlp4akx2LUE5X3p3NzZqMzZ5b3RFQXNNdDF5alM2U25MVFhqNUNfa3JTUzJ2NWkta2lPTXlzLXBfUHN4aUZLVm84QmJBeFIzOUNjc3JuTnU2WGZpTFVMdG1Pb3NrTjZpOXMxVjNFX2xSNjkyRllkTHctMjhlX0FuNEl5X3VrVFVoa3RMUG5aejZXeHo2UUxoNlBLV2R4dHhzT2NYakZxeEZhVUFuZmQ4M2Jvem12MEpuaEFQbUxOLS1PTml3aw?oc=5",
-      "source": "FotMob",
-      "published": "2026-12-07T19:42:31+00:00",
-      "team": "Liverpool",
-      "league": "Premier",
-      "category": "lesion",
+      "title": "PSG sin Fabián Ruiz ante el Aston Villa en la Champions - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLVBrNkF1dDdWWUFvVkFmMEVWV09QZTcwalQtS3ZBQkNVdGtJZm9sZFdqN3VGR242Q1BybU9YSGpQUE5KWWRJN2ZpZEdmUTI1cFVWMGprU1VVd0pBOENXeU5NTHZkLTN6QjM3dnVVSU9feDlYMG0zWGM5WlpJSHVyMUlESXY1REF0bU9sMmdGVHRBbktVUUFwaWN2TG5NLVJVZk1NbEE1OF9wUjMzU3l5WjczTlNUdEpvR3c?oc=5",
+      "source": "KarloBag.eu",
+      "published": "2026-12-07T22:18:08+00:00",
+      "team": "Birmingham",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Fiorentina-Cagliari: Mendy, expulsado como Kolo Muani; qué pasó - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZmI1M1dDcEJBZzdEeGZId1Btc0pqWHBIVnRRMmdBSHF2blVlNEkwQjBRcnJzSE8tUHBvZU9LV2VYVEpMY0RVd1MwbFRNa0l4Q0ZLcWpBLWxtVmEyV3ZuY09iUzBOX3k2bjJSeFVtTF9RbTVhdlFpc1BPd3BpSF9RWnc2Y3VVazNHYTFaeG14U283VXl3N0NZcTNYZWJ0TkY0ZmtIVXhURnFMRl9lVHdYNWFybw?oc=5",
+      "source": "Goal.com",
+      "published": "2026-12-07T22:02:41+00:00",
+      "team": "Cagliari",
+      "league": "Serie A",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Blackburn-Norwich, martes: el Blackburn llega con cinco bajas - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdnl6d1R3RUoxNlgwYVl0RjJ5VFhEVGZXY0xGYjhxMzhDcFRDeW54aVp5TVBZbWgtN3FZV0Z3UWpxck5sblRfdF8xTDBmTjc3c2U3blZicVdYOTRKQmNLbFVHcE9TQmZQc0FMMEJhTUszZ3QzYU1hVXdmWFdDeGNaZVJpeV9yaWxsUHNmVE1iOWUxUU52UzFZMkc1bk8tdC1FcFlZSnMxSQ?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-07T21:55:14+00:00",
+      "team": "Blackburn",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "West Brom-Cardiff, martes: el Cardiff llega con cuatro bajas - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUE5HQV9CTzdpZWRTdEtZYWVNSFoxTVE0Yy1JMWdSXzBxODlEUm5IQjNrLTRiNDc4dVhnYnFSR1A1RjVHZmp5RzI4Sk9rNDVoSEV4dGUzN1lpQmlFcl9Ldi1FYTE0RFNhUVJheXhpclRJXzVMV1VBUHFtSFQ3Y2pxMmxvcW5ELWotc2EzZFBuZHdreHVlLS13eTctX3Jhb1lITDNueWJB?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-07T21:54:31+00:00",
+      "team": "West Brom",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Álex Jiménez tira de al Fiore - Diario AS",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUzJfSU9kTG1wWjJRYzJFWmNyTUNHdE5pcm5sMGdjZ0xGd0F2bDF0bVd3MHdaUC1zMG5xZFlYNDhZSmNCTm1saEdSb2EzM1JpNWR3VlpfS3NyNks0NXlDbmhtV2t2LURBVDFTYjB4UnQ3YmtxSFRkV09aMDN0dWtGbGVn0gGWAUFVX3lxTE5McVpNanVrZmFqMG8xNlRTUlR4cmtNRTh3VVRHa2FTcXhiYWluVmRyZVlCZmdfNXF3N282cTJ6MUNrQ2RnRG1hZ1JCUldUb0s1bjk1cksyclZwR2J1QVFEUEtEQkV4THVSNE1YS0lncVkyM1pJWl9IQWpMZnpDcDNJNjI1cjFpcUpRNlhwODdCeHYtSHFsQQ?oc=5",
+      "source": "Diario AS",
+      "published": "2026-12-07T21:51:44+00:00",
+      "team": "Cagliari",
+      "league": "Serie A",
+      "category": "general",
       "status": "unverified"
     },
     {
@@ -445,12 +844,22 @@
       "status": "unverified"
     },
     {
-      "title": "Alineaciones confirmadas en el Sevilla-Málaga: Kochorashvili entra en el once de García Plaza por Guridi, que se queda fuera de la lista - El Correo de Andalucía",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSko4ZWx0TlRrdXB1eFVXeExyNnp6QmozQzJTeklYRjdtTWZUdEdnSzlZWkc5NEhKeEt5U3BUb0NSNTJDcUZ0d1JlRkxYWjFHSGlsX0J1S1ZWV1dPejl1bzBMa05lekl6bHJZbUNvaXU2T28xdUxxSTl2bXZ1bXA5RmMxVjFaTUZ6b3NVcFJtR2ppN3N3UDN0VzBIQVdaZDVqaFE2N0VFSjJsYzVr0gGyAUFVX3lxTE5qdGpESGd0NVBUV2xleGVfWVFiZ3FvcHowTjlVTFUtOVlPRXk1TFF5M3paa3FQc1d0YnZFWWhwY3Uzd0dWZ0RuZkxsN01uTWp4dGZWckZITUhZZGYwZTl2M3RYcnZjRkh3LUZvUWhLR09FNE4zemg4LUR3SnU3QjJha09tVmdreHJYaFptT2JTVXhyR1JuMnBlSlFreGNtU0VyMzg5TDNRb3R3LWlNSEFVYVE?oc=5",
-      "source": "El Correo de Andalucía",
-      "published": "2026-12-07T18:55:11+00:00",
-      "team": "Sevilla FC",
-      "league": "LaLiga",
+      "title": "Kovačić viaja a Barcelona con City, pero sigue siendo duda - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOEhUajJnSW1iM2otRVNfQWF2X05JNl94ZVNBLWVjQWdtcVhZSzVDN09NRkg5U01vbVZiMjBRNFdwcFhxQURkdFFVbEd5dEEzcFBna05vMWJZNEZqSDB6WVhaZFZ2MzZRMjNpeTdjbEx2c3JaYnI4UTNFenFoSEl5Um9mNjRvM3hYeFlhbFlYcklUdEFHUmFSUmlDRlpFS3pVT3ozRFdNWDNtOUFneTg4ZkdJalBpSk8wbVVJ?oc=5",
+      "source": "KarloBag.eu",
+      "published": "2026-12-07T18:15:00+00:00",
+      "team": "Brentford",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Charlton Athletic vs Derby County (2-1): Charlton Athletic remonta y se queda con el triunfo - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxaDZ2YUJXd1Y3S3k4aUpfTXluN2I2N1gyTlNFeUdreFRjTUdKS2l4bTdndFp5eGdHOWl1cXFQRS1xWGhmY3NqdnFKbXlvMWtjVXNj?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-07T13:03:57+00:00",
+      "team": "Derby County",
+      "league": "Championship",
       "category": "general",
       "status": "unverified"
     },
@@ -465,33 +874,22 @@
       "status": "unverified"
     },
     {
-      "title": "Romeo Agresti reporta la alineación de Juventus ante Udinese con Vicario en el arco - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3Rk53WEdiczQ1V1lLV1NsY0c0RXJnZUxmVVpFMHRYaGJhOUlTa0c4cEFWb3FtVElxNmI0eTZkZWN3dW1GdHNZdTZUMzhlSVk?oc=5",
-      "source": "懂球帝",
-      "published": "2026-12-07T08:12:28+00:00",
-      "team": "Udinese",
-      "league": "Serie A",
-      "category": "alineacion",
-      "status": "unverified",
-      "stale": true
-    },
-    {
-      "title": "Newcastle United - Sunderland, en directo | Premier League - Mundo Deportivo",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcTNjQ1lwN2F0czVBQnlIandDWXVVcXBuRzZyOVVHTi1fOEpOaFZJMDBYUHZmbkMzb0lNcDdIU1A1RnpsOWRfZkZObG11ZzJZUEJaNnlNeUg4TGdJWF9RTDlHZ3BSMmdJWFR2X0FrSk5rMGNia3d4VE1fR3pMS2xfd0ZJVllvV20wb3h3a2RLQnRkUHlVVmdJSzRXbjhhSGY3OHFGZkY4QXM5dWlrRnJjbHRUaDMwYmZLdTRQcmplQm40SDJ6NW5z?oc=5",
-      "source": "Mundo Deportivo",
-      "published": "2026-12-06T20:23:56+00:00",
-      "team": "Newcastle",
-      "league": "Premier",
+      "title": "Wolves vs Portsmouth - marcador en vivo, alineaciones previstas y estadísticas H2H - FotMob",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMkI2UDBmZjAwTC1KeXZZUzlhUUgyMkI5Y2swamtyWkNTenAxckhIeC1sYzVIY0tVZVR4dVRhd0o4MkVRMkN0VTQwVlh3Mi1iYnlYZ0sxazRWT3NnU3NCT1VpX3otQkdna1p0RFlvcW1OYWF3MFBWXzl2NV9URW9MQTRwZ2ZrMDV1MUE?oc=5",
+      "source": "FotMob",
+      "published": "2026-12-06T23:53:19+00:00",
+      "team": "Portsmouth",
+      "league": "Championship",
       "category": "general",
       "status": "unverified"
     },
     {
-      "title": "West Bromwich Albion vs Cardiff City: Pronóstico 08 dic 2026 - PrensaFútbol",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUkNyejdDSXdTcUtkN1BINGpWRE5fRVUtb1E2RnNrY0phMXlURHJkYzJ3X0NIOU8wWXhwRHVwM1doYUxqemc5bFlUeE1QZ2NYcThBLVFmdGo0ZndFNHdNTDFuZGM3Ynd6bGdfWm4xTlV2RWY1djIxLTZGbjZvU191UmQ2UWlkZTItV0M3VjcxU0ZNYTRJY2tBMVpYNTRFRlpSeTIwbnNUSQ?oc=5",
-      "source": "PrensaFútbol",
-      "published": "2026-12-06T19:45:37+00:00",
-      "team": "West Brom",
-      "league": "Championship",
+      "title": "Newcastle United - Sunderland, en directo | Premier League - Mundo Deportivo",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcTNjQ1lwN2F0czVBQnlIandDWXVVcXBuRzZyOVVHTi1fOEpOaFZJMDBYUHZmbkMzb0lNcDdIU1A1RnpsOWRfZkZObG11ZzJZUEJaNnlNeUg4TGdJWF9RTDlHZ3BSMmdJWFR2X0FrSk5rMGNia3d4VE1fR3pMS2xfd0ZJVllvV20wb3h3a2RLQnRkUHlVVmdJSzRXbjhhSGY3OHFGZkY4QXM5dWlrRnJjbHRUaDMwYmZLdTRQcmplQm40SDJ6NW5z0gHUAUFVX3lxTFBReVlCenhVcWE4TVVPLXZNRlRNcWFuYXlfX2hENkdxcmQ0LUhOTG9abVRoWjhlNm9JdTVHQUdNT051MnBuREVHTC1rb1pSTmF5cm1Na2c5aGJzampRRTExVkdzVjhfSDhKbEp2SlNwU0ZGWjFmRVAzR2pIOVlWLW5jZWZ4dFBibU04b0pRNlU1QmFXTUtZVWsyazlIR05sOE1yRW83dFV1eVQxb0VYOE4yQW9sbl8zS0x2cnlyNTJqOGo2WUhyaDItNzhla1I5dGUzMHYt?oc=5",
+      "source": "Mundo Deportivo",
+      "published": "2026-12-06T20:23:56+00:00",
+      "team": "Newcastle",
+      "league": "Premier",
       "category": "general",
       "status": "unverified"
     },
@@ -516,35 +914,24 @@
       "status": "unverified"
     },
     {
-      "title": "Alineación probable del Sevilla FC para enfrentarse al Málaga CF - Diario de Sevilla",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaU5HVVpkZWlxcW5fcy1id0FZVllSSmwwX1FuRGhJZ3J5RU00SVF2bnFIbS1WaVlPMDNveG9WcWEtUWVzbTFaU1J6MGpJR0gtVGVUa24waVNUd2JtTFVnc0tNUW9jWE83NTNVZEdpM3ZVRWFYZmNtUC1RVlppMXdiQUdTOWtCTXY5c2lsZHJuZXZtM1JpMzRRclpoa3o2RkNwNS1Ocw?oc=5",
-      "source": "Diario de Sevilla",
-      "published": "2026-12-06T14:54:50+00:00",
-      "team": "Sevilla FC",
-      "league": "LaLiga",
-      "category": "alineacion",
-      "status": "unverified"
-    },
-    {
-      "title": "Alineación confirmada de Osasuna para medirse al Elche: cambios en la defensa y el centro del campo - Diario de Navarra",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPc1lrVXVZUzh5WVNLQnl1dENicHdLVy1zLWpVUWh0NDVqMjJCd2o4dGFRNVFWNWM3SEJNcV9kWGs5QlBBdHJ5SnUwRExyc0s0anBXbXdTMFBtRGhqSW81bndVYnhaSWZuQ01ZX2w1TG5FOHRUUWxpWnhGV2t3aDF0SlBmSG4yTHZ3TUVNYXFxOUgySUVMaF9rdzZUcG5CbVRRS0tOMHJaS1JzZFYySlh0REhPVGYzc1hPTkd1czQyenJ1YUZJb3lGQm9xX2Jod3A5UVBZRUQ2dHhnc280SGFtZHBtQi1tbXA1ZTk0LUJwVTNKcTJy?oc=5",
-      "source": "Diario de Navarra",
-      "published": "2026-12-06T11:52:36+00:00",
-      "team": "Elche",
-      "league": "LaLiga",
-      "category": "alineacion",
-      "status": "unverified"
-    },
-    {
-      "title": "Juventus vs Udinese en vivo: canales, streaming y horarios de la Serie A 2026/27 para México, Latinoamérica y USA - DAZN",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeDd3RUFTX1pBTFFQNTNXTzIyWEo0QnZhWFFfeW1GNWp1dWRUMXlzUWZLb3o0NjNUODRsNmcwU0JOS3FubWxSc1NxV2xGcG9QcktoeEhXVV9XZjkwZ3A0ZmRoeHc5Z1NSRGFTcGR6eEZjR0J6WUZZTGZVc1VJUWFCT3ptVVBwWl9jUTRXSldkOEhDYm5HOFY1M1RRTUIxNHZqdVJDcGU0MFNFWW9Yc0ZlY1hWY0pyQkNJOEpEU21qby1SRHRFOExLMXBPN3k?oc=5",
-      "source": "DAZN",
-      "published": "2026-12-06T09:45:56+00:00",
-      "team": "Udinese",
+      "title": "De Gea entrena por segundo día y apunta a titular con la Fiorentina ante el Cagliari - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1aVGxtYkxaVzZ6LURkQ3V3TkRqVmczdFpXWWl4cFJDc1Q2YUxqX2pZdTcwTHdQcGhtYWY1amgwMEZGX0czWmhDN19UdGJiZkU?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-06T09:48:00+00:00",
+      "team": "Cagliari",
       "league": "Serie A",
       "category": "general",
-      "status": "unverified",
-      "stale": true
+      "status": "unverified"
+    },
+    {
+      "title": "Alineaciones de Everton y Fulham por la Premier League: formaciones confirmadas - Bolavip",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSVNCVG43WElZbk9SNUE2bUQ4TXdXWEtVeGFEcXJkemRkWHpjNnRiQjQ0amQxRWdnT3ZwckpuUGJPczhjLWJCcXhZQjhGRzJGbVVKRF9jWWtJNXpXTDFkWWVLVG5KdTRkdGl0eGU3OGl0M1NlQllEYW1LUV9zMmZ6eFVNUVVhVGlVVTQtZi1IRTdrX2w2NTZUQnRLUGhfMHVJWmlObUp5UFVZdFVsM09CYtIBtgFBVV95cUxOSnUxeHBCS1gyY3NUTlhKRmZrTWdBUlh2T1ZWQmRFbnhLNDBRdHhjQkR6XzJLc0g1eHMyc05JZXJxTVVkTWZFMGdud0tpQWlSem1ZOFBzV2tvZHlVNldoTXQ0ZnZwWl9hU1hxUnVQVGJaRGJWUTQ3cGZKS1hMSjRwM2xfRGFXeHBfRjNPakpYb1BvaVJ3MjNfR0tqQnZWVWNETWZEVFNwMzNSZDZURzJUWmFrenFrZw?oc=5",
+      "source": "Bolavip",
+      "published": "2026-12-06T09:01:22+00:00",
+      "team": "Fulham",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
     },
     {
       "title": "La Championship se volvio un calvario para Jeremy Sarmientoa luego de un segundo tropiezo al hilo - futbolecuador.com",
@@ -557,57 +944,6 @@
       "status": "unverified"
     },
     {
-      "title": "A la venta las entradas para el Levante UD-Real Madrid - Levante UD",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMTlCSjRnMnVJLXJha2ptVFgzdlQydzc4eEdvYTEzWlRTLWYxRk9jeXFZSXdrY216cXNyM1VEY2xuYXFyRm5GNGhyRG4xMGFCcVEtWVJpR3QxNjY1VklkanpaalNqa3BYN3UydkFDRHR2alJHYi1mUG5kaHZ4ZnVaRHRYTGZjbk0zUmd4WnNKN2tWakE?oc=5",
-      "source": "Levante UD",
-      "published": "2026-12-06T07:44:53+00:00",
-      "team": "Levante",
-      "league": "LaLiga",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "¡Middlesbrough goleó a Bolton como visitante y es líder en la Championship! - ESPN Deportes",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tOGpnNTdnRFQ4WFhrdzZnSjQtY1NUb20ycUlxVkpNblVJNWVlYjNhdjc2ZGUzMWlFWl9Ed1REWjl3N20tSk81QnZ1MmZiRHkzLW8yWmZPQUpka1IxdUtLRy1hTlg?oc=5",
-      "source": "ESPN Deportes",
-      "published": "2026-12-06T05:39:03+00:00",
-      "team": "Bolton",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Joelinton llega a St James' Park antes del Newcastle vs Sunderland - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40TnEtaVFYZlJxQW1CeXIyUTZnT3BEOFJiaDY0N0dTYVdnbURnOThWZlFtTzR3Qm04ZnZ2bC03M2JjVXlROFdLa2lGXzhnTjA?oc=5",
-      "source": "懂球帝",
-      "published": "2026-12-06T05:34:00+00:00",
-      "team": "Newcastle",
-      "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Alineación posible de Osasuna contra el Elche en LaLiga EA Sports - Diario AS",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa0dZYzgxUDNCSDlCX2lDeEZxUjFoMW5UemFHVm8yamJNUE5aYWpOaTk1NEppbGlOQ3JxS2VISzhsbU1EVWd2cnVNNGlWbHpxVnVRejNPelRETDB2aXlmUDR4WkFoM0NGSmdXaU8xTWZCV0VQUUhVQ1NNM3lxSE9TNG5UWkJMX0tvR1IyVEJOM0dianJ3ZlJLWVAtTXVXTGfSAbMBQVVfeXFMUFgtYlpXUml6RGJOYmRad1lPSWZCSmJpUVpXbm9ibnpqa2xsX1VMSEJYNU9VaVRINU1KYjhMUTRnX256ODNJSldzRmFlS1h2ZGxySGs0UVhTU0szWW9RQl9CNnpQX1RReXlLRnNVWXZ1Z2kwazE5aGFjbWw1WW1xS2hOZzE5X3JjOU5ja1hoRW1iSzlSSGY4WThfWEFOaHpzX0FpNjNReTNBZy1GM1JRdVdBdGc?oc=5",
-      "source": "Diario AS",
-      "published": "2026-12-06T00:27:10+00:00",
-      "team": "Elche",
-      "league": "LaLiga",
-      "category": "alineacion",
-      "status": "unverified"
-    },
-    {
-      "title": "Juventus vs Udinese: estadísticas previas y datos en directo | Serie A 2026/2027 - Diario AS",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMjBDMTJjLVVSTXQxb0ZadWEwRmJCNnZ2ZFNTdG43djVIWU1BTjQtcThPQUx4N0xlQUFPLWNKUUxGQWV6MkdnTEJ2V2U4Z2F4RzNsUmtITUdEc0ZselZNS2ZVbFRLMDVwMklsamU4eEIyV1VJaHkwX2xNN0ZKelViMDhCV0ZfakRYb3dFZE43TGM?oc=5",
-      "source": "Diario AS",
-      "published": "2026-12-05T23:10:13+00:00",
-      "team": "Udinese",
-      "league": "Serie A",
-      "category": "general",
-      "status": "unverified",
-      "stale": true
-    },
-    {
       "title": "Bradley Barcola, del Liverpool, se expone a otra sanción de la FA: un nuevo vídeo muestra su enfado tras ser expulsado ante el Chelsea - Goal.com",
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPeVJuNzQ2NzM1YzRzRFo3VDc4MXNJa0dpcUU5TF9fcGp3b3VNVjROQ0RINFFzV3ltSVNQUzRMUklsZ2lCS1BqS3VoU055NDR4ZFdMYWRmcVd6Mi1tSUFQaXRGdVo2bjlnNTVKdTVkOUI1emF6MlFuc1lGenVFcVNWdTY3OHlNV1Nhd3pUTzVzVUlyMC1YNlg2TkhraVVCYzM2dVkxUnZxYkxXZzNGSlNJTVRXWUpHY3lHUjEyTjBjeFo4d2MzQ21NMUFYVXE5OVowSjhSTm9WT0hRbFA4WW1FREUybWY0SVBteDRudjFkUGt1ZkFTd25IeUJHNFphSmJDWElyRWhXZi1hVWo4UEZra2Jn?oc=5",
       "source": "Goal.com",
@@ -615,6 +951,16 @@
       "team": "Liverpool",
       "league": "Premier",
       "category": "sancion",
+      "status": "unverified"
+    },
+    {
+      "title": "Lesión y patinazo del City a tres días del Barça - SPORT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY3F0Q042a29SQVd3MjV5dHlKVjMzVzllaTNRcmRPS1VHcHhLLXV0SmI3aUZoVWY3SWdlc19mdGY4Ry1LWUVNdTFIMXpYeklvY3E2Q2pDaFlaZmtDd0NhekoxajFCNElBQlkySEs2aHdWXzEya3pqMEplVTk0UElHT0VycDl0VmNub3FyLWpvTGx4UdIBkgFBVV95cUxQS0lpY3BqYktGSk5SRUhCRm5Sc2lMR0ZHSDRxanl5alM0N0ExRUJCdUtha0NtSzZBdGo0R1JmUlloX2toQ2N1UC1fanBNbDR2TU5abE1GSDl0Y1psTGpoWkh3MHZfZXlqWEozT2xiUnFGLVpfQThQUmdnYTQtSkdEZ3FYc1dRWmRhSVhDSEIwUFFjdw?oc=5",
+      "source": "SPORT",
+      "published": "2026-12-05T22:04:31+00:00",
+      "team": "Brentford",
+      "league": "Premier",
+      "category": "lesion",
       "status": "unverified"
     },
     {
@@ -628,260 +974,95 @@
       "status": "unverified"
     },
     {
-      "title": "Las paradas de Patterson dan un punto al Wrexham en Norwich City - OneFootball",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbjVKQVZMQ1pWLWpFTXRHZk1SRV9CMmw1cU9neWdla0hUckpHSjEtdjY5TjlMZ0JVNFpLU1B6VUJpS0t2QzQ3NXg4WGhXaGpVcmFUUWh3ejRWTnZuZ1BiNDhORGNkRnRiMVlnQ2ROT3c1U0pLYUhKcHV0c1dLTUN5aERFdmFqYkNNUVdza1VtdUlTRzZsU3kxbWJxS3ByYTlLTmNrbGtMS1dOTW9QT2c?oc=5",
-      "source": "OneFootball",
-      "published": "2026-12-05T17:23:41+00:00",
-      "team": "Wrexham",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Las paradas de Patterson dan un punto al Wrexham; el Norwich baja un puesto - OneFootball",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcnVYN2o5LVhJdEYyN1dCUGlYWG1UejdST0ZoSWtyWHF5UjRScy1SZnNMMTVWVEYxUUZ3UW1FYlg5cVNsYmoyTV9xQkNhcWZINDBHc1Q2UzQ4dVBZOGxQMmgtWGg2ZEQzNWw2eUtSdVN0LURfekJKdWtNbnQ1X1BLQjAxMVhnMUk3dHJNQkFJVUY1Z2hodXhUMG40VlBmbGhybmd6c1g2SFJfdGhJQ2dzaHU3T2o2NGxROHFn?oc=5",
-      "source": "OneFootball",
-      "published": "2026-12-05T17:21:46+00:00",
-      "team": "Wrexham",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Alineaciones Frosinone vs Inter, Serie A 2026/2027 - Diario AS",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMVdBOVNQcUVBOG1VS0VBdXRSVWk3ejlQWk1QbnNIWUsyTjZ1djQ1M2psaFVMX0h2c3E2bENnQ2h6dkpJYnNZd0NoYU5ESHFJaHRYOW5fQXJHN0JZRndZYVNnb0lSZVh1dUJSR193NGhDMkNvRXFsbTVpX2VTUzZHUFM1dGpoZ09xYnU3STFSVHBjbTBhbXpMMk1zV0x3T19BTkE?oc=5",
-      "source": "Diario AS",
-      "published": "2026-12-05T17:02:18+00:00",
-      "team": "Frosinone",
-      "league": "Serie A",
-      "category": "general",
-      "status": "unverified",
-      "stale": true
-    },
-    {
-      "title": "Chelsea - Liverpool Convocatoria & Alineación: Premier League Fútbol - Eurosport",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSTgtd1V2X09SYnVhQ3RpQTR1bFJocEF2eXhpN3BXWDBZUXFkZ3VDOGZyTjVnYm9qZHZXeXVrSjBBM0hPemRtczZUQVRSNDF0NVhEaHZId2h1WDNqRnBJSzJFZnBBamhEU2NVM2pGcVp3a3BqemN2ODBBVHdUVmZ5VEdRNW1JVm04bkpoWWhMdlVwb0xTMGJIZDNnUW81VVJqb3RHRDY3WQ?oc=5",
-      "source": "Eurosport",
-      "published": "2026-12-05T12:30:00+00:00",
-      "team": "Liverpool",
-      "league": "Premier",
-      "category": "alineacion",
-      "status": "unverified"
-    },
-    {
-      "title": "La convocatoria de Osasuna ante el Elche: Moi baja por unas molestias musculares - Noticias de Navarra",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdjg0OGxjR0NEYV9EbWZjNHJmNndYVzh6NlRXcGFQcHowY3lRMlF2YUR1dVY2V0JERGs5TTVkejU1WEtUdktLUFBtUU9DeWlvb3lkTHY5cmZnV1BSYnVFUUl1b2VYYnZ0eURqVHMtdFZCaXRDQkctMG8tRW9pNF9kdF9UU3QzMjNlY0t6Yzk4TTROWWlZQk9HVEU1a2luZ9IBowFBVV95cUxOT0RiaWxBQTIzSDVWTUN1MWJJbzNyMzlZRTVvR21tRTloMjlvRU9XOEVUM0UxVmZkZ0hpbERSZzhHWnU2cWpMcndDYXE5WDZSRFlsbFQyOXZSclZxT2V1NzZpZW50RW84cm9LaFNqcVRxcXNRSnhTWG93T2hzaXg2a1Y3VDhwZWFsYTNRdXEwNXlZekx3aTRpQTJBdXhQWW01QmVj?oc=5",
-      "source": "Noticias de Navarra",
-      "published": "2026-12-05T11:35:48+00:00",
-      "team": "Elche",
-      "league": "LaLiga",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Frosinone vs Inter en vivo: canales, streaming y horarios de la Serie A 2026/27 para México, Latinoamérica y USA - DAZN",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQmZkSm4wbGhOekwyVUh3bmFuUUl2dEJycVVfdlF1dWt2N01uWnI5Y1p2Y1YxaUQ2NVhOTGtIdm9pSXNULVpQWnlDenFFTWp6QzJHMUZoU0lFenRMdU94TWRrUXBzeUEwU2hZX0FrWWwzQ0lxSXFGNEtnMmZyY0ZyRHBjTmg2cTZCdXo2STYybm52SjRMOVdMMVFNLUpQNXJOaW0wYTc3SEt3cHo2dlU3TTVnNEFRVXFmNDNRODVmTk9sVVJGUUtrRWZCOA?oc=5",
-      "source": "DAZN",
-      "published": "2026-12-05T09:40:48+00:00",
-      "team": "Frosinone",
-      "league": "Serie A",
-      "category": "general",
-      "status": "unverified",
-      "stale": true
-    },
-    {
-      "title": "Cómo conseguir entradas para el Ipswich Town en 2026-27: próximos partidos, precios y abonos - Goal.com",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNSUxfNjVZX1VqT2pqLXU5TVlsZkJqQ0Etdk42NjF4YXZfemtuZ2h5aktIQmQzYlhFTjNINkhEVW9TTUtBM3lJbUpBYXlRNXhsbEJ6TTYyOXpKVDJ0QWltT05ieF9iT2tJZTFHUG0xVzBqajVkXzJMRmZWckthYXpFX0thNnhlQVVNbHJFdGZieTB2VmxLbkpPVDhlSVNxMzB4MUp2LXI3bDJ2X191VDl3R3BUYmV0MXlYal9pSG91M3FRM29HSnVHSS04THc0dnMxSTZRSjhFRlJoOHVxTHhmb0hVNXU5WldmVVpWMnJnUFByZVQt?oc=5",
-      "source": "Goal.com",
-      "published": "2026-12-05T04:00:00+00:00",
-      "team": "Ipswich Town",
+      "title": "Brentford vs Man City - marcador en vivo, alineaciones previstas y estadísticas H2H - FotMob",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBJVTRnckFuWEVJY1hRWHpqbkNaRzcyZlpENWJPYXdyNE9WSkh2VUVyUVJMVHEzSTdKMmZBVWM3ZHJXQ2ozZk9fNjhkM0VSRjNyeFpVNXNlUjBxOWRxMXZWTE5JZFRfVTJuWWpwNEVDY3FvUmFJdjBGNw?oc=5",
+      "source": "FotMob",
+      "published": "2026-12-05T20:00:00+00:00",
+      "team": "Brentford",
       "league": "Premier",
       "category": "general",
       "status": "unverified"
     },
     {
-      "title": "Las posibles alineaciones titulares del partido entre el Chelsea y el Liverpool - Sports Illustrated",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRW5fa2N1dVQ0cTlHd2JSRy03UlJtY0JoeWJjekNNemhOR2ZSMUJsTE15Zjk5aTBwSTFLbnN2M1pnQ0xTQlpfY2ZOOWpoRE93bWRzVXpReEZCY2VDc0w2X3lNWV9YaGtZTkFwNURnR2Q4Vm9fUUJZOWl2dkQ4R2poNlphVmh6ZEphc2NIbDBLS1dOTGxmM1VSQ2szbTdBZ1VVYkN6RjAzN09JZzBkY0lmOVRiakE?oc=5",
-      "source": "Sports Illustrated",
-      "published": "2026-12-05T00:30:00+00:00",
-      "team": "Liverpool",
-      "league": "Premier",
-      "category": "alineacion",
-      "status": "unverified"
-    },
-    {
-      "title": "Alineación posible del Levante contra el Rayo en LaLiga EA Sports - Diario AS",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa3g5Nk9iMDNUdU1LWHp4QXBWbjNhU2M3aVdMR0Vxd0l0b1NmYlJ6V0NEYzZVdU9sODBEVzE3eGM1WGZROVRTakJSdFplOUYwVHdmemxZTEh3aEhuWFdTdGtfYUlNdFRZRmJFeE8tWTZtSVpHSjl2OXA2OU5sc2E3MzBZazVCaHNzSUU0UThpSWRrb3ZFV3JBdnUzcUhJempnRGlfN0kyYXpzUdIBvgFBVV95cUxQTEJDSHRJNDl6STZTODRuTllBN2VkS3hCdE0xNUd1bFhGNjJwbFRRSW54VjhhbFQ4UXQ0akEyekhlNlRnUHYzZ2lJb3NMZGlhY0paWHhiSGdsSjNlczlBTWNfN1pqdnppUEU1TjFBaTdkR0RKRFVsTzhoQ2tfTTdkYmVyS2EtSTFuajZTb0pqRWYwbkJRVjlfSUI5bHptQU0yTmpBZWx6VTJtZUxVd2QwdlhVM01KMF9oemhuTDZn?oc=5",
-      "source": "Diario AS",
-      "published": "2026-12-04T23:10:22+00:00",
-      "team": "Levante",
-      "league": "LaLiga",
-      "category": "alineacion",
-      "status": "unverified"
-    },
-    {
-      "title": "Condenan a John Bolton a 6 meses de prisión por manejo indebido de documentos clasificados - The Mirror US en Español",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOHNPSlJNajZ6ekNzUkplUVFrTVFfWllPU0hHT012V0FXaE9tNHpSdmFKSVZnQ0tNb0hsaTVod3N5dE5ld1VUN0E5SzdhOEFGaE9WQl9NSC1uU3FFOHJWdzc2MGFFbzdadFZBOFlqMXMzNWhWS0w0c1EtQmRkYXJWSC1UZi1qeDQ?oc=5",
-      "source": "The Mirror US en Español",
-      "published": "2026-12-04T22:31:00+00:00",
-      "team": "Bolton",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "John Bolton, exasesor de Trump, condenado a seis meses de cárcel por retener documentos clasificados - Libertad Digital",
-      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVjlkNTVHRmNpT0lpWHNIQXpLeTRyZk9WTlhjcjFlQjk5Vm1nTllwSThBWmdBUnJRREtIZkFXSG1rVTJUak43ZWV6ZnNmME90UmNYTXNfYmJ0c1Zob0p6cTBLUFFoV1FuenpCLWgxNi1yaTJvTUdiSzBnS0dVcWlWY2txaDlmOEx5WndpVTlveWVkc0NtSzJ2b1UzcTZ6cFlwWmtLaU9YVEpCZWp3UFY0cmFaai1WSWNzRWpwOXk0SE9JTV9ReVpqdzZaQXJ3a2ZSLTQ2c1RYZ3BVQWQyaXByQnBqOEkzMWVRaEN5d0Z6ZUxZdnJXRUVwSmg4RlhscGxlbVlVb2NmbTdsS2PSAZYCQVVfeXFMT0FVTGJjZ01aNkk1VENoeHdUMXlieDdGZzhDQWJ2dVFkX2IxZG16WEljY25naHpOVXo0bkdKaEphdV9ZZkFnV3hkRm90eHJvMEhKdVJQbFVEUktMbjV3MjVNQmM3ZWZFN2h4dHdGMW01OGNpM0Ftb0FyT3NieVhnSDJWc1JkYk94SXZMejZhc1VUcjdrZE5VOXdUZXVSeXBaOHlBc2Nwa2I1VVF2NlkwczNaVlRjWmlicC03ZWdtQjFiaGpXVmRWSU9MM1NoRmQwU0ZGRkllcU1DRnlRampoOGlkUWdFRUJXV2RLOUxRRmZCRkpDWXNXZW91VDhtei1kUVlwNzdEUU5aajZGQ2ZpRTNuV2s4dnc?oc=5",
-      "source": "Libertad Digital",
-      "published": "2026-12-04T19:16:43+00:00",
-      "team": "Bolton",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "John Bolton, exasesor de Trump, condenado a seis meses de cárcel por gestionar indebidamente información clasificada - Vozpopuli",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdzBaUnN6MDRmMGlIWC1meG1jc0E5X1hJbU8wRUV5cFJOQXo3STNTcVdnenFHSHBqaVdLLVpaalRsMzhHWXJTVHpyZjQ4N1VTbFZfY1hfY3V2c3hBcU1aemNBRUItTWx1ZnF6ZUVRbFZCU3RUSXhIWTgwWWF6d21aeDktYllwUktJWjUyZ0R0YUZMVE9QZ2EtVjkxdGNSb19yRDV3cTNuM09iRkg0cWpMcXJMSDNsbURvV0RFRFRMU1lKS3FjTERlMnFCZUR5XzFTMkRaLUlqNWh2NDVYUy11QzZwT010Nk51WTVNTmFYbjbSAfYBQVVfeXFMTVRNakVKbmNiOTA4RHdEY01hd2RVRUZmWnpZb0h3VERub3pZZXh1QzlsbjZiZDJPS2ozZDg5MUVRY3B0NkEwaGR2aVk0X3R2TDNtb2hpZUN1WjZTQzFMX01iNmcwZjBLY3hZOGJScWpFcldJZURXUVQzcmkyYjBuRDNIa19CTWFybU1mUW9GazVoOXY1U1BUY213VEhpcEsyN1ZpdzE4VC1qeHNEMF9XZUJNTXJpX0ZQV0FlTkVJZ09DWDNvMTFHcVo4X0F6VXJ6XzY5RzJCcS15WDVkMWx3R0hmS1VjNHFkVUk4cUVxNHNrNk9rU0JR?oc=5",
-      "source": "Vozpopuli",
-      "published": "2026-12-04T18:54:28+00:00",
-      "team": "Bolton",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Alineación del Espanyol para medirse al Deportivo Alavés - Pericos.es",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWldjZEhVc3ByZUQ0UDRsaFF3RXRLR00tcUVoWEd1bTFTdFFhUkRkRVJNTTdNaEFUQ2lnWWs1LThBbmVSaXJRUmd5dmtlcVVpMTNrSmRrdWwwOVhiRFJRSWJ3ejlrVVB6TUhIVjhGUjl4dmZYUXlHTnlzN1BFWEoxSjU2RUY4dlVJSW5FdlNWVl9yNVE?oc=5",
-      "source": "Pericos.es",
-      "published": "2026-12-04T18:49:48+00:00",
-      "team": "Alavés",
-      "league": "LaLiga",
-      "category": "alineacion",
-      "status": "unverified"
-    },
-    {
-      "title": "Alineaciones confirmadas de Alavés y Espanyol en la jornada 15 de LALIGA EA Sports - El Desmarque",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQZlozRTY2YjJQalNyZERsNTJTbWhjb1YyaThGbGFTMHJmM3VRZHNPekpZN0JlZFpMZm1IUkx3QmpfeDBucnh4SHlVb3ZfdVVVbTdRUWVaVFowWjhRZ0wyeFRtR0l1QjRfeVYtUmxhNFdzMHZDcWIyQUc0akVLRlZ4SzRDT2xBOXdTdkpLa0lta20wSGp3c3l5V3lKdFhKMUNSSl8yQWpMN2NyUnAyMko2SXJCcV84M0NxeHNXakNwZXVKWjRQYWExWkYzWFo5anB5S2c?oc=5",
-      "source": "El Desmarque",
-      "published": "2026-12-04T18:49:16+00:00",
-      "team": "Alavés",
-      "league": "LaLiga",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Alavés - Espanyol: TV, horario y cómo ver LaLiga EA Sports online hoy - Diario AS",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQX3REZjk1WlI1OVRjLWdiSTRiVTNVamNUanllSGV3XzJCZGNWbjBOV2tyY3ljcGV6N1lJd01Wb3RHSFQ3Zk1haGM2cU90OHQ1RWVNSTkzUkJrRllVSnFVWDJkamZvMUtWbUw3U0M3SVU1cWtfX3V4d1Q0d0Z0UWxOY0FmZDRHZnQ4TmZqMHR0SGlLTDlHV1NudkVqUUZPekJybzMya0RNYXozUdIBvgFBVV95cUxPLWE5Zi1HQXlsNGpOUnVxa2dZZWlyZVJPMlE3T0hYcjdUeEFLMkVEMTRGTHFURVc0M1BEV1VBN1B1Q3g0MnRIV2lLWmRsWncyN01uaktzWEMzLXlYRHl6U2F5cU5VMlpvSnR0a3k5bTQ4SElsUXIyVzVmYUJqRm00ekpCZzZsaWZCdXNIZU9FYlRkYXpDYXkzMmxrMjYxOUxLbHl0M090TWZ6SWJtWF9UZ0lXbFJOVnhXTVRRbGRn?oc=5",
-      "source": "Diario AS",
-      "published": "2026-12-04T18:28:35+00:00",
-      "team": "Alavés",
-      "league": "LaLiga",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Portsmouth-West Brom, sábado: el Portsmouth llega con ocho bajas - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdmRQYkV4bHNkMnZ0aXJZY190Z2pzdmFzV2paMEVIbWZPTmlLYWx0OFN0elFfaHVxN0M4dzZFVUFpYVNOSl95YTA5bERBMVl1N3RWeGR2cWIyNTZIZkg4QlJiNXpfbTNKRHhRWWxDVDlySko5aGRjXzdWWGR0ZkJQMEJhMU1neEc1SmZ6Rnc5Und4SDlYQjB6SFF1WWVEaWFlQUJMSksweTE?oc=5",
+      "title": "Portsmouth 0-2 West Brom: goles de J. Morgan y Michael Johnston - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdVRyV2JGOVRlYzRWVFBOUFJob2YwQ21jZGpHdzY5aWpQQ29GVThiV0s0RWR2U1hZdFp3dXNucGZXZ0J5WkJsc1A1U2RpREpUcVJCcG05Z3N2RVVFWEhsblJ6QWNTVUoyTUxydV9DZ3pQdUFXSnBueFA2VWliY0lIU1NXV2RFTjBKdk4teFhJY1A2S2UxYjNVb0VQR3pXVVJqM2RIdm50YVY?oc=5",
       "source": "Tu Futbolero",
-      "published": "2026-12-04T18:10:29+00:00",
+      "published": "2026-12-05T17:39:22+00:00",
       "team": "West Brom",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
     },
     {
-      "title": "¿Cómo formarán los equipos de la Premier League en la Fecha 14? - Premier League",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTHBjM2kxV3BjVFMxbFRKMzhMQ1VvOXo1SElwNHVIU2NNQ0QzVkdJLTlHZDgzU1RWa2FleTl5bXJNTV9YVno4VVlVLXhyQ1cyY2hRVWxVN04zUEtwRmN0dDBvamZ3akRwYloxTy1CeUp0WUVzaUY4Z2tRcUF5VFItOTludl90aUpoelVzUy1EYlJYUk4zZ0tYbTExdHdxeGt4WENOVUJMLW0?oc=5",
-      "source": "Premier League",
-      "published": "2026-12-04T17:48:35+00:00",
-      "team": "Fulham",
-      "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Udinese, mazazo con Davis: nueva lesión del delantero, qué le ha pasado y cuándo vuelve - Goal.com",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQmVMWktUTE1DdXZyMl9SbFBacmZnSUpnQ2NIZVBrM3BpOTUyWEhibTR6YjBxRmFCc295OE4yLW94aGRJb25nUHVxdkgxUFBPMXBkM3ZQRlJBMXQ5SUxlRTVOU2tySUVNYkxpeV9qVkp1YXlpZ0QtS2Qya3JLVndhYUpsZ2pWcldiTWhEdFREY3B0ZEE3SHI1aTNTcEItemVEV2pBRGlnVXUtUFcza0hYX0Z6d1lxYUE3dnRleHlkdWFlazBoZDRiYmt0aWNENzFGT3hB?oc=5",
-      "source": "Goal.com",
-      "published": "2026-12-04T17:47:55+00:00",
-      "team": "Udinese",
-      "league": "Serie A",
-      "category": "lesion",
-      "status": "unverified",
-      "stale": true
-    },
-    {
-      "title": "Stoke City-QPR, sábado: Stoke y QPR llegan con tres bajas - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOT216NWdDb3VLN1liR2Z4YWVFZDVsMlFfd1RRVmNzeV9RVnZvUTF2MTVlTUZKT2RFQVRIMTBWZUhKWFpFazFzRlQ5ei1BbzBHUnNwbl9WRHhUSWJTNk9qS0xuQ1NhRFZheTZ2LWhfcTJQdDFPQVU2WVRXWVMtTW5lLWZ4bHU4U3hzTlRSQTJlZ0tBdGNGM0FUM2s5S2NOdDU5bWc?oc=5",
+      "title": "Burnley vs Stoke City: hora y dónde ver (sáb, 19 dic, 16:00) - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPREFxTnFnWGVLU2pNaFdxNGJpMnlJcEZ0azNrWk5GcWt3Sk9YRHl5V1Mzd0hiQ0d0Y3pUMDgxOTZtbjZRY3lTR0hMRkoyU2I2ai1xaDRhTlo5S0N3QXo0cHdSQ1JPMUFFWXpvQzhaV1YyNXlYUWVZOGlBWE10bjYtbkFmUldCWTUtMWRIQkwxYw?oc=5",
       "source": "Tu Futbolero",
-      "published": "2026-12-04T17:40:07+00:00",
+      "published": "2026-12-05T17:19:55+00:00",
       "team": "Stoke",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
     },
     {
-      "title": "Frosinone vs Inter Milán: Pronósticos de Apuestas, Cuotas y Alineaciones 05/12/2026 - Oddschecker",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOHRQYm5NOFNVVld2a2lDc2N4Q2xva2lQRkcwZ3dhM3RmQ0tqa2FvVG0xTlhmYXpOamdlTU9Db2JPTVY0em5JMEROQ1MyWGxlM0JIeHBxRVZQZm9VOWxyclVKZnFydVdpWk5CS1Btb1g3SEdPZjdyU1dldTNwWUYzN3RtaTVReFd3cmx0WVRmVmdfQlA4amZzWUVpNmVkeHo1UE9lWmxQRVJlWF9jbTdDVXNINGxPdjg?oc=5",
-      "source": "Oddschecker",
-      "published": "2026-12-04T15:32:00+00:00",
-      "team": "Frosinone",
-      "league": "Serie A",
-      "category": "general",
-      "status": "unverified",
-      "stale": true
-    },
-    {
-      "title": "Newcastle United vs Sunderland Pronóstico y Apuestas Premier League | 06/12/26 - Goal.com",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPY01VdjhpMFZxd2VlQmRfLWx3ekJtU3ZYWGZNUE9hbm1TUUF4UmczMlpRUURFZEFoSFFfRnJKa0NuWEg2OUNDdTZIZFpDR0wxVHlnalZ0emdKakhRX1U5czZaVkxqTFN6ck1nLTh0WF9vcHJmZ1EweDQ1b1ZIa3dJRGhtMG9sd0o0bGpZeVg1OVU3NUJTd3pNNGJ3d3NyTWhYcEhWbkFRWVBkcGVxcDZFYWo5ZWhEY2czTjBpWDVUbncwSDNpNXd3?oc=5",
-      "source": "Goal.com",
-      "published": "2026-12-04T14:58:36+00:00",
-      "team": "Newcastle",
-      "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Watford-Millwall, sábado: el Millwall llega con cinco bajas - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUXdQMGVLdk05UmFGT1d4Y2NCYnlqU1ZXbXc0SW5rZ19jUEE3bWMwYUxQZFRhMkRtX3lfRC1BajlkZk4wcmNGaG5KM0kxY3VrTEc5TWdhQndyQWdnVnVBVFdQcWl4WExvQ2lJOG9tMkNlWndPYWNmeURNTEs0a2NFcFluYmdZcUQ3SUNKMXlOTks0T3hxaGs2enhJMjFNUHFrQi1ZRA?oc=5",
+      "title": "Watford 1-2 Millwall: doblete de Josh Coburn y gol de Bove - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSThfU3F4Y2ZDR2xJb0ppemtvVHlLTzRseHU0R3ZqNGk1T0l4NkVsbjd6MVZnRS16ckZ2SmJJSVJNUmZSdVVjT0phOHI5alBhVkRPOGMtbTdiNTRaWkZrRVFPZjFLdTJvWHZuVzMwOGl0SWZ6dk40czY2cTFreDM5Tk45dG1ublBRWFdYRHJ3MUt6X1RoN0lfSVNjZ1JQY1JvdFFTQw?oc=5",
       "source": "Tu Futbolero",
-      "published": "2026-12-04T14:41:16+00:00",
+      "published": "2026-12-05T15:37:28+00:00",
       "team": "Watford",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
     },
     {
-      "title": "Puntos DAZN Celta vs Levante de la FANTASY LALIGA 2025/26: puntuaciones y alineaciones del partido de la jornada 36 de Primera División - DAZN",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOUDJab243NGJRNFhZN1lzcXJwSFZhVzh5dDdDSjE3SEFjVVdWakdFcVRBM0s5MGJLRnRYYUtZM1ZBYThIeE5jNzBaQWI3a00wblZJSU9yalpCb2tfekdXbUJlZWJMSXhwOFh3V1gyVGlad096Y2VyQ0ZvVXV3c1J6MUFHNWtwa3lFX2U5ZTRCZFZPamxrbVNNQVg3NUhtM2o2ODV2clVrWnVPUGNnY3FjanlnVFhEdFZidkpPQ0JDUUZHdmpjeE1fNU1iclRQMF93UzFXS3hrNXJsSGtYU2oxbGFvc0YyejZGdURmMlUwbXpRakU4TDhKaXFfdDRlMG1QYkswTzRtcDRtUQ?oc=5",
+      "title": "Charlton Athletic vs Birmingham City – Pronóstico y Apuestas – Championship – 05/12/2026 - PrensaFútbol",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPekZBbHlJc3Nmb0xKakV0enpMTDVfemJPQTZmSl9VbjFvZVFzV2pnTldab1VlWUJGWlhCcU91LU5OeHNNWWNtMkFFakZKdVFhZlNLaEM3amFzRkZkNEpnUlhMUUxkclBjNlBjbXFJOF9wVktDbFU0MndNQm5yZkthSThvMHpFanU2ekszeHVBam5vZkx0Znp0b2JGYWJMTUtieFRfLTNySjZieFNmV0haUw?oc=5",
+      "source": "PrensaFútbol",
+      "published": "2026-12-05T13:22:58+00:00",
+      "team": "Charlton",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Brentford vs Manchester City en vivo: canales, streaming y horarios de la Premier League 2026/27 para México, Latinoamérica y USA - DAZN",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTTF4NGxpOUc0U1V3R0lYYzhMVDNOMk9IRzdsaVRsZVVNSFlpVW1yQTRMalFieDJocE5kTW1DeXE2b1hZYnBnM1pIVkNnQ0VITEdTTjEwZUVmb2lNNzdmM2N3UXkwY2JlT0pzazNvX0w5Mm9rZVNGRDlaM1ZaSXZMN1hxaWMxM2VBZ2J4SW1HcUg0ZmN2WWZPQnVnTXRUUkN5RkM1TFVwbWh5YzU1VVVHY3lUSWtaY0ozMEY0YVg3YWlNb0IyUXFZRTd0RDMwTmNpcUtoZE9keS1rX1k2?oc=5",
       "source": "DAZN",
-      "published": "2026-12-04T13:56:31+00:00",
-      "team": "Levante",
+      "published": "2026-12-05T12:25:15+00:00",
+      "team": "Brentford",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Turki Alalshikh retoma negociaciones para comprar el Derby County - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmE0RXRNZWdibmxFaF9TeTA4cU9KVnZFNjZxZGpJalhnQWJvaC1TdHlSekR4aC13VzJ0VE5GODg2bXFtYVdQTUJmNVlRalR6cmdaQ2s0bk1JT3lxVV9JcEJDZkNNQUp0ZThJTEQ5YmNwdkJ0STVsc3BIbXctYVF0V3RDSEFKRFQyQmZpZ2FYaHFuSHZJMHFZQU9mS3dwZ253V2ZLNTRWN2U?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-05T09:40:01+00:00",
+      "team": "Derby County",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "El acta arbitral del Alavés – Espanyol refleja una dura crítica de Monchi al VAR - Pericos.es",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQU29HRWtXOWUtcUFSMGRPcTdBNy1oclA2a0cyQXdFXy12cmFQMkhBUWs1VnhZZVRfdGdYT2tRaTF5YXRNTlE3N0xCclJmakVubXNmOXZIMk1HOEtZMFhoRXZhUWxvMmIzUllhaGQ3OGNxYldRazlrQW1UNzZsbjhBT2c2amltVlMzZTlSaFIyTHItZ2FOLWN0V3U3dklSMmtuQTViVXlQXzJscXNkeEE?oc=5",
+      "source": "Pericos.es",
+      "published": "2026-12-05T09:25:16+00:00",
+      "team": "Alavés",
       "league": "LaLiga",
       "category": "general",
       "status": "unverified"
     },
     {
-      "title": "Hansi Flick explica la lesión de Lamine Yamal y su fecha de vuelta al Barça: \"Es importante\" - El Desmarque",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOEY2RFB3a1QyRDctZ1J4SXZHU050ZEI4TnBoa3NRREYxc2FpTDlqRXV4bWg2X0hyMFVEbGJYaWxDWVdYS0xYMzZ4MDd3c2xPMmdtWVRNMnZMd2F4aHpmSkZsQ0FLQVlOVVlUYjhtN3NzekR6TDRzZXVWQWdtT2FfRnhkbnhIMm9HbG5pT05JLURtXzBBU081V1N3d3RocGlteXJKWV9CXy1DeTRjYWF4V256Sm9CTDV6MlhiVzVxYUtGWXprMERQNjFnMGhpTE1i?oc=5",
-      "source": "El Desmarque",
-      "published": "2026-12-04T13:49:55+00:00",
-      "team": "Frosinone",
-      "league": "Serie A",
-      "category": "lesion",
-      "status": "unverified",
-      "stale": true
-    },
-    {
-      "title": "Resultado Man City vs Fulham (1-1): alineaciones, posiciones y estadísticas – Premier League | All Football - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9UMGxKajVxTmxrVGV4czNWY1plbkEwckFiTDN0RWFNd0RhMjNYc19GTjZCbHdGYmNZb2lSODN3TE9EWVZVV0JOSkxJdlBYZThYMVdZ?oc=5",
-      "source": "懂球帝",
-      "published": "2026-12-04T07:19:37+00:00",
-      "team": "Fulham",
-      "league": "Premier",
+      "title": "El Sheffield United, con diez, empata 1-1 ante el West Ham en una polémica jornada de Championship y Chris Wilder critica la expulsión de Japhet Tanganga - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQOTNmNEd5QWp0N3dEMHZCd0w0bVlqbk00dGZqNWx6T1NlMzQyNHFHcHpPcld0em1xb3hDVkIxQnlxTC1OOEwxMll4Z0dTMmgtbXpmZ0k3NEZUaXd3U1BmQ0pCYVFRVGVreTlJcXFJVHUyUi1UMlhqMkRuQlRBc2NaWUhDTW9LYklYS2h5QV9ZYkFEUi1ibFJUd2tkbUJRYmh2UVprZUxmdmNKejIwZWt2X21WbnBNdlFnQUpXS3d5a25NQlhKeUtJUVNpdjBhUEwzWDA4Nlk3a2lUVjE1WU1ERmF3N2N5QUlkOVBBeWxCcDlYYmVnbEVwSHB3UzVCYUhZOGlIN01KTGF5TkpPOWYyanNxWTd1eXlsaEVfazkxVlhOeDVETTRWaElJZU0?oc=5",
+      "source": "Goal.com",
+      "published": "2026-12-05T05:58:21+00:00",
+      "team": "West Ham",
+      "league": "Championship",
       "category": "general",
       "status": "unverified"
     }
   ],
-  "feedsFailed": 7
+  "feedsFailed": 0
 }
