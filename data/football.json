@@ -1,6 +1,6 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-17T22:49:30.332179+00:00",
+  "updatedAt": "2026-12-18T13:54:59.065603+00:00",
   "leagues": {
     "LaLiga": {
       "code": "PD",
@@ -8,11 +8,11 @@
     },
     "Premier": {
       "code": "PL",
-      "count": 30
+      "count": 31
     },
     "Championship": {
       "code": "ELC",
-      "count": 36
+      "count": 48
     },
     "Champions League": {
       "code": "CL",
@@ -2022,6 +2022,279 @@
         "home": null,
         "away": null
       }
+    },
+    {
+      "id": 562059,
+      "league": "Championship",
+      "utcDate": "2027-01-01T12:30:00Z",
+      "status": "SCHEDULED",
+      "matchday": 25,
+      "home": {
+        "id": 384,
+        "name": "Millwall",
+        "crest": "https://crests.football-data.org/384.png"
+      },
+      "away": {
+        "id": 76,
+        "name": "Wolverhampton",
+        "crest": "https://crests.football-data.org/76.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 562049,
+      "league": "Championship",
+      "utcDate": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 25,
+      "home": {
+        "id": 343,
+        "name": "Middlesbrough",
+        "crest": "https://crests.football-data.org/343.png"
+      },
+      "away": {
+        "id": 1081,
+        "name": "Preston NE",
+        "crest": "https://crests.football-data.org/1081.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 562050,
+      "league": "Championship",
+      "utcDate": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 25,
+      "home": {
+        "id": 340,
+        "name": "Southampton",
+        "crest": "https://crests.football-data.org/340.png"
+      },
+      "away": {
+        "id": 715,
+        "name": "Cardiff",
+        "crest": "https://crests.football-data.org/715.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 562051,
+      "league": "Championship",
+      "utcDate": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 25,
+      "home": {
+        "id": 346,
+        "name": "Watford",
+        "crest": "https://crests.football-data.org/346.png"
+      },
+      "away": {
+        "id": 69,
+        "name": "QPR",
+        "crest": "https://crests.football-data.org/69.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 562053,
+      "league": "Championship",
+      "utcDate": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 25,
+      "home": {
+        "id": 342,
+        "name": "Derby County",
+        "crest": "https://crests.football-data.org/342.png"
+      },
+      "away": {
+        "id": 59,
+        "name": "Blackburn",
+        "crest": "https://crests.football-data.org/59.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 562054,
+      "league": "Championship",
+      "utcDate": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 25,
+      "home": {
+        "id": 332,
+        "name": "Birmingham",
+        "crest": "https://crests.football-data.org/332.png"
+      },
+      "away": {
+        "id": 325,
+        "name": "Portsmouth",
+        "crest": "https://crests.football-data.org/325.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 562055,
+      "league": "Championship",
+      "utcDate": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 25,
+      "home": {
+        "id": 74,
+        "name": "West Brom",
+        "crest": "https://crests.football-data.org/74.png"
+      },
+      "away": {
+        "id": 70,
+        "name": "Stoke",
+        "crest": "https://crests.football-data.org/70.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 562056,
+      "league": "Championship",
+      "utcDate": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 25,
+      "home": {
+        "id": 68,
+        "name": "Norwich",
+        "crest": "https://crests.football-data.org/68.png"
+      },
+      "away": {
+        "id": 1126,
+        "name": "Lincoln City",
+        "crest": "https://crests.football-data.org/1126.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 562057,
+      "league": "Championship",
+      "utcDate": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 25,
+      "home": {
+        "id": 72,
+        "name": "Swansea",
+        "crest": "https://crests.football-data.org/72.png"
+      },
+      "away": {
+        "id": 348,
+        "name": "Charlton",
+        "crest": "https://crests.football-data.org/348.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 562058,
+      "league": "Championship",
+      "utcDate": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 25,
+      "home": {
+        "id": 404,
+        "name": "Wrexham",
+        "crest": "https://crests.football-data.org/404.png"
+      },
+      "away": {
+        "id": 60,
+        "name": "Bolton",
+        "crest": "https://crests.football-data.org/60.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 562060,
+      "league": "Championship",
+      "utcDate": "2027-01-01T15:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 25,
+      "home": {
+        "id": 387,
+        "name": "Bristol City",
+        "crest": "https://crests.football-data.org/387.png"
+      },
+      "away": {
+        "id": 563,
+        "name": "West Ham",
+        "crest": "https://crests.football-data.org/563.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 562052,
+      "league": "Championship",
+      "utcDate": "2027-01-01T17:30:00Z",
+      "status": "SCHEDULED",
+      "matchday": 25,
+      "home": {
+        "id": 328,
+        "name": "Burnley",
+        "crest": "https://crests.football-data.org/328.png"
+      },
+      "away": {
+        "id": 356,
+        "name": "Sheffield Utd",
+        "crest": "https://crests.football-data.org/356.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 560724,
+      "league": "Premier",
+      "utcDate": "2027-01-01T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 19,
+      "home": {
+        "id": 341,
+        "name": "Leeds United",
+        "crest": "https://crests.football-data.org/341.png"
+      },
+      "away": {
+        "id": 62,
+        "name": "Everton",
+        "crest": "https://crests.football-data.org/62.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
     }
   ],
   "standings": {
@@ -3558,14 +3831,6 @@
   },
   "history": {
     "LaLiga": [
-      {
-        "id": 564628,
-        "date": "2026-08-19T19:00:00Z",
-        "homeId": 78,
-        "awayId": 84,
-        "homeGoals": 2,
-        "awayGoals": 0
-      },
       {
         "id": 564638,
         "date": "2026-08-20T19:00:00Z",
@@ -10085,34 +10350,34 @@
   "errors": {},
   "freshness": {
     "LaLiga": {
-      "fixtures": "2026-12-17T22:49:30.332179+00:00",
-      "standings": "2026-12-17T22:49:30.332179+00:00",
-      "history": "2026-12-17T22:49:30.332179+00:00"
+      "fixtures": "2026-12-18T13:54:59.065603+00:00",
+      "standings": "2026-12-18T13:54:59.065603+00:00",
+      "history": "2026-12-18T13:54:59.065603+00:00"
     },
     "Premier": {
-      "fixtures": "2026-12-17T22:49:30.332179+00:00",
-      "standings": "2026-12-17T22:49:30.332179+00:00",
-      "history": "2026-12-17T22:49:30.332179+00:00"
+      "fixtures": "2026-12-18T13:54:59.065603+00:00",
+      "standings": "2026-12-18T13:54:59.065603+00:00",
+      "history": "2026-12-18T13:54:59.065603+00:00"
     },
     "Championship": {
-      "fixtures": "2026-12-17T22:49:30.332179+00:00",
-      "standings": "2026-12-17T22:49:30.332179+00:00",
-      "history": "2026-12-17T22:49:30.332179+00:00"
+      "fixtures": "2026-12-18T13:54:59.065603+00:00",
+      "standings": "2026-12-18T13:54:59.065603+00:00",
+      "history": "2026-12-18T13:54:59.065603+00:00"
     },
     "Champions League": {
-      "fixtures": "2026-12-17T22:49:30.332179+00:00",
-      "standings": "2026-12-17T22:49:30.332179+00:00",
-      "history": "2026-12-17T22:49:30.332179+00:00"
+      "fixtures": "2026-12-18T13:54:59.065603+00:00",
+      "standings": "2026-12-18T13:54:59.065603+00:00",
+      "history": "2026-12-18T13:54:59.065603+00:00"
     },
     "Serie A": {
-      "fixtures": "2026-12-17T22:49:30.332179+00:00",
-      "standings": "2026-12-17T22:49:30.332179+00:00",
-      "history": "2026-12-17T22:49:30.332179+00:00"
+      "fixtures": "2026-12-18T13:54:59.065603+00:00",
+      "standings": "2026-12-18T13:54:59.065603+00:00",
+      "history": "2026-12-18T13:54:59.065603+00:00"
     },
     "Eredivisie": {
-      "fixtures": "2026-12-17T22:49:30.332179+00:00",
-      "standings": "2026-12-17T22:49:30.332179+00:00",
-      "history": "2026-12-17T22:49:30.332179+00:00"
+      "fixtures": "2026-12-18T13:54:59.065603+00:00",
+      "standings": "2026-12-18T13:54:59.065603+00:00",
+      "history": "2026-12-18T13:54:59.065603+00:00"
     }
   }
 }
