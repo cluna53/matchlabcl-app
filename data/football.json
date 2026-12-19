@@ -1,18 +1,18 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-18T13:54:59.065603+00:00",
+  "updatedAt": "2026-12-19T13:15:25.570011+00:00",
   "leagues": {
     "LaLiga": {
       "code": "PD",
-      "count": 10
+      "count": 14
     },
     "Premier": {
       "code": "PL",
-      "count": 31
+      "count": 38
     },
     "Championship": {
       "code": "ELC",
-      "count": 48
+      "count": 47
     },
     "Champions League": {
       "code": "CL",
@@ -20,103 +20,19 @@
     },
     "Serie A": {
       "code": "SA",
-      "count": 10
+      "count": 13
     },
     "Eredivisie": {
       "code": "DED",
-      "count": 9
+      "count": 8
     }
   },
   "matches": [
     {
-      "id": 558482,
-      "league": "Serie A",
-      "utcDate": "2026-12-18T17:30:00Z",
-      "status": "TIMED",
-      "matchday": 16,
-      "home": {
-        "id": 470,
-        "name": "Frosinone",
-        "crest": "https://crests.football-data.org/470.png"
-      },
-      "away": {
-        "id": 110,
-        "name": "Lazio",
-        "crest": "https://crests.football-data.org/110.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 558794,
-      "league": "Eredivisie",
-      "utcDate": "2026-12-18T19:00:00Z",
-      "status": "TIMED",
-      "matchday": 17,
-      "home": {
-        "id": 1912,
-        "name": "Telstar",
-        "crest": "https://crests.football-data.org/1912.png"
-      },
-      "away": {
-        "id": 672,
-        "name": "Willem II",
-        "crest": "https://crests.football-data.org/672.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 558486,
-      "league": "Serie A",
-      "utcDate": "2026-12-18T19:45:00Z",
-      "status": "TIMED",
-      "matchday": 16,
-      "home": {
-        "id": 5890,
-        "name": "Lecce",
-        "crest": "https://crests.football-data.org/5890.png"
-      },
-      "away": {
-        "id": 108,
-        "name": "Inter",
-        "crest": "https://crests.football-data.org/108.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
-      "id": 562021,
-      "league": "Championship",
-      "utcDate": "2026-12-18T20:00:00Z",
-      "status": "SCHEDULED",
-      "matchday": 22,
-      "home": {
-        "id": 74,
-        "name": "West Brom",
-        "crest": "https://crests.football-data.org/74.png"
-      },
-      "away": {
-        "id": 356,
-        "name": "Sheffield Utd",
-        "crest": "https://crests.football-data.org/356.png"
-      },
-      "score": {
-        "home": null,
-        "away": null
-      }
-    },
-    {
       "id": 560695,
       "league": "Premier",
       "utcDate": "2026-12-19T12:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 16,
       "home": {
         "id": 402,
@@ -129,8 +45,8 @@
         "crest": "https://crests.football-data.org/67.png"
       },
       "score": {
-        "home": null,
-        "away": null
+        "home": 1,
+        "away": 1
       }
     },
     {
@@ -242,7 +158,7 @@
       "id": 564797,
       "league": "LaLiga",
       "utcDate": "2026-12-19T13:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 17,
       "home": {
         "id": 559,
@@ -255,8 +171,8 @@
         "crest": "https://crests.football-data.org/5335.png"
       },
       "score": {
-        "home": null,
-        "away": null
+        "home": 0,
+        "away": 0
       }
     },
     {
@@ -2295,6 +2211,342 @@
         "home": null,
         "away": null
       }
+    },
+    {
+      "id": 558473,
+      "league": "Serie A",
+      "utcDate": "2027-01-02T11:30:00Z",
+      "status": "TIMED",
+      "matchday": 17,
+      "home": {
+        "id": 104,
+        "name": "Cagliari",
+        "crest": "https://crests.football-data.org/104.png"
+      },
+      "away": {
+        "id": 107,
+        "name": "Genoa",
+        "crest": "https://crests.football-data.org/107.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 560730,
+      "league": "Premier",
+      "utcDate": "2027-01-02T12:30:00Z",
+      "status": "TIMED",
+      "matchday": 19,
+      "home": {
+        "id": 397,
+        "name": "Brighton Hove",
+        "crest": "https://crests.football-data.org/397.png"
+      },
+      "away": {
+        "id": 66,
+        "name": "Man United",
+        "crest": "https://crests.football-data.org/66.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 564807,
+      "league": "LaLiga",
+      "utcDate": "2027-01-02T13:00:00Z",
+      "status": "TIMED",
+      "matchday": 18,
+      "home": {
+        "id": 87,
+        "name": "Rayo Vallecano",
+        "crest": "https://crests.football-data.org/87.png"
+      },
+      "away": {
+        "id": 78,
+        "name": "Atleti",
+        "crest": "https://crests.football-data.org/78.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 558474,
+      "league": "Serie A",
+      "utcDate": "2027-01-02T14:00:00Z",
+      "status": "TIMED",
+      "matchday": 17,
+      "home": {
+        "id": 586,
+        "name": "Torino",
+        "crest": "https://crests.football-data.org/586.png"
+      },
+      "away": {
+        "id": 454,
+        "name": "Venezia FC",
+        "crest": "https://crests.football-data.org/454.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 558478,
+      "league": "Serie A",
+      "utcDate": "2027-01-02T14:00:00Z",
+      "status": "TIMED",
+      "matchday": 17,
+      "home": {
+        "id": 99,
+        "name": "Fiorentina",
+        "crest": "https://crests.football-data.org/99.png"
+      },
+      "away": {
+        "id": 110,
+        "name": "Lazio",
+        "crest": "https://crests.football-data.org/110.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 560723,
+      "league": "Premier",
+      "utcDate": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "matchday": 19,
+      "home": {
+        "id": 402,
+        "name": "Brentford",
+        "crest": "https://crests.football-data.org/402.png"
+      },
+      "away": {
+        "id": 354,
+        "name": "Crystal Palace",
+        "crest": "https://crests.football-data.org/354.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 560725,
+      "league": "Premier",
+      "utcDate": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "matchday": 19,
+      "home": {
+        "id": 57,
+        "name": "Arsenal",
+        "crest": "https://crests.football-data.org/57.png"
+      },
+      "away": {
+        "id": 349,
+        "name": "Ipswich Town",
+        "crest": "https://crests.football-data.org/349.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 560726,
+      "league": "Premier",
+      "utcDate": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "matchday": 19,
+      "home": {
+        "id": 71,
+        "name": "Sunderland",
+        "crest": "https://crests.football-data.org/71.png"
+      },
+      "away": {
+        "id": 322,
+        "name": "Hull City",
+        "crest": "https://crests.football-data.org/322.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 560727,
+      "league": "Premier",
+      "utcDate": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "matchday": 19,
+      "home": {
+        "id": 64,
+        "name": "Liverpool",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "away": {
+        "id": 1076,
+        "name": "Coventry City",
+        "crest": "https://crests.football-data.org/1076.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 560729,
+      "league": "Premier",
+      "utcDate": "2027-01-02T15:00:00Z",
+      "status": "TIMED",
+      "matchday": 19,
+      "home": {
+        "id": 351,
+        "name": "Nottingham",
+        "crest": "https://crests.football-data.org/351.png"
+      },
+      "away": {
+        "id": 63,
+        "name": "Fulham",
+        "crest": "https://crests.football-data.org/63.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 564800,
+      "league": "LaLiga",
+      "utcDate": "2027-01-02T15:15:00Z",
+      "status": "TIMED",
+      "matchday": 18,
+      "home": {
+        "id": 88,
+        "name": "Levante",
+        "crest": "https://crests.football-data.org/88.png"
+      },
+      "away": {
+        "id": 95,
+        "name": "Valencia",
+        "crest": "https://crests.football-data.org/95.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 558471,
+      "league": "Serie A",
+      "utcDate": "2027-01-02T17:00:00Z",
+      "status": "TIMED",
+      "matchday": 17,
+      "home": {
+        "id": 100,
+        "name": "Roma",
+        "crest": "https://crests.football-data.org/100.png"
+      },
+      "away": {
+        "id": 470,
+        "name": "Frosinone",
+        "crest": "https://crests.football-data.org/470.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 564799,
+      "league": "LaLiga",
+      "utcDate": "2027-01-02T17:30:00Z",
+      "status": "TIMED",
+      "matchday": 18,
+      "home": {
+        "id": 92,
+        "name": "Real Sociedad",
+        "crest": "https://crests.football-data.org/92.png"
+      },
+      "away": {
+        "id": 79,
+        "name": "Osasuna",
+        "crest": "https://crests.football-data.org/79.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 560722,
+      "league": "Premier",
+      "utcDate": "2027-01-02T17:30:00Z",
+      "status": "TIMED",
+      "matchday": 19,
+      "home": {
+        "id": 1044,
+        "name": "Bournemouth",
+        "crest": "https://crests.football-data.org/bournemouth.png"
+      },
+      "away": {
+        "id": 58,
+        "name": "Aston Villa",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 558475,
+      "league": "Serie A",
+      "utcDate": "2027-01-02T19:45:00Z",
+      "status": "TIMED",
+      "matchday": 17,
+      "home": {
+        "id": 5911,
+        "name": "Monza",
+        "crest": "https://crests.football-data.org/5911.png"
+      },
+      "away": {
+        "id": 98,
+        "name": "Milan",
+        "crest": "https://crests.football-data.org/98.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 564805,
+      "league": "LaLiga",
+      "utcDate": "2027-01-02T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 18,
+      "home": {
+        "id": 80,
+        "name": "Espanyol",
+        "crest": "https://crests.football-data.org/80.png"
+      },
+      "away": {
+        "id": 81,
+        "name": "Barça",
+        "crest": "https://crests.football-data.org/81.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
     }
   ],
   "standings": {
@@ -2346,13 +2598,13 @@
       {
         "teamId": 559,
         "position": 5,
-        "played": 16,
+        "played": 17,
         "won": 7,
-        "draw": 5,
+        "draw": 6,
         "lost": 4,
         "goalsFor": 28,
         "goalsAgainst": 23,
-        "points": 26
+        "points": 27
       },
       {
         "teamId": 92,
@@ -2388,25 +2640,25 @@
         "points": 24
       },
       {
-        "teamId": 263,
+        "teamId": 5335,
         "position": 9,
+        "played": 17,
+        "won": 6,
+        "draw": 4,
+        "lost": 7,
+        "goalsFor": 25,
+        "goalsAgainst": 36,
+        "points": 22
+      },
+      {
+        "teamId": 263,
+        "position": 10,
         "played": 16,
         "won": 5,
         "draw": 6,
         "lost": 5,
         "goalsFor": 25,
         "goalsAgainst": 24,
-        "points": 21
-      },
-      {
-        "teamId": 5335,
-        "position": 10,
-        "played": 16,
-        "won": 6,
-        "draw": 3,
-        "lost": 7,
-        "goalsFor": 25,
-        "goalsAgainst": 36,
         "points": 21
       },
       {
@@ -2555,8 +2807,19 @@
         "points": 27
       },
       {
-        "teamId": 64,
+        "teamId": 402,
         "position": 4,
+        "played": 16,
+        "won": 6,
+        "draw": 8,
+        "lost": 2,
+        "goalsFor": 29,
+        "goalsAgainst": 14,
+        "points": 26
+      },
+      {
+        "teamId": 64,
+        "position": 5,
         "played": 15,
         "won": 7,
         "draw": 5,
@@ -2564,17 +2827,6 @@
         "goalsFor": 21,
         "goalsAgainst": 15,
         "points": 26
-      },
-      {
-        "teamId": 402,
-        "position": 5,
-        "played": 15,
-        "won": 6,
-        "draw": 7,
-        "lost": 2,
-        "goalsFor": 28,
-        "goalsAgainst": 13,
-        "points": 25
       },
       {
         "teamId": 322,
@@ -2610,25 +2862,25 @@
         "points": 23
       },
       {
-        "teamId": 58,
+        "teamId": 67,
         "position": 9,
+        "played": 16,
+        "won": 6,
+        "draw": 5,
+        "lost": 5,
+        "goalsFor": 22,
+        "goalsAgainst": 21,
+        "points": 23
+      },
+      {
+        "teamId": 58,
+        "position": 10,
         "played": 15,
         "won": 5,
         "draw": 7,
         "lost": 3,
         "goalsFor": 27,
         "goalsAgainst": 23,
-        "points": 22
-      },
-      {
-        "teamId": 67,
-        "position": 10,
-        "played": 15,
-        "won": 6,
-        "draw": 4,
-        "lost": 5,
-        "goalsFor": 21,
-        "goalsAgainst": 20,
         "points": 22
       },
       {
@@ -2766,8 +3018,19 @@
         "points": 42
       },
       {
-        "teamId": 70,
+        "teamId": 74,
         "position": 3,
+        "played": 22,
+        "won": 12,
+        "draw": 6,
+        "lost": 4,
+        "goalsFor": 34,
+        "goalsAgainst": 20,
+        "points": 42
+      },
+      {
+        "teamId": 70,
+        "position": 4,
         "played": 21,
         "won": 13,
         "draw": 2,
@@ -2775,17 +3038,6 @@
         "goalsFor": 29,
         "goalsAgainst": 22,
         "points": 41
-      },
-      {
-        "teamId": 74,
-        "position": 4,
-        "played": 21,
-        "won": 11,
-        "draw": 6,
-        "lost": 4,
-        "goalsFor": 32,
-        "goalsAgainst": 20,
-        "points": 39
       },
       {
         "teamId": 332,
@@ -2823,12 +3075,12 @@
       {
         "teamId": 356,
         "position": 8,
-        "played": 21,
+        "played": 22,
         "won": 8,
         "draw": 8,
-        "lost": 5,
+        "lost": 6,
         "goalsFor": 33,
-        "goalsAgainst": 24,
+        "goalsAgainst": 26,
         "points": 32
       },
       {
@@ -3410,24 +3662,24 @@
       {
         "teamId": 110,
         "position": 1,
-        "played": 15,
-        "won": 12,
+        "played": 16,
+        "won": 13,
         "draw": 3,
         "lost": 0,
-        "goalsFor": 34,
-        "goalsAgainst": 13,
-        "points": 39
+        "goalsFor": 40,
+        "goalsAgainst": 15,
+        "points": 42
       },
       {
         "teamId": 108,
         "position": 2,
-        "played": 15,
-        "won": 10,
+        "played": 16,
+        "won": 11,
         "draw": 4,
         "lost": 1,
-        "goalsFor": 43,
-        "goalsAgainst": 24,
-        "points": 34
+        "goalsFor": 48,
+        "goalsAgainst": 25,
+        "points": 37
       },
       {
         "teamId": 98,
@@ -3465,12 +3717,12 @@
       {
         "teamId": 470,
         "position": 6,
-        "played": 15,
+        "played": 16,
         "won": 8,
         "draw": 3,
-        "lost": 4,
-        "goalsFor": 35,
-        "goalsAgainst": 26,
+        "lost": 5,
+        "goalsFor": 37,
+        "goalsAgainst": 32,
         "points": 27
       },
       {
@@ -3564,12 +3816,12 @@
       {
         "teamId": 5890,
         "position": 15,
-        "played": 15,
+        "played": 16,
         "won": 4,
         "draw": 1,
-        "lost": 10,
-        "goalsFor": 14,
-        "goalsAgainst": 28,
+        "lost": 11,
+        "goalsFor": 15,
+        "goalsAgainst": 33,
         "points": 13
       },
       {
@@ -3784,8 +4036,19 @@
         "points": 17
       },
       {
-        "teamId": 6806,
+        "teamId": 1912,
         "position": 15,
+        "played": 17,
+        "won": 3,
+        "draw": 5,
+        "lost": 9,
+        "goalsFor": 23,
+        "goalsAgainst": 34,
+        "points": 14
+      },
+      {
+        "teamId": 6806,
+        "position": 16,
         "played": 15,
         "won": 3,
         "draw": 4,
@@ -3793,17 +4056,6 @@
         "goalsFor": 24,
         "goalsAgainst": 39,
         "points": 13
-      },
-      {
-        "teamId": 1912,
-        "position": 16,
-        "played": 16,
-        "won": 2,
-        "draw": 5,
-        "lost": 9,
-        "goalsFor": 21,
-        "goalsAgainst": 34,
-        "points": 11
       },
       {
         "teamId": 680,
@@ -3819,26 +4071,18 @@
       {
         "teamId": 672,
         "position": 18,
-        "played": 16,
+        "played": 17,
         "won": 1,
         "draw": 5,
-        "lost": 10,
+        "lost": 11,
         "goalsFor": 14,
-        "goalsAgainst": 43,
+        "goalsAgainst": 45,
         "points": 8
       }
     ]
   },
   "history": {
     "LaLiga": [
-      {
-        "id": 564638,
-        "date": "2026-08-20T19:00:00Z",
-        "homeId": 87,
-        "awayId": 263,
-        "homeGoals": 1,
-        "awayGoals": 1
-      },
       {
         "id": 564647,
         "date": "2026-08-21T19:00:00Z",
@@ -7282,6 +7526,14 @@
         "awayId": 68,
         "homeGoals": 2,
         "awayGoals": 2
+      },
+      {
+        "id": 562021,
+        "date": "2026-12-18T20:00:00Z",
+        "homeId": 74,
+        "awayId": 356,
+        "homeGoals": 2,
+        "awayGoals": 0
       }
     ],
     "Champions League": [
@@ -9350,6 +9602,22 @@
         "awayId": 5911,
         "homeGoals": 1,
         "awayGoals": 2
+      },
+      {
+        "id": 558482,
+        "date": "2026-12-18T17:30:00Z",
+        "homeId": 470,
+        "awayId": 110,
+        "homeGoals": 2,
+        "awayGoals": 6
+      },
+      {
+        "id": 558486,
+        "date": "2026-12-18T19:45:00Z",
+        "homeId": 5890,
+        "awayId": 108,
+        "homeGoals": 1,
+        "awayGoals": 5
       }
     ],
     "Eredivisie": [
@@ -10344,40 +10612,48 @@
         "awayId": 1909,
         "homeGoals": 2,
         "awayGoals": 1
+      },
+      {
+        "id": 558794,
+        "date": "2026-12-18T19:00:00Z",
+        "homeId": 1912,
+        "awayId": 672,
+        "homeGoals": 2,
+        "awayGoals": 0
       }
     ]
   },
   "errors": {},
   "freshness": {
     "LaLiga": {
-      "fixtures": "2026-12-18T13:54:59.065603+00:00",
-      "standings": "2026-12-18T13:54:59.065603+00:00",
-      "history": "2026-12-18T13:54:59.065603+00:00"
+      "fixtures": "2026-12-19T13:15:25.570011+00:00",
+      "standings": "2026-12-19T13:15:25.570011+00:00",
+      "history": "2026-12-19T13:15:25.570011+00:00"
     },
     "Premier": {
-      "fixtures": "2026-12-18T13:54:59.065603+00:00",
-      "standings": "2026-12-18T13:54:59.065603+00:00",
-      "history": "2026-12-18T13:54:59.065603+00:00"
+      "fixtures": "2026-12-19T13:15:25.570011+00:00",
+      "standings": "2026-12-19T13:15:25.570011+00:00",
+      "history": "2026-12-19T13:15:25.570011+00:00"
     },
     "Championship": {
-      "fixtures": "2026-12-18T13:54:59.065603+00:00",
-      "standings": "2026-12-18T13:54:59.065603+00:00",
-      "history": "2026-12-18T13:54:59.065603+00:00"
+      "fixtures": "2026-12-19T13:15:25.570011+00:00",
+      "standings": "2026-12-19T13:15:25.570011+00:00",
+      "history": "2026-12-19T13:15:25.570011+00:00"
     },
     "Champions League": {
-      "fixtures": "2026-12-18T13:54:59.065603+00:00",
-      "standings": "2026-12-18T13:54:59.065603+00:00",
-      "history": "2026-12-18T13:54:59.065603+00:00"
+      "fixtures": "2026-12-19T13:15:25.570011+00:00",
+      "standings": "2026-12-19T13:15:25.570011+00:00",
+      "history": "2026-12-19T13:15:25.570011+00:00"
     },
     "Serie A": {
-      "fixtures": "2026-12-18T13:54:59.065603+00:00",
-      "standings": "2026-12-18T13:54:59.065603+00:00",
-      "history": "2026-12-18T13:54:59.065603+00:00"
+      "fixtures": "2026-12-19T13:15:25.570011+00:00",
+      "standings": "2026-12-19T13:15:25.570011+00:00",
+      "history": "2026-12-19T13:15:25.570011+00:00"
     },
     "Eredivisie": {
-      "fixtures": "2026-12-18T13:54:59.065603+00:00",
-      "standings": "2026-12-18T13:54:59.065603+00:00",
-      "history": "2026-12-18T13:54:59.065603+00:00"
+      "fixtures": "2026-12-19T13:15:25.570011+00:00",
+      "standings": "2026-12-19T13:15:25.570011+00:00",
+      "history": "2026-12-19T13:15:25.570011+00:00"
     }
   }
 }
