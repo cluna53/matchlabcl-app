@@ -1,0 +1,62 @@
+name: Calidad de noticias · 14 días
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 20 20-31 12 *'
+    - cron: '37 20 1-2 1 *'
+    - cron: '17 6 3 1 *'
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: matchlab-news-14d
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - id: window
+        run: |
+          day=$(TZ=Europe/Madrid date +%Y%m%d)
+          if (( day >= 20261219 && day <= 20270103 )); then echo 'active=true' >> "$GITHUB_OUTPUT"; fi
+      - if: steps.window.outputs.active == 'true'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - if: steps.window.outputs.active == 'true'
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+      - if: steps.window.outputs.active == 'true'
+        name: Validar el monitor
+        run: python -B -m unittest discover -s .github/monitor
+      - if: steps.window.outputs.active == 'true'
+        name: Recuperar informes de este monitor
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/previous"
+          gh run list --workflow monitor-noticias.yml --branch main --status success --limit 40 --json databaseId --jq '.[].databaseId' > "$RUNNER_TEMP/ids"
+          while read -r id; do
+            gh run download "$id" --name "quality-$id" --dir "$RUNNER_TEMP/previous/$id" || echo "::warning::Falta informe $id"
+          done < "$RUNNER_TEMP/ids"
+      - if: steps.window.outputs.active == 'true'
+        name: Consultar plantillas en la cuota gratuita
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+        run: python -B .github/monitor/report.py roster "$RUNNER_TEMP/teams.json"
+      - if: steps.window.outputs.active == 'true'
+        name: Medir y consolidar
+        run: |
+          python -B .github/monitor/report.py report "$RUNNER_TEMP/report" "$RUNNER_TEMP/previous" "$RUNNER_TEMP/teams.json"
+          cat "$RUNNER_TEMP/report/informe.md" >> "$GITHUB_STEP_SUMMARY"
+      - if: steps.window.outputs.active == 'true'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: quality-${{ github.run_id }}
+          path: ${{ runner.temp }}/report/
+          retention-days: 30
+          if-no-files-found: error
+          overwrite: true
