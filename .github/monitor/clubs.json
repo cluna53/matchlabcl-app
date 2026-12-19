@@ -1,0 +1,756 @@
+{
+ "4": {
+  "aliases": [
+   "dortmund"
+  ],
+  "name": "Dortmund"
+ },
+ "5": {
+  "aliases": [
+   "bayern"
+  ],
+  "name": "Bayern"
+ },
+ "10": {
+  "aliases": [
+   "stuttgart"
+  ],
+  "name": "Stuttgart"
+ },
+ "57": {
+  "aliases": [
+   "arsenal"
+  ],
+  "name": "Arsenal"
+ },
+ "58": {
+  "aliases": [
+   "aston villa"
+  ],
+  "name": "Aston Villa"
+ },
+ "59": {
+  "aliases": [
+   "blackburn"
+  ],
+  "name": "Blackburn"
+ },
+ "60": {
+  "aliases": [
+   "bolton"
+  ],
+  "name": "Bolton"
+ },
+ "61": {
+  "aliases": [
+   "chelsea"
+  ],
+  "name": "Chelsea"
+ },
+ "62": {
+  "aliases": [
+   "everton"
+  ],
+  "name": "Everton"
+ },
+ "63": {
+  "aliases": [
+   "fulham"
+  ],
+  "name": "Fulham"
+ },
+ "64": {
+  "aliases": [
+   "liverpool"
+  ],
+  "name": "Liverpool"
+ },
+ "65": {
+  "aliases": [
+   "man city",
+   "manchester city"
+  ],
+  "name": "Man City"
+ },
+ "66": {
+  "aliases": [
+   "man united",
+   "man utd",
+   "manchester united"
+  ],
+  "name": "Man United"
+ },
+ "67": {
+  "aliases": [
+   "newcastle",
+   "nufc"
+  ],
+  "name": "Newcastle"
+ },
+ "68": {
+  "aliases": [
+   "norwich"
+  ],
+  "name": "Norwich"
+ },
+ "69": {
+  "aliases": [
+   "qpr",
+   "queens park rangers"
+  ],
+  "name": "QPR"
+ },
+ "70": {
+  "aliases": [
+   "stoke"
+  ],
+  "name": "Stoke"
+ },
+ "71": {
+  "aliases": [
+   "sunderland"
+  ],
+  "name": "Sunderland"
+ },
+ "72": {
+  "aliases": [
+   "swansea"
+  ],
+  "name": "Swansea"
+ },
+ "73": {
+  "aliases": [
+   "tottenham"
+  ],
+  "name": "Tottenham"
+ },
+ "74": {
+  "aliases": [
+   "west brom"
+  ],
+  "name": "West Brom"
+ },
+ "76": {
+  "aliases": [
+   "wolverhampton",
+   "wolves"
+  ],
+  "name": "Wolverhampton"
+ },
+ "77": {
+  "aliases": [
+   "athletic bilbao"
+  ],
+  "name": "Athletic"
+ },
+ "78": {
+  "aliases": [
+   "atleti",
+   "atletico de madrid"
+  ],
+  "name": "Atleti"
+ },
+ "79": {
+  "aliases": [
+   "osasuna"
+  ],
+  "name": "Osasuna"
+ },
+ "80": {
+  "aliases": [
+   "espanyol"
+  ],
+  "name": "Espanyol"
+ },
+ "81": {
+  "aliases": [
+   "barca",
+   "barcelona"
+  ],
+  "name": "Barça"
+ },
+ "82": {
+  "aliases": [
+   "getafe"
+  ],
+  "name": "Getafe"
+ },
+ "84": {
+  "aliases": [
+   "malaga"
+  ],
+  "name": "Málaga"
+ },
+ "86": {
+  "aliases": [
+   "real madrid"
+  ],
+  "name": "Real Madrid"
+ },
+ "87": {
+  "aliases": [
+   "rayo vallecano"
+  ],
+  "name": "Rayo Vallecano"
+ },
+ "88": {
+  "aliases": [
+   "levante"
+  ],
+  "name": "Levante"
+ },
+ "90": {
+  "aliases": [
+   "real betis"
+  ],
+  "name": "Real Betis"
+ },
+ "92": {
+  "aliases": [
+   "real sociedad"
+  ],
+  "name": "Real Sociedad"
+ },
+ "94": {
+  "aliases": [
+   "villarreal"
+  ],
+  "name": "Villarreal"
+ },
+ "95": {
+  "aliases": [
+   "valencia"
+  ],
+  "name": "Valencia"
+ },
+ "98": {
+  "aliases": [
+   "milan"
+  ],
+  "name": "Milan"
+ },
+ "99": {
+  "aliases": [
+   "fiorentina"
+  ],
+  "name": "Fiorentina"
+ },
+ "100": {
+  "aliases": [
+   "roma"
+  ],
+  "name": "Roma"
+ },
+ "102": {
+  "aliases": [
+   "atalanta"
+  ],
+  "name": "Atalanta"
+ },
+ "103": {
+  "aliases": [
+   "bologna"
+  ],
+  "name": "Bologna"
+ },
+ "104": {
+  "aliases": [
+   "cagliari"
+  ],
+  "name": "Cagliari"
+ },
+ "107": {
+  "aliases": [
+   "genoa"
+  ],
+  "name": "Genoa"
+ },
+ "108": {
+  "aliases": [
+   "inter"
+  ],
+  "name": "Inter"
+ },
+ "109": {
+  "aliases": [
+   "juve",
+   "juventus"
+  ],
+  "name": "Juventus"
+ },
+ "110": {
+  "aliases": [
+   "lazio"
+  ],
+  "name": "Lazio"
+ },
+ "112": {
+  "aliases": [
+   "parma"
+  ],
+  "name": "Parma"
+ },
+ "113": {
+  "aliases": [
+   "napoli"
+  ],
+  "name": "Napoli"
+ },
+ "115": {
+  "aliases": [
+   "udinese"
+  ],
+  "name": "Udinese"
+ },
+ "263": {
+  "aliases": [
+   "alaves"
+  ],
+  "name": "Alavés"
+ },
+ "285": {
+  "aliases": [
+   "elche"
+  ],
+  "name": "Elche"
+ },
+ "322": {
+  "aliases": [
+   "hull city"
+  ],
+  "name": "Hull City"
+ },
+ "325": {
+  "aliases": [
+   "portsmouth"
+  ],
+  "name": "Portsmouth"
+ },
+ "328": {
+  "aliases": [
+   "burnley"
+  ],
+  "name": "Burnley"
+ },
+ "332": {
+  "aliases": [
+   "birmingham"
+  ],
+  "name": "Birmingham"
+ },
+ "340": {
+  "aliases": [
+   "southampton"
+  ],
+  "name": "Southampton"
+ },
+ "341": {
+  "aliases": [
+   "leeds",
+   "leeds united"
+  ],
+  "name": "Leeds United"
+ },
+ "342": {
+  "aliases": [
+   "derby county"
+  ],
+  "name": "Derby County"
+ },
+ "343": {
+  "aliases": [
+   "middlesbrough"
+  ],
+  "name": "Middlesbrough"
+ },
+ "346": {
+  "aliases": [
+   "watford"
+  ],
+  "name": "Watford"
+ },
+ "348": {
+  "aliases": [
+   "charlton"
+  ],
+  "name": "Charlton"
+ },
+ "349": {
+  "aliases": [
+   "ipswich town"
+  ],
+  "name": "Ipswich Town"
+ },
+ "351": {
+  "aliases": [
+   "nottingham"
+  ],
+  "name": "Nottingham"
+ },
+ "354": {
+  "aliases": [
+   "crystal palace"
+  ],
+  "name": "Crystal Palace"
+ },
+ "356": {
+  "aliases": [
+   "sheffield united",
+   "sheffield utd"
+  ],
+  "name": "Sheffield Utd"
+ },
+ "384": {
+  "aliases": [
+   "millwall"
+  ],
+  "name": "Millwall"
+ },
+ "387": {
+  "aliases": [
+   "bristol city"
+  ],
+  "name": "Bristol City"
+ },
+ "397": {
+  "aliases": [
+   "brighton",
+   "brighton hove"
+  ],
+  "name": "Brighton Hove"
+ },
+ "402": {
+  "aliases": [
+   "brentford"
+  ],
+  "name": "Brentford"
+ },
+ "404": {
+  "aliases": [
+   "wrexham"
+  ],
+  "name": "Wrexham"
+ },
+ "454": {
+  "aliases": [
+   "venezia",
+   "venezia fc"
+  ],
+  "name": "Venezia FC"
+ },
+ "470": {
+  "aliases": [
+   "frosinone"
+  ],
+  "name": "Frosinone"
+ },
+ "471": {
+  "aliases": [
+   "sassuolo"
+  ],
+  "name": "Sassuolo"
+ },
+ "498": {
+  "aliases": [
+   "sporting cp"
+  ],
+  "name": "Sporting CP"
+ },
+ "503": {
+  "aliases": [
+   "porto"
+  ],
+  "name": "Porto"
+ },
+ "521": {
+  "aliases": [
+   "lille"
+  ],
+  "name": "Lille"
+ },
+ "524": {
+  "aliases": [
+   "psg"
+  ],
+  "name": "PSG"
+ },
+ "546": {
+  "aliases": [
+   "rc lens"
+  ],
+  "name": "RC Lens"
+ },
+ "558": {
+  "aliases": [
+   "celta"
+  ],
+  "name": "Celta"
+ },
+ "559": {
+  "aliases": [
+   "sevilla",
+   "sevilla fc"
+  ],
+  "name": "Sevilla FC"
+ },
+ "560": {
+  "aliases": [
+   "deportivo coruna"
+  ],
+  "name": "Deportivo"
+ },
+ "563": {
+  "aliases": [
+   "west ham"
+  ],
+  "name": "West Ham"
+ },
+ "586": {
+  "aliases": [
+   "torino"
+  ],
+  "name": "Torino"
+ },
+ "610": {
+  "aliases": [
+   "galatasaray"
+  ],
+  "name": "Galatasaray"
+ },
+ "613": {
+  "aliases": [
+   "fenerbahce"
+  ],
+  "name": "Fenerbahçe"
+ },
+ "666": {
+  "aliases": [
+   "twente"
+  ],
+  "name": "Twente"
+ },
+ "670": {
+  "aliases": [
+   "excelsior"
+  ],
+  "name": "Excelsior"
+ },
+ "672": {
+  "aliases": [
+   "willem ii"
+  ],
+  "name": "Willem II"
+ },
+ "673": {
+  "aliases": [
+   "heerenveen"
+  ],
+  "name": "Heerenveen"
+ },
+ "674": {
+  "aliases": [
+   "psv"
+  ],
+  "name": "PSV"
+ },
+ "675": {
+  "aliases": [
+   "feyenoord"
+  ],
+  "name": "Feyenoord"
+ },
+ "676": {
+  "aliases": [
+   "utrecht"
+  ],
+  "name": "Utrecht"
+ },
+ "677": {
+  "aliases": [
+   "groningen"
+  ],
+  "name": "Groningen"
+ },
+ "678": {
+  "aliases": [
+   "ajax"
+  ],
+  "name": "Ajax"
+ },
+ "680": {
+  "aliases": [
+   "ado den haag",
+   "den haag"
+  ],
+  "name": "Den Haag"
+ },
+ "682": {
+  "aliases": [
+   "az"
+  ],
+  "name": "AZ"
+ },
+ "684": {
+  "aliases": [
+   "pec",
+   "zwolle"
+  ],
+  "name": "Zwolle"
+ },
+ "715": {
+  "aliases": [
+   "cardiff"
+  ],
+  "name": "Cardiff"
+ },
+ "718": {
+  "aliases": [
+   "go ahead"
+  ],
+  "name": "Go Ahead"
+ },
+ "721": {
+  "aliases": [
+   "rb leipzig"
+  ],
+  "name": "RB Leipzig"
+ },
+ "851": {
+  "aliases": [
+   "club brugge"
+  ],
+  "name": "Club Brugge"
+ },
+ "930": {
+  "aliases": [
+   "slavia praha"
+  ],
+  "name": "Slavia Praha"
+ },
+ "1044": {
+  "aliases": [
+   "afc bournemouth",
+   "bournemouth"
+  ],
+  "name": "Bournemouth"
+ },
+ "1076": {
+  "aliases": [
+   "coventry",
+   "coventry city"
+  ],
+  "name": "Coventry City"
+ },
+ "1081": {
+  "aliases": [
+   "preston",
+   "preston ne"
+  ],
+  "name": "Preston NE"
+ },
+ "1126": {
+  "aliases": [
+   "lincoln",
+   "lincoln city"
+  ],
+  "name": "Lincoln City"
+ },
+ "1887": {
+  "aliases": [
+   "shaktar"
+  ],
+  "name": "Shaktar"
+ },
+ "1899": {
+  "aliases": [
+   "pae aek"
+  ],
+  "name": "PAE AEK"
+ },
+ "1909": {
+  "aliases": [
+   "cambuur"
+  ],
+  "name": "Cambuur"
+ },
+ "1912": {
+  "aliases": [
+   "telstar"
+  ],
+  "name": "Telstar"
+ },
+ "1915": {
+  "aliases": [
+   "nec"
+  ],
+  "name": "NEC"
+ },
+ "1920": {
+  "aliases": [
+   "fortuna sittard",
+   "sittard"
+  ],
+  "name": "Sittard"
+ },
+ "2016": {
+  "aliases": [
+   "lask"
+  ],
+  "name": "LASK"
+ },
+ "5335": {
+  "aliases": [
+   "racing santander"
+  ],
+  "name": "Santander"
+ },
+ "5720": {
+  "aliases": [
+   "viking"
+  ],
+  "name": "Viking"
+ },
+ "5721": {
+  "aliases": [
+   "bod glimt"
+  ],
+  "name": "Bodø/Glimt"
+ },
+ "5890": {
+  "aliases": [
+   "lecce"
+  ],
+  "name": "Lecce"
+ },
+ "5911": {
+  "aliases": [
+   "monza"
+  ],
+  "name": "Monza"
+ },
+ "6806": {
+  "aliases": [
+   "sparta rotterdam"
+  ],
+  "name": "Sparta"
+ },
+ "7397": {
+  "aliases": [
+   "como",
+   "como 1907"
+  ],
+  "name": "Como 1907"
+ },
+ "7509": {
+  "aliases": [
+   "sl bratislava"
+  ],
+  "name": "Sl. Bratislava"
+ },
+ "10233": {
+  "aliases": [
+   "sabah fk"
+  ],
+  "name": "Sabah FK"
+ }
+}
