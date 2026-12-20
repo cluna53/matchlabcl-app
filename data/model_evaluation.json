@@ -1,8 +1,8 @@
 {
   "schema": 3,
-  "archive_updated_at": "2026-12-19T22:14:42.414860+00:00",
-  "total_records": 558,
-  "settled_records": 463,
+  "archive_updated_at": "2026-12-20T13:24:23.075458+00:00",
+  "total_records": 570,
+  "settled_records": 464,
   "skipped_market_evaluations": 0,
   "note": "Brier multiclase normalizado por número de opciones. Muestras pequeñas: no interpretar como calibración concluyente.",
   "by_model_league_market": [
@@ -226,37 +226,37 @@
       "model": "poisson-v10",
       "league": "Eredivisie",
       "market": "1X2",
-      "matches": 47,
-      "correct": 24,
-      "accuracy": 0.5106,
+      "matches": 48,
+      "correct": 25,
+      "accuracy": 0.5208,
       "brier": null,
       "brier_matches": 0,
-      "mean_confidence": 0.481,
-      "observed_frequency": 0.5106
+      "mean_confidence": 0.4797,
+      "observed_frequency": 0.5208
     },
     {
       "model": "poisson-v10",
       "league": "Eredivisie",
       "market": "Ambos marcan",
-      "matches": 47,
+      "matches": 48,
       "correct": 30,
-      "accuracy": 0.6383,
+      "accuracy": 0.625,
       "brier": null,
       "brier_matches": 0,
-      "mean_confidence": 0.7123,
-      "observed_frequency": 0.6383
+      "mean_confidence": 0.7112,
+      "observed_frequency": 0.625
     },
     {
       "model": "poisson-v10",
       "league": "Eredivisie",
       "market": "Más/Menos 2,5",
-      "matches": 47,
-      "correct": 30,
-      "accuracy": 0.6383,
+      "matches": 48,
+      "correct": 31,
+      "accuracy": 0.6458,
       "brier": null,
       "brier_matches": 0,
-      "mean_confidence": 0.7311,
-      "observed_frequency": 0.6383
+      "mean_confidence": 0.7295,
+      "observed_frequency": 0.6458
     },
     {
       "model": "poisson-v10",
