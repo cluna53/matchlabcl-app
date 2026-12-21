@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-20T22:28:26.614072+00:00",
+  "updatedAt": "2026-12-21T16:55:26.757165+00:00",
   "source": "Google News RSS headlines",
-  "calendarUpdatedAt": "2026-12-20T22:26:11.772602+00:00",
+  "calendarUpdatedAt": "2026-12-21T16:53:11.113317+00:00",
   "items": [
     {
       "title": "Brighton and Hove Albion - Ipswich Town, en directo | Premier League - Mundo Deportivo",
@@ -11,7 +11,8 @@
       "team": "Ipswich Town",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Sunderland - Crystal Palace Convocatoria & Alineación: Premier League Fútbol - Eurosport",
@@ -21,7 +22,8 @@
       "team": "Sunderland",
       "league": "Premier",
       "category": "alineacion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Nottingham Forest - Everton, en directo | Premier League - Mundo Deportivo",
@@ -31,47 +33,8 @@
       "team": "Everton",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Previa Atalanta vs Napoli, Serie A Jornada 16 - BeSoccer ES",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA1dDJFQ1dmcUJTcF9takhIMGZuVDVDbVJudGI2eE1JeFBMN241YUJvUVU5cU14MjRpMkwzb3kzNmZudkl4TFl1UGhvUEJheGRQU1p4TXBMSmptNndOYURURThCM0VvN3daV051N05FakM?oc=5",
-      "source": "BeSoccer ES",
-      "published": "2026-12-20T19:11:38+00:00",
-      "team": "Atalanta",
-      "league": "Serie A",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Real Madrid: alineación y qué saber vs Deportivo - ESPN Deportes",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdF9TcGJjM2xHeEp4dW42eVA2S0xkQ0VCenFzaTFNUUw5RWRtQzBUZ0xndS1PSWIzZjRySkZ1VmJFZjVoZGtUM29tWFVPS1BUdDlqc0RCNEJSeHNxTThHNlBGcGluVGdBd0hXOGV5Snp0SWUydzZ4M1dLS0JkSDE5ZVpLS1pYZlU0aW1vU1oycmdCenBBV0VmZXlMSGp6V2Nwb0ZuOFlXS19wU093VUh2c1hn?oc=5",
-      "source": "ESPN Deportes",
-      "published": "2026-12-20T18:54:00+00:00",
-      "team": "Deportivo",
-      "league": "LaLiga",
-      "category": "alineacion",
-      "status": "unverified"
-    },
-    {
-      "title": "Alineación del Real Madrid contra el Deportivo: Vinicius se queda en el banquillo en Riazor - OkDiario",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMzZtTzZRQngydmdKU2ZUelVueXdOal9abGZXdHZmal9LUFl1X0tfZWpoakZ5bXZiRFNZZHI0VW1nRTFnY05yWlQ2R2Z1cE1UbmRzQnQxNU5lU2E3T0x5bFNFQ2t6Y0F1OGtQbnlhTlpFM2dxTXBBM2NsNlg4ZDdIUkRUUUMxT0phUXpxRmNPVEVrY3NtUm9YdWlyNWp4dVgyT3c2amd6OG1JOThsdDNyTmR6N3J1VkNmLS1yUl9vSjMxQnF0YzB1bFpPbEJITFZiQkJMVTU1dFJ1V3dwbzRRYUM0dEZ4TWfSAewBQVVfeXFMTS00NWs5NGs3M01XWlpzTUpRUndsdUdSLTdWazl3ekNNZy1kMXI3eGhxcVRRWUE1NDNud1Z5aC1PTGVtc3dqV2lWTTlSZlpvYUZlM0ltVnZPdGNBaTFiWUpKVlVNUlVpbV9OR3hpMk4yTC1xb015VW5Baks1dXNwbmVpcDdIRXNlWEJqZV9leVRDWEhRemNoSDBWYjVydVVyV0I1X3pFUjUwVFJFRFlzREVrdnBScGdaT1d5bF85WGhFa2FEQmg1LVpsalQ4MnR3MGZ3TGVlN2RkWEFCNjQ3MTJPSkxqc2l5czVKWHA?oc=5",
-      "source": "OkDiario",
-      "published": "2026-12-20T18:51:00+00:00",
-      "team": "Deportivo",
-      "league": "LaLiga",
-      "category": "alineacion",
-      "status": "unverified"
-    },
-    {
-      "title": "Alineación del Real Madrid contra el Deportivo de A Coruña para el partido de Liga - SPORT",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVjI4R1o5SkR6dmt4ekI1VUgwNFRmRi1FQ25EMFBfc0M4MjBvTmlFUjlZRFd4NDZadldJRVp6dG1UZmFiMkFYQmhYNGNKdEtqTG1ZeG41LUxaVEJYT2hEX1hGQWZzejNJM01hN0x2Y2F6UDBCMmtKMmZWYmVQcU1pcmU1ZmlfSFlwM3ktc3FyMlRQcHJWUEtQMHh30gGaAUFVX3lxTE1xY0xfbnlyZlA4LW9oaWdacS1uYkloMUNXczdreERGZWN1ckhqVjU0UkFUODF1ckIwRFoxNFJlY0NEM3ZMd05NTUwwOUVMdVRIS21DQlY4QUlOdTFXb1VWQkVZNE9uSkU1ckRMVDlQM0xudzUtOGpYU0tuMzJxeVAweGNaUnJNLTkxcW1aNjNwT0Q4Ynl6RW5pTmc?oc=5",
-      "source": "SPORT",
-      "published": "2026-12-20T18:44:34+00:00",
-      "team": "Deportivo",
-      "league": "LaLiga",
-      "category": "alineacion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Posible alineación del Betis ante el Athletic: Pellegrini prepara cambios obligado por las bajas - Andalucía Información",
@@ -81,7 +44,8 @@
       "team": "Athletic",
       "league": "LaLiga",
       "category": "alineacion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Ndoye y Delap lideran el triunfo del Nottingham Forest ante el Everton de Moyes - VAVEL.com",
@@ -91,7 +55,8 @@
       "team": "Everton",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "📉 El Ipswich Town bate un récord negativo en la Premier ante el Brighton - Yahoo",
@@ -101,7 +66,8 @@
       "team": "Ipswich Town",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Alineación probable del Real Betis para visitar al Athletic Club | Zona Mixta - Howl.link",
@@ -111,7 +77,8 @@
       "team": "Brighton Hove",
       "league": "Premier",
       "category": "alineacion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Previa Sunderland vs Crystal Palace, Premier League Jornada 16 - BeSoccer ES",
@@ -121,7 +88,8 @@
       "team": "Sunderland",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Alineaciones de Brighton & Hove Albion vs Ipswich Town: Estadísticas, horarios y dónde ver - Xpectro",
@@ -131,17 +99,8 @@
       "team": "Brighton Hove",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Atalanta vs Napoli en vivo: canales, streaming y horarios de la Serie A 2026/27 para México, Latinoamérica y USA - DAZN",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTG9rMGlnM2xhdUpnOWNmZ1ZXWHZqM3VsVXpLb3haU0p4RERhS3hZSlFnZ0h2R21jeXB6SFFtMWNuY3JWdlJnbW9OR1FraVBJcDFPOW9TNnpqZ2dkUzZ5N2xHRDhNNE5KY3NFTE94WG5QOHBlVHltOEFBQnAyUldHSVNZR3ZGYTVuM2VXTjVwVDVxQV84NUtETEk0VXdWcnJCdnIwRTVpYWZnR0ZSdS1mVnNFd2phbWFadTNDcFJmX2tpeVJ2OHNSYVU2Yw?oc=5",
-      "source": "DAZN",
-      "published": "2026-12-20T11:40:24+00:00",
-      "team": "Atalanta",
-      "league": "Serie A",
-      "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Elecciones de mitad de mandato 2026 en Tennessee: Resultados en vivo - Telemundo",
@@ -151,7 +110,8 @@
       "team": "Blackburn",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Sunderland AFC - Crystal Palace | Pronóstico y cuotas 20.12.2026 - Diario AS",
@@ -161,7 +121,8 @@
       "team": "Sunderland",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Alineación probable del Betis ante el Athletic Club: Deossa pide paso en el once de Pellegrini - El Correo de Andalucía",
@@ -171,7 +132,8 @@
       "team": "Athletic",
       "league": "LaLiga",
       "category": "alineacion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Daniel Cole Middlesbrough U18 Midfielder, perfil y estadísticas - Premier League",
@@ -181,17 +143,8 @@
       "team": "Middlesbrough",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Alineación posible del Deportivo ante el Real Madrid en LaLiga EA Sports - Diario AS",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUmVENG5mRXExeWtuZXE2NUFkQVl5TUE0d1NOZmY2cU1jMnptcFJDemNiLXhaTllMc0NsQ2FYcUFHZG1xYS1UdHpOUHlHcXEyOWUtS015YXpDZUJObWZWczFxN0xWbWdSU19QbkZPMVc3TkVkZHlVTVotX3VvWFdSaEhfTVZmLXQza3VzTmpMZzZxUUhLdlpZWmM4T053bXB0cmtFdVd1NjZaanMwSWxmYjF0b9IBxwFBVV95cUxNbWlWYW5JUVVwT3dVNUVLQjNTWjFzRV9ZNWpzTVBlU3NnSG9iMGhSMTdTbTRUejlpbnhtQ29uNDRISVZrVzV0TDBnLU1nTVZRbnRTV08wWDFndTY3d1dSVkdCQU5zUWx2UWtoYzhTcGo5RVF3Uzl6M1ZhckMwczFpZy01cU9PVmlBbklmemRsaVA0NktwQTlFbjZ5MWtCa1RvMmxVckcxNGNnTzUwNDlrNTNDWUFoZ1dxYkZrWjBtTlB3RnBkaWFj?oc=5",
-      "source": "Diario AS",
-      "published": "2026-12-19T23:45:01+00:00",
-      "team": "Deportivo",
-      "league": "LaLiga",
-      "category": "alineacion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Bournemouth - Coventry City, en directo | Premier League - Mundo Deportivo",
@@ -201,7 +154,8 @@
       "team": "Bournemouth",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Resultados de Tottenham vs Leeds Utd, historial de enfrentamientos (H2H) | Fútbol - Flashscore.es",
@@ -211,7 +165,8 @@
       "team": "Leeds United",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Calvert-Lewin hunde al Fulham de Álvaro Arbeloa - Mundo Deportivo",
@@ -221,7 +176,8 @@
       "team": "Fulham",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Leeds United - Fulham, en directo | Premier League - Mundo Deportivo",
@@ -231,7 +187,8 @@
       "team": "Leeds United",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Brentford - Newcastle Convocatoria & Alineación: Premier League Fútbol - Eurosport",
@@ -241,7 +198,8 @@
       "team": "Brentford",
       "league": "Premier",
       "category": "alineacion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Brentford - Newcastle United, en directo | Premier League - Mundo Deportivo",
@@ -251,7 +209,8 @@
       "team": "Brentford",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Estadísticas AFC Bournemouth: tabla de posiciones y rendimiento - BeSoccer ES",
@@ -261,7 +220,8 @@
       "team": "Bournemouth",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Resumen: Brentford 1-4 Newcastle United - Premier League",
@@ -271,7 +231,8 @@
       "team": "Brentford",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "El Leeds United golea a un Fulham desarmado por la roja a Robinson en la Premier - VAVEL.com",
@@ -281,7 +242,8 @@
       "team": "Leeds United",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "«Le salió muy mal»: la afición del Brentford se ríe de Wissa tras celebrar sin camiseta un gol anulado por el VAR que le cuesta una sanción en la Premier League - Goal.com",
@@ -291,7 +253,8 @@
       "team": "Brentford",
       "league": "Premier",
       "category": "sancion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Southampton - Blackburn Rovers, Resultado, Info del Partido - Forza Football",
@@ -301,17 +264,8 @@
       "team": "Blackburn",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Atalanta vs Napoli: Pronósticos de Apuestas, Cuotas y Alineaciones 20/12/2026 - Oddschecker",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQM2tvZ245cDc3eDBmUGVHUDBCM2czaVVxbkRvendVZGdrdmtDQTB5OVNtVmNBN3FVcU96NW1qQTVRVksxbVB6YnpyNXNsaWFYQ1F0RVY0a3Z3RDBHWGlXWEgyMldnVGdKMlZuR0QtS0xKRE9wM3JIUVlab2VrTzRiTnBlSkN1Wmp1aVcwTHR5QXhPSXJxOWZUNEU3RUdjM21lN3l6S2c3QnUxTjlGNEhF?oc=5",
-      "source": "Oddschecker",
-      "published": "2026-12-19T15:30:00+00:00",
-      "team": "Atalanta",
-      "league": "Serie A",
-      "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Previa Leeds United vs Fulham, Premier League Jornada 16 - BeSoccer ES",
@@ -321,7 +275,8 @@
       "team": "Leeds United",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "PREVIA | El proceso pone al Elche CF frente al Real Betis - Elche CF",
@@ -331,17 +286,8 @@
       "team": "Real Betis",
       "league": "LaLiga",
       "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Scott McTominay y Viery reciben una dura sanción tras su pelea en la Copa Italia - beIN SPORTS",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxORzJ4dEVMTVRzLUxFVlFIS1pUcGFJTWY5Ry01TmlVZC1VdExneTB2NmtmYkg2el9udmdSOWFobExSMTFLOWVwWDlUZGZWUDR4cktaMnkyU2l3M3B5TWc1WTJXNGVoMHNwNFZQNkdBR01FSjMyeXdNR3MtUEQ2R28zd0NDN1dFSENBWGF3RHdyMjA0Wk50eGZnYlVBQTM2dEZQTWJKbnlabFlZUmJLN09qMm9pcEg5VTFhRFhydjVNbmNlLThDd0JfWEgxMFNpSkxOWnRvWllXbWt2Nm5zUHhPag?oc=5",
-      "source": "beIN SPORTS",
-      "published": "2026-12-19T13:53:01+00:00",
-      "team": "Napoli",
-      "league": "Serie A",
-      "category": "sancion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Alineaciones de Leeds y Fulham por la Premier League: formaciones probables - Bolavip",
@@ -351,7 +297,8 @@
       "team": "Fulham",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Watford FC - Bolton Wanderers | pronósticos + mejores cuotas | 19.12.2026 - Futbol24",
@@ -361,7 +308,8 @@
       "team": "Watford",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Alineación probable del Betis ante el Athletic en el último partido del año - Diario de Sevilla",
@@ -371,7 +319,8 @@
       "team": "Athletic",
       "league": "LaLiga",
       "category": "alineacion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Burnley vs Stoke City: estadísticas y datos del partido - BetMines",
@@ -381,7 +330,8 @@
       "team": "Burnley",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Beau Cheesewright Sheffield United U21 Midfielder, perfil y estadísticas - Premier League",
@@ -391,7 +341,8 @@
       "team": "Sheffield Utd",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Leeds United - Fulham FC | Pronóstico y cuotas 19.12.2026 - Diario AS",
@@ -401,7 +352,8 @@
       "team": "Fulham",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "El Chelsea tantea a Julián Alvarez ante su mal final de año en el Atlético - MUNDIARIO",
@@ -411,7 +363,8 @@
       "team": "Chelsea",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "West Brom - Sheffield Utd 2-0 - Flashscore.pe",
@@ -421,17 +374,8 @@
       "team": "Sheffield Utd",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Atalanta vs Nápoles: estadísticas previas y datos en directo | Serie A 2026/2027 - Diario AS",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVlp3MW5iUXg1ZTR0T1N5TVdLMzVJTlJzbnBBbkZiNmdSTFZhY0VhSEt6ZUVuUE1OeENwTEhBNlN3TmpVVWdic2stamVobTYyMkJOOTNsdm5Gc19nUjhNelltQ2RZbHpid1FZajJlaEpQanZMeWhscW1hekVzeWthaVJCYV9YQmdLMFdBLW5vRWk?oc=5",
-      "source": "Diario AS",
-      "published": "2026-12-18T20:40:38+00:00",
-      "team": "Atalanta",
-      "league": "Serie A",
-      "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Burnley-Stoke City, sábado en la Championship: el Burnley es 23.º - Tu Futbolero",
@@ -441,7 +385,8 @@
       "team": "Burnley",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Derby-Lincoln, sábado en la Championship: el Derby llega con una baja - Tu Futbolero",
@@ -451,7 +396,8 @@
       "team": "Blackburn",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Southampton-Blackburn, sábado: baja de L. Miller en el Blackburn - Tu Futbolero",
@@ -461,7 +407,8 @@
       "team": "Blackburn",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Middlesbrough-Portsmouth: el líder recibe al Portsmouth sin Ogilvie - Tu Futbolero",
@@ -471,7 +418,8 @@
       "team": "Portsmouth",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Ipswich Town v Bournemouth | 2026/2027 | Premier League | Highlights - Premier League",
@@ -481,7 +429,8 @@
       "team": "Ipswich Town",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Liverpool vs Tottenham: Pronósticos de Apuestas, Cuotas y Alineaciones 19/12/2026 - Oddschecker",
@@ -491,7 +440,8 @@
       "team": "Tottenham",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Nottingham Forest vs. Everton: Noticias de los equipos, encuentros anteriores y más - Premier League",
@@ -501,7 +451,8 @@
       "team": "Everton",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Parte médico de la jornada 13 de la Liga Endesa: Bolton, hospitalizado, y Dainja podría debutar con el Barça - Solobasket",
@@ -511,7 +462,8 @@
       "team": "Bolton",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Watford-Bolton, sábado: el Bolton ganó tres de los cinco duelos - Tu Futbolero",
@@ -521,7 +473,8 @@
       "team": "Watford",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Brighton & Hove Albion vs Ipswich Town: Pronóstico y Apuestas — Premier League 20 dic 2026 - PrensaFútbol",
@@ -531,7 +484,8 @@
       "team": "Brighton Hove",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Novedades y parte médico de la Jornada 13 de la Liga Endesa 2026-27 - ACB",
@@ -541,7 +495,8 @@
       "team": "Bolton",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Burnley vs Stoke City: Pronóstico y Apuestas — Championship 19 dic 2026 - PrensaFútbol",
@@ -551,7 +506,8 @@
       "team": "Burnley",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Southampton vs Blackburn Rovers: Pronóstico y Apuestas — Championship 19 dic 2026 - PrensaFútbol",
@@ -561,7 +517,8 @@
       "team": "Blackburn",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Middlesbrough vs Portsmouth: Pronóstico y Apuestas — Championship 19 dic 2026 - PrensaFútbol",
@@ -571,7 +528,8 @@
       "team": "Middlesbrough",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Watford vs Bolton Wanderers: Pronóstico y Apuestas — Championship 19 dic 2026 - PrensaFútbol",
@@ -581,7 +539,8 @@
       "team": "Watford",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Brandon Peter Downey - ESPN Ecuador",
@@ -591,7 +550,8 @@
       "team": "Portsmouth",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Un gran impulso para el Chelsea: Xabi Alonso confirma cuándo volverá Joao Pedro tras dos meses de baja por lesión - Goal.com",
@@ -601,7 +561,8 @@
       "team": "Chelsea",
       "league": "Premier",
       "category": "lesion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Xabi Alonso descartó una lesión de Moisés Caicedo y adelantó que estará a disposición ante Aston Villa - DSports",
@@ -611,7 +572,8 @@
       "team": "Aston Villa",
       "league": "Premier",
       "category": "lesion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "West Brom-Sheffield Utd, viernes: 4.º con 39 puntos ante el 8.º con 32 - Tu Futbolero",
@@ -621,17 +583,8 @@
       "team": "Sheffield Utd",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Alineaciones Real Ávila vs Real Madrid hoy: once inicial y banquillo de suplentes de Manel Menéndez y José Mourinho para la Copa del Rey 2026/27 - DAZN",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPRnFfQXZTRFdZeDFITHR1TzJKV1B3V24xYU5yUGs0c3lqanBWeHhYMVFYQVdRaWVQbG5nY09VRzZ4OTdhZjhKZWRQLWpmdGg5dlRTNkktN0JzXzRfUkx0VlBhVlozbkhraXdYRHIwNlRXbkFTMEx1a3VmMklaSDFFTGJoMktIMUVia0dUdzVMM09IcFR4ekRIOXhpQ0tYaGJfRVlfMTFxM2thdkRSbF9HRk5BaTZpM2FUcnZLbXpBeEFlalR2bXhJZ2NYZmRYOFg1YUgxZHgwQ0lIdS02MjBUWHg1eDVGUVh5MlNLUS1BOW5UVmlTN0o0LXFLalhjWFlRNmRmcm1zS1NMak9CTmtIVVJ6TUJvUQ?oc=5",
-      "source": "DAZN",
-      "published": "2026-12-17T19:19:22+00:00",
-      "team": "Real Madrid",
-      "league": "LaLiga",
-      "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "\"Preocupación\" en el Río Breogán por el estado de Rasir Bolton - El Progreso de Lugo",
@@ -641,7 +594,8 @@
       "team": "Bolton",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "João Pedro podría reaparecer el lunes con el Chelsea tras su lesión - Yahoo",
@@ -651,17 +605,8 @@
       "team": "Chelsea",
       "league": "Premier",
       "category": "lesion",
-      "status": "unverified"
-    },
-    {
-      "title": "Alineación del Real Madrid en el partido de hoy ante el Deportivo de A Coruña: once de José Mourinho y banquillo de suplentes - DAZN",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQb2k3SjBkNmxkcmVmSkJVV3dSa0ZqQlcwRW5sTkIzNkhIQ2VVWi1JSjR4SW1URXFXOUtyUDlTLU50TkZxRDJsamdZbU11NjRWYWlOLWpkbE5hZXU3N3M0eDl0S2JtS0ZnOVh4WXZPN0xYZENNMUdZbUdNaXlxMzlQNGllT1Y5ZDBaNzkydjJpNlc5NVpUU1Q0TnRoY21xdXFQb3NRalVWUmpfdHBqOXdJQnJOQ0xTdHM?oc=5",
-      "source": "DAZN",
-      "published": "2026-12-17T19:00:14+00:00",
-      "team": "Deportivo",
-      "league": "LaLiga",
-      "category": "alineacion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Burnley vs Sheffield Utd: hora y dónde ver (vie, 1 ene, 18:30) - Tu Futbolero",
@@ -671,7 +616,8 @@
       "team": "Sheffield Utd",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "João Pedro podría volver ante Aston Villa - Premier League",
@@ -681,7 +627,8 @@
       "team": "Aston Villa",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Selección del Scout: el mejor equipo de Fantasy para la Fecha 16 - Premier League",
@@ -691,7 +638,8 @@
       "team": "Leeds United",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Rasir Bolton, hospitalizado por un proceso vírico - Diario de Santiago",
@@ -701,7 +649,8 @@
       "team": "Bolton",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Will Lankshear: el Middlesbrough exigiría 70 millones al United - Tu Futbolero",
@@ -711,7 +660,8 @@
       "team": "Middlesbrough",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Crystal Palace 1-0 Sunderland: resultado y resumen | EFL Cup 2026/2027 - EL PAÍS",
@@ -721,17 +671,8 @@
       "team": "Sunderland",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Atalanta BC vs SSC Napoli | Pronóstico y cuotas 20.12.2026 - Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWkRBUWw5bXMwd2dsclJCOXBraENZdjVMdWt4WVpvSDEwRUlXcnFnX0xrOXZwTGdveXdMSVg4eXFzWFFLcElqMGVkWDdhZkdRbllYeXAyLXdoRGVySDhwQWxwanQxbVJ4bmVPcU1vc1FOZWlzMmtmUUNNTzVuSmV6dzNhWE5zYmJMTDY5TmZ1UnB5WFU5dUh6ZjJTb3BTeDZJTzByVEdnMWs2V0h4bm82Ug?oc=5",
-      "source": "Transfermarkt",
-      "published": "2026-12-17T13:06:29+00:00",
-      "team": "Napoli",
-      "league": "Serie A",
-      "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Rasir Bolton, hospitalizado por un proceso vírico, es duda ante el Lleida - El Progreso de Lugo",
@@ -741,7 +682,8 @@
       "team": "Bolton",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "El Chelsea podría recuperar a un delantero y pierde otro por semanas - Flashscore.es",
@@ -751,7 +693,8 @@
       "team": "Chelsea",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "El Middlesbrough cierra la puerta a la salida en enero de un exdelantero del Tottenham y obliga al Manchester United a buscar otras opciones - Goal.com",
@@ -761,7 +704,8 @@
       "team": "Middlesbrough",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "¿Cuánto rotan los equipos durante la Fiesta del Fútbol? - Premier League",
@@ -771,17 +715,8 @@
       "team": "Chelsea",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Alivio para Jorginho, ex del Napoli y jugador del Flamengo: solo cuatro meses de sanción por dopaje, este es el motivo - Goal.com",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOeEdvc1RWYTBtbkg2NThvMk9Pa19lN3I3ZWtuZFJZdlMwN0Jpc2tWTEZMQTdmQk90WjdUcF9ZN0lZQVJaS1VyXy1zQkxvcUtDLUJNb1JaWFlvaDczZ190NEdvelhmNjZ4QUxHQVFndm1XQnF6Sk9zSnctNEFFVmJvenhLVXkyTnMwcDdHeXptdWZmZjdhSDRPY1hUclZ4V2RhMDAtRG5tZnJycFdjeFNqMEcxYWVHS0dxaTNJYjc0Uko0X09CYkZWVkIxZ0VPYWdURklkSHVOczN1SktaZ0tBaVJOT3Jha1Zpa0o1VDQzWGk0a2pNOFMtQ2FwM2Y?oc=5",
-      "source": "Goal.com",
-      "published": "2026-12-17T09:45:23+00:00",
-      "team": "Napoli",
-      "league": "Serie A",
-      "category": "sancion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Andoni Iraola revela la lesión de Wataru Endo en la pantorrilla tras la victoria del Liverpool ante el Bournemouth con seis bajas - Goal.com",
@@ -791,17 +726,8 @@
       "team": "Bournemouth",
       "league": "Premier",
       "category": "lesion",
-      "status": "unverified"
-    },
-    {
-      "title": "La posible alineación titular del Real Madrid para enfrentar al Real Ávila - Sports Illustrated",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMFM3NUxIbmg2Q0dyUUZlNFVVZk8xM3NEVDUzWVo1RV9ueVVvMzV4eG0wNllRUXVLd3hDQXRJSUFxU3V5NEFUX1g1SnhqNlFIVFh0OTlDd0JoZ1lEa2tENDNjcGg5SXUzM2w4bmNKenVCWVZLSldiYlJhc2NFbndQbjJEMnM0OFVKOEFMcDVRMFprOTFaaWdkSmpveWV6NGZSMjNrUHVQa2dCZG0wdzg0?oc=5",
-      "source": "Sports Illustrated",
-      "published": "2026-12-17T08:03:17+00:00",
-      "team": "Real Madrid",
-      "league": "LaLiga",
-      "category": "alineacion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Panathinaikos - Brighton & Hove Albion | Pronóstico y cuotas 17.12.2026 - Diario AS",
@@ -811,7 +737,8 @@
       "team": "Brighton Hove",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Alineaciones Granada vs Athletic, Copa del Rey 2026/2027 - Diario AS",
@@ -821,7 +748,8 @@
       "team": "Athletic",
       "league": "LaLiga",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "El incierto panorama de Araujo en Bournemouth pese a recuperación - TUDN",
@@ -831,7 +759,8 @@
       "team": "Bournemouth",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Leeds 3-0 Fulham: resultado y resumen | Premier League 2026/2027 - EL PAÍS",
@@ -841,7 +770,8 @@
       "team": "Fulham",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Brentford 1-4 Newcastle: resultado y resumen | Premier League 2026/2027 - EL PAÍS",
@@ -851,27 +781,8 @@
       "team": "Brentford",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Real Madrid: qué partidos se pierde Dean Huijsen por lesión - ESPN Deportes",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdGNhSVFSTHhYYm8xOUsyVTRoMklEOVFJNThzUGVMeFZ3bmEzLUtYek9GUDM0eWR4TmF0SENYTzh4MWtRY2JwbERScEp5SVBZeFNnQzF1bTk2MF9VSjFhdEVDWGtMazJCSEJWWHZfcHcxZTlzY2FaMXRjeXF2R2dmV1JsbzZDR0J3VVg4UE52eUpBOFRXa2lFOHRXbDhyZzlBbXlUcw?oc=5",
-      "source": "ESPN Deportes",
-      "published": "2026-12-16T17:25:00+00:00",
-      "team": "Real Madrid",
-      "league": "LaLiga",
-      "category": "lesion",
-      "status": "unverified"
-    },
-    {
-      "title": "Lesión de Huijsen: Comunicado médico del Real Madrid, qué tiene y cuántos partidos se perderá - SPORT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMWZCR1J1dm1VcUpvazBBSEFhdGx6VU1tRlJKWVRDSTNwaTJCcHNyN2xCMjFTdzdQWGRGalNKRWVoNURxT1JqeVpOaFBUd2RvUGV3N21RRFR6WkZUaEpIQ0RBVDktUXVLVHQ4N1NOWnpWLWJBa3NQdll0VlJwdFNaU2dmRDlJVWRZR19oM3VJdzQ5MlZUdC1z0gGXAUFVX3lxTE9vTG1yS04zTy13WkQyUHFFdTdVbEJaWU11RFJKMWwtOUwwcHpwWEVJcks4UW02OV8wWG5xbjl2Ylpnd1luOGZHMk5kRTd2RmxqTk45dDlVNzNyNEVSUzVMU01zdUhWNkpWOUx4WnpXZE1xbE9aVHZ5eVQ4ZExTclF0djNBSXZEUU1HQTRGZVVLM1l5NXN1UzA?oc=5",
-      "source": "SPORT",
-      "published": "2026-12-16T17:24:00+00:00",
-      "team": "Real Madrid",
-      "league": "LaLiga",
-      "category": "lesion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Gino Pozzo negocia vender el Watford tras 14 años de propiedad - Tu Futbolero",
@@ -881,7 +792,8 @@
       "team": "Watford",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Steve Jones, guitarrista de Sex Pistols, es HOSPITALIZADO de emergencia: CANCELAN conciertos por su estado de - MILENIO",
@@ -891,7 +803,8 @@
       "team": "Portsmouth",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Granada vs Athletic Club: pronóstico, cuotas y alineaciones posibles | Copa del Rey - Eurosport",
@@ -901,7 +814,8 @@
       "team": "Athletic",
       "league": "LaLiga",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "La camiseta local del Burnley para la temporada 20-21 ya presenta un corte de manga similar al del diseño «batwing» de Adidas para 2028 - Footy Headlines",
@@ -911,7 +825,8 @@
       "team": "Burnley",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Fleetwood vs Everton: Pronósticos de Apuestas, Cuotas y Alineaciones 17/12/2026 - Oddschecker",
@@ -921,7 +836,8 @@
       "team": "Everton",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Brighton vs Ipswich Town Pronóstico y Apuestas Premier League | 20/12/26 - Goal.com",
@@ -931,7 +847,8 @@
       "team": "Ipswich Town",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Panathinaikos vs Brighton & Hove Albion: Pronóstico y Apuestas — Europa Conference League 17 dic 2026 - PrensaFútbol",
@@ -941,7 +858,8 @@
       "team": "Brighton Hove",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Lesión de Peque Fernández: posible baja de larga duración en el Sevilla - El Desmarque",
@@ -951,7 +869,8 @@
       "team": "Everton",
       "league": "Premier",
       "category": "lesion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Alineaciones confirmadas de Zamora CF y Real Betis en la Copa del Rey - El Desmarque",
@@ -961,27 +880,8 @@
       "team": "Real Betis",
       "league": "LaLiga",
       "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Napoli vs Fiorentina: Pronósticos de Apuestas, Cuotas y Alineaciones 16/12/2026 - Oddschecker",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSVRlY2F0dlpsVTg2ZWZiZjJZMkphRE9PM0lXcll2NUJQQXBsTkNRMWJnTzlJWV9fSXVBTVVSNWxzaGh3Ujl0dTA4MWoyOWh3eXF3UVdPQUNkX1VUcl9uempmeGtLci0xVnctY0pVZnNZMF9NV3BTZU84LXk4dW5mU2UtSFA1UzFtT0hKdFhmb0txSnFEdHp4dGo1MWxtbHFiRDdDN2NHeTlsVWxSX3JkdVZ3?oc=5",
-      "source": "Oddschecker",
-      "published": "2026-12-15T12:57:32+00:00",
-      "team": "Napoli",
-      "league": "Serie A",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Atalanta - Genoa, en directo | Serie A - Mundo Deportivo",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc2tSYVNUblRKOVhuZGFVMVRvaDVoV2tucTU3WFU3eGt4ZlZYeldiWkRwN0JRU3g2cHlZWmNraVZlYnNhNUdLMnBzWllOS0VSZHppMVZabF9BdEE0d1lkb2NLQndLaVllR29zNkpyQmQ5SDMxemVQQ3ltNGpwamJZTlhjWnptYXhSQkFWaV9UTFlZTVNCX2VRUHYxazhITHkw0gGuAUFVX3lxTE9xVWhzb3BRR2oyaTVGaU9Qc0NDOTRlTnVlZFFSLU1ZbVYxQnBuNWNGUWMzbWtfZ0thbFVnV216RDBfVTNNdnR0M3RaSnZ0YWhuUlh6X2RhclU2VE5kTHA5TkdqQ3NsdUpQejU5UHMwaTB6bkh6c01uOWRtTFZqWld1OHI3dlRwYVd4UWw2RDhQdDYtaVUzVzRBOWVaNGtaSlJRQkxTVmdOclNxWmEtdw?oc=5",
-      "source": "Mundo Deportivo",
-      "published": "2026-12-15T12:39:09+00:00",
-      "team": "Atalanta",
-      "league": "Serie A",
-      "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Comparador: Watford vs Wrexham AFC - Diario AS",
@@ -991,7 +891,8 @@
       "team": "Watford",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "«Les hemos hecho un regalo de Navidad»: De Zerbi lamenta los errores del Tottenham en la derrota por 2-0 ante el Hull City - Goal.com",
@@ -1001,7 +902,8 @@
       "team": "Tottenham",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Lista de convocados del Real Betis para el partido contra el Zamora CF - Real Betis Balompié",
@@ -1011,7 +913,8 @@
       "team": "Real Betis",
       "league": "LaLiga",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Alineaciones de Hull y Tottenham por la Premier League: formaciones confirmadas - Bolavip",
@@ -1021,7 +924,8 @@
       "team": "Tottenham",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Glasner revela por qué Igor Jesus se perdió el partido del Sunderland - Premier League",
@@ -1031,7 +935,8 @@
       "team": "Sunderland",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Hull City vs Tottenham en vivo: canales, streaming y horarios de la Premier League 2026/27 para México, Latinoamérica y USA - DAZN",
@@ -1041,7 +946,8 @@
       "team": "Tottenham",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Alineación probable del Betis ante el Zamora: Pellegrini, obligado a rotar entre el desgaste y las lesiones - El Correo de Andalucía",
@@ -1051,7 +957,8 @@
       "team": "Real Betis",
       "league": "LaLiga",
       "category": "alineacion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Sustituido por lesión: el Aston Villa teme la baja de Leon Goretzka - Goal.com",
@@ -1061,7 +968,8 @@
       "team": "Aston Villa",
       "league": "Premier",
       "category": "lesion",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Alineaciones de Middlesbrough contra Portsmouth: once probable, bajas y lesionados - 懂球帝",
@@ -1071,7 +979,8 @@
       "team": "Middlesbrough",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Muere Peter Butler, exjugador del West Ham, a los 60 años - Tu Futbolero",
@@ -1081,7 +990,8 @@
       "team": "Sheffield Utd",
       "league": "Championship",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Tottenham vs Coventry - marcador en vivo, alineaciones previstas y estadísticas H2H - FotMob",
@@ -1091,7 +1001,8 @@
       "team": "Tottenham",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     },
     {
       "title": "Coventry City - Aston Villa, en directo | Premier League - Mundo Deportivo",
@@ -1101,8 +1012,9 @@
       "team": "Aston Villa",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
+      "status": "unverified",
+      "stale": true
     }
   ],
-  "feedsFailed": 0
+  "feedsFailed": 24
 }

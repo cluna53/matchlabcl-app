@@ -1,8 +1,8 @@
 {
   "schema": 3,
-  "archive_updated_at": "2026-12-20T22:28:26.452994+00:00",
-  "total_records": 570,
-  "settled_records": 477,
+  "archive_updated_at": "2026-12-21T16:55:26.556085+00:00",
+  "total_records": 571,
+  "settled_records": 482,
   "skipped_market_evaluations": 0,
   "note": "Brier multiclase normalizado por número de opciones. Muestras pequeñas: no interpretar como calibración concluyente.",
   "by_model_league_market": [
@@ -334,37 +334,37 @@
       "model": "poisson-v10",
       "league": "Serie A",
       "market": "1X2",
-      "matches": 55,
-      "correct": 28,
-      "accuracy": 0.5091,
+      "matches": 60,
+      "correct": 31,
+      "accuracy": 0.5167,
       "brier": null,
       "brier_matches": 0,
-      "mean_confidence": 0.4653,
-      "observed_frequency": 0.5091
+      "mean_confidence": 0.4616,
+      "observed_frequency": 0.5167
     },
     {
       "model": "poisson-v10",
       "league": "Serie A",
       "market": "Ambos marcan",
-      "matches": 55,
-      "correct": 27,
-      "accuracy": 0.4909,
+      "matches": 60,
+      "correct": 30,
+      "accuracy": 0.5,
       "brier": null,
       "brier_matches": 0,
-      "mean_confidence": 0.6092,
-      "observed_frequency": 0.4909
+      "mean_confidence": 0.6068,
+      "observed_frequency": 0.5
     },
     {
       "model": "poisson-v10",
       "league": "Serie A",
       "market": "Más/Menos 2,5",
-      "matches": 55,
-      "correct": 29,
-      "accuracy": 0.5273,
+      "matches": 60,
+      "correct": 32,
+      "accuracy": 0.5333,
       "brier": null,
       "brier_matches": 0,
-      "mean_confidence": 0.6045,
-      "observed_frequency": 0.5273
+      "mean_confidence": 0.6001,
+      "observed_frequency": 0.5333
     }
   ]
 }
