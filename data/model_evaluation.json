@@ -1,8 +1,8 @@
 {
   "schema": 3,
-  "archive_updated_at": "2026-12-21T16:55:26.556085+00:00",
-  "total_records": 571,
-  "settled_records": 482,
+  "archive_updated_at": "2026-12-22T01:29:37.845011+00:00",
+  "total_records": 579,
+  "settled_records": 484,
   "skipped_market_evaluations": 0,
   "note": "Brier multiclase normalizado por número de opciones. Muestras pequeñas: no interpretar como calibración concluyente.",
   "by_model_league_market": [
@@ -262,73 +262,73 @@
       "model": "poisson-v10",
       "league": "LaLiga",
       "market": "1X2",
-      "matches": 62,
-      "correct": 34,
-      "accuracy": 0.5484,
+      "matches": 63,
+      "correct": 35,
+      "accuracy": 0.5556,
       "brier": null,
       "brier_matches": 0,
-      "mean_confidence": 0.4491,
-      "observed_frequency": 0.5484
+      "mean_confidence": 0.4483,
+      "observed_frequency": 0.5556
     },
     {
       "model": "poisson-v10",
       "league": "LaLiga",
       "market": "Ambos marcan",
-      "matches": 62,
-      "correct": 31,
-      "accuracy": 0.5,
+      "matches": 63,
+      "correct": 32,
+      "accuracy": 0.5079,
       "brier": null,
       "brier_matches": 0,
-      "mean_confidence": 0.5696,
-      "observed_frequency": 0.5
+      "mean_confidence": 0.5705,
+      "observed_frequency": 0.5079
     },
     {
       "model": "poisson-v10",
       "league": "LaLiga",
       "market": "Más/Menos 2,5",
-      "matches": 62,
-      "correct": 35,
-      "accuracy": 0.5645,
+      "matches": 63,
+      "correct": 36,
+      "accuracy": 0.5714,
       "brier": null,
       "brier_matches": 0,
-      "mean_confidence": 0.5672,
-      "observed_frequency": 0.5645
+      "mean_confidence": 0.5678,
+      "observed_frequency": 0.5714
     },
     {
       "model": "poisson-v10",
       "league": "Premier",
       "market": "1X2",
-      "matches": 69,
+      "matches": 70,
       "correct": 35,
-      "accuracy": 0.5072,
+      "accuracy": 0.5,
       "brier": null,
       "brier_matches": 0,
-      "mean_confidence": 0.4376,
-      "observed_frequency": 0.5072
+      "mean_confidence": 0.4374,
+      "observed_frequency": 0.5
     },
     {
       "model": "poisson-v10",
       "league": "Premier",
       "market": "Ambos marcan",
-      "matches": 69,
+      "matches": 70,
       "correct": 39,
-      "accuracy": 0.5652,
+      "accuracy": 0.5571,
       "brier": null,
       "brier_matches": 0,
-      "mean_confidence": 0.5466,
-      "observed_frequency": 0.5652
+      "mean_confidence": 0.5483,
+      "observed_frequency": 0.5571
     },
     {
       "model": "poisson-v10",
       "league": "Premier",
       "market": "Más/Menos 2,5",
-      "matches": 69,
+      "matches": 70,
       "correct": 39,
-      "accuracy": 0.5652,
+      "accuracy": 0.5571,
       "brier": null,
       "brier_matches": 0,
-      "mean_confidence": 0.5502,
-      "observed_frequency": 0.5652
+      "mean_confidence": 0.5518,
+      "observed_frequency": 0.5571
     },
     {
       "model": "poisson-v10",
