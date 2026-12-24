@@ -16739,7 +16739,97 @@
         "Ambos marcan · No": 0.410048739899045
       },
       "result": null
+    },
+    "558460": {
+      "id": 558460,
+      "league": "Serie A",
+      "utcDate": "2027-01-07T17:30:00Z",
+      "homeId": 471,
+      "awayId": 115,
+      "homeName": "Sassuolo",
+      "awayName": "Udinese",
+      "model": "poisson-v10",
+      "capturedAt": "2026-12-24T14:54:17.833Z",
+      "snapshot": {
+        "sha256": "41f0f01e34d8d7f1d84321dae663230cf696e7b1c09eda623e1fcae7f1f50ec0",
+        "updatedAt": "2026-12-24T14:51:59.927263+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.415632,
+        "Ambos marcan · Sí": 0.632037,
+        "Más de 2,5 goles": 0.615269
+      },
+      "distributions": {
+        "Victoria local": 0.4156324739676439,
+        "Empate": 0.23450849791027661,
+        "Victoria visitante": 0.34985902807844993,
+        "Más de 2,5 goles": 0.6152689324206857,
+        "Menos de 2,5 goles": 0.3847310675793143,
+        "Ambos marcan · Sí": 0.632037195412055,
+        "Ambos marcan · No": 0.36796280458794495
+      },
+      "result": null
+    },
+    "558463": {
+      "id": 558463,
+      "league": "Serie A",
+      "utcDate": "2027-01-07T19:45:00Z",
+      "homeId": 113,
+      "awayId": 104,
+      "homeName": "Napoli",
+      "awayName": "Cagliari",
+      "model": "poisson-v10",
+      "capturedAt": "2026-12-24T14:54:17.833Z",
+      "snapshot": {
+        "sha256": "41f0f01e34d8d7f1d84321dae663230cf696e7b1c09eda623e1fcae7f1f50ec0",
+        "updatedAt": "2026-12-24T14:51:59.927263+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.489322,
+        "Ambos marcan · Sí": 0.503308,
+        "Menos de 2,5 goles": 0.528771
+      },
+      "distributions": {
+        "Victoria local": 0.4893218273065316,
+        "Empate": 0.2563318630860218,
+        "Victoria visitante": 0.2543463095970487,
+        "Más de 2,5 goles": 0.47122920405012775,
+        "Menos de 2,5 goles": 0.5287707959498722,
+        "Ambos marcan · Sí": 0.5033084024442603,
+        "Ambos marcan · No": 0.49669159755573966
+      },
+      "result": null
+    },
+    "560734": {
+      "id": 560734,
+      "league": "Premier",
+      "utcDate": "2027-01-07T20:00:00Z",
+      "homeId": 66,
+      "awayId": 67,
+      "homeName": "Man United",
+      "awayName": "Newcastle",
+      "model": "poisson-v10",
+      "capturedAt": "2026-12-24T14:54:17.833Z",
+      "snapshot": {
+        "sha256": "41f0f01e34d8d7f1d84321dae663230cf696e7b1c09eda623e1fcae7f1f50ec0",
+        "updatedAt": "2026-12-24T14:51:59.927263+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.536083,
+        "Ambos marcan · Sí": 0.621221,
+        "Más de 2,5 goles": 0.630932
+      },
+      "distributions": {
+        "Victoria local": 0.24579900333652804,
+        "Empate": 0.21811806827052485,
+        "Victoria visitante": 0.5360829279915683,
+        "Más de 2,5 goles": 0.630932360753762,
+        "Menos de 2,5 goles": 0.369067639246238,
+        "Ambos marcan · Sí": 0.6212212289916018,
+        "Ambos marcan · No": 0.3787787710083982
+      },
+      "result": null
     }
   },
-  "updatedAt": "2026-12-23T14:57:18.956102+00:00"
+  "updatedAt": "2026-12-24T14:54:17.841004+00:00"
 }
