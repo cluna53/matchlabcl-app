@@ -16829,7 +16829,67 @@
         "Ambos marcan · No": 0.3787787710083982
       },
       "result": null
+    },
+    "558791": {
+      "id": 558791,
+      "league": "Eredivisie",
+      "utcDate": "2027-01-08T19:00:00Z",
+      "homeId": 666,
+      "awayId": 1920,
+      "homeName": "Twente",
+      "awayName": "Sittard",
+      "model": "poisson-v10",
+      "capturedAt": "2026-12-25T14:50:47.738Z",
+      "snapshot": {
+        "sha256": "17c9b8ad8f88a1e6e0b192b8b4965d89ae9dc877e28c7c4c2a436e9f636fbcb5",
+        "updatedAt": "2026-12-25T14:48:28.474594+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.4523,
+        "Ambos marcan · Sí": 0.609005,
+        "Más de 2,5 goles": 0.591316
+      },
+      "distributions": {
+        "Victoria local": 0.45230028157368574,
+        "Empate": 0.23666816072181276,
+        "Victoria visitante": 0.31103155765704116,
+        "Más de 2,5 goles": 0.591315638937493,
+        "Menos de 2,5 goles": 0.40868436106250705,
+        "Ambos marcan · Sí": 0.6090051657199025,
+        "Ambos marcan · No": 0.3909948342800975
+      },
+      "result": null
+    },
+    "564809": {
+      "id": 564809,
+      "league": "LaLiga",
+      "utcDate": "2027-01-08T20:00:00Z",
+      "homeId": 285,
+      "awayId": 82,
+      "homeName": "Elche",
+      "awayName": "Getafe",
+      "model": "poisson-v10",
+      "capturedAt": "2026-12-25T14:50:47.738Z",
+      "snapshot": {
+        "sha256": "17c9b8ad8f88a1e6e0b192b8b4965d89ae9dc877e28c7c4c2a436e9f636fbcb5",
+        "updatedAt": "2026-12-25T14:48:28.474594+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.42921,
+        "Ambos marcan · No": 0.54731,
+        "Menos de 2,5 goles": 0.605522
+      },
+      "distributions": {
+        "Victoria local": 0.42921007959420987,
+        "Empate": 0.28258920402326637,
+        "Victoria visitante": 0.2882007163818081,
+        "Más de 2,5 goles": 0.3944781014398819,
+        "Menos de 2,5 goles": 0.6055218985601181,
+        "Ambos marcan · Sí": 0.4526899007135936,
+        "Ambos marcan · No": 0.5473100992864064
+      },
+      "result": null
     }
   },
-  "updatedAt": "2026-12-24T14:54:17.841004+00:00"
+  "updatedAt": "2026-12-25T14:50:47.744256+00:00"
 }
