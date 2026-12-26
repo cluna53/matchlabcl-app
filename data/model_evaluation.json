@@ -1,7 +1,7 @@
 {
   "schema": 3,
-  "archive_updated_at": "2026-12-25T14:50:47.744256+00:00",
-  "total_records": 593,
+  "archive_updated_at": "2026-12-26T14:14:47.901912+00:00",
+  "total_records": 603,
   "settled_records": 484,
   "skipped_market_evaluations": 0,
   "note": "Brier multiclase normalizado por número de opciones. Muestras pequeñas: no interpretar como calibración concluyente.",
