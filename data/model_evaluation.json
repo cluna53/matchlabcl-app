@@ -1,8 +1,8 @@
 {
   "schema": 3,
-  "archive_updated_at": "2026-12-27T14:38:47.594145+00:00",
+  "archive_updated_at": "2026-12-27T22:55:46.494242+00:00",
   "total_records": 617,
-  "settled_records": 503,
+  "settled_records": 506,
   "skipped_market_evaluations": 0,
   "note": "Brier multiclase normalizado por número de opciones. Muestras pequeñas: no interpretar como calibración concluyente.",
   "by_model_league_market": [
@@ -298,37 +298,37 @@
       "model": "poisson-v10",
       "league": "Premier",
       "market": "1X2",
-      "matches": 77,
+      "matches": 80,
       "correct": 38,
-      "accuracy": 0.4935,
-      "brier": 0.221925249733733,
-      "brier_matches": 7,
-      "mean_confidence": 0.4351,
-      "observed_frequency": 0.4935
+      "accuracy": 0.475,
+      "brier": 0.22517538455806152,
+      "brier_matches": 10,
+      "mean_confidence": 0.4345,
+      "observed_frequency": 0.475
     },
     {
       "model": "poisson-v10",
       "league": "Premier",
       "market": "Ambos marcan",
-      "matches": 77,
-      "correct": 42,
-      "accuracy": 0.5455,
-      "brier": 0.25794237167923917,
-      "brier_matches": 7,
-      "mean_confidence": 0.5477,
-      "observed_frequency": 0.5455
+      "matches": 80,
+      "correct": 44,
+      "accuracy": 0.55,
+      "brier": 0.24506434566105875,
+      "brier_matches": 10,
+      "mean_confidence": 0.5501,
+      "observed_frequency": 0.55
     },
     {
       "model": "poisson-v10",
       "league": "Premier",
       "market": "Más/Menos 2,5",
-      "matches": 77,
-      "correct": 43,
-      "accuracy": 0.5584,
-      "brier": 0.2684579051862608,
-      "brier_matches": 7,
-      "mean_confidence": 0.5506,
-      "observed_frequency": 0.5584
+      "matches": 80,
+      "correct": 44,
+      "accuracy": 0.55,
+      "brier": 0.26344135548643466,
+      "brier_matches": 10,
+      "mean_confidence": 0.5521,
+      "observed_frequency": 0.55
     },
     {
       "model": "poisson-v10",
