@@ -17807,7 +17807,97 @@
         "Ambos marcan · No": 0.3946743522015347
       },
       "result": null
+    },
+    "558450": {
+      "id": 558450,
+      "league": "Serie A",
+      "utcDate": "2027-01-11T19:45:00Z",
+      "homeId": 115,
+      "awayId": 113,
+      "homeName": "Udinese",
+      "awayName": "Napoli",
+      "model": "poisson-v10",
+      "capturedAt": "2026-12-28T17:54:08.538Z",
+      "snapshot": {
+        "sha256": "d851bac6d60b4c87b2f0366de2227fa6d1bb2e57e52733532d9f57ebeefc9392",
+        "updatedAt": "2026-12-28T17:51:49.536410+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.451344,
+        "Ambos marcan · Sí": 0.582572,
+        "Más de 2,5 goles": 0.557907
+      },
+      "distributions": {
+        "Victoria local": 0.30538381662603753,
+        "Empate": 0.24327241724826074,
+        "Victoria visitante": 0.4513437661006877,
+        "Más de 2,5 goles": 0.557907307552598,
+        "Menos de 2,5 goles": 0.442092692447402,
+        "Ambos marcan · Sí": 0.5825717486554458,
+        "Ambos marcan · No": 0.4174282513445542
+      },
+      "result": null
+    },
+    "558456": {
+      "id": 558456,
+      "league": "Serie A",
+      "utcDate": "2027-01-11T17:30:00Z",
+      "homeId": 104,
+      "awayId": 471,
+      "homeName": "Cagliari",
+      "awayName": "Sassuolo",
+      "model": "poisson-v10",
+      "capturedAt": "2026-12-28T17:54:08.538Z",
+      "snapshot": {
+        "sha256": "d851bac6d60b4c87b2f0366de2227fa6d1bb2e57e52733532d9f57ebeefc9392",
+        "updatedAt": "2026-12-28T17:51:49.536410+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.379579,
+        "Ambos marcan · Sí": 0.502341,
+        "Menos de 2,5 goles": 0.551868
+      },
+      "distributions": {
+        "Victoria local": 0.3485421567305332,
+        "Empate": 0.27187901838888984,
+        "Victoria visitante": 0.3795788248796448,
+        "Más de 2,5 goles": 0.44813197617731204,
+        "Menos de 2,5 goles": 0.551868023822688,
+        "Ambos marcan · Sí": 0.5023408988512205,
+        "Ambos marcan · No": 0.49765910114877954
+      },
+      "result": null
+    },
+    "564815": {
+      "id": 564815,
+      "league": "LaLiga",
+      "utcDate": "2027-01-11T20:00:00Z",
+      "homeId": 559,
+      "awayId": 558,
+      "homeName": "Sevilla FC",
+      "awayName": "Celta",
+      "model": "poisson-v10",
+      "capturedAt": "2026-12-28T17:54:08.538Z",
+      "snapshot": {
+        "sha256": "d851bac6d60b4c87b2f0366de2227fa6d1bb2e57e52733532d9f57ebeefc9392",
+        "updatedAt": "2026-12-28T17:51:49.536410+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.586481,
+        "Ambos marcan · Sí": 0.550815,
+        "Más de 2,5 goles": 0.570761
+      },
+      "distributions": {
+        "Victoria local": 0.5864805970140522,
+        "Empate": 0.21761892839502447,
+        "Victoria visitante": 0.19590047427116403,
+        "Más de 2,5 goles": 0.5707606776369848,
+        "Menos de 2,5 goles": 0.4292393223630152,
+        "Ambos marcan · Sí": 0.5508145289752175,
+        "Ambos marcan · No": 0.44918547102478246
+      },
+      "result": null
     }
   },
-  "updatedAt": "2026-12-27T22:55:46.494242+00:00"
+  "updatedAt": "2026-12-28T17:54:08.544567+00:00"
 }
