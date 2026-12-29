@@ -1,8 +1,108 @@
 {
-  "updatedAt": "2026-12-28T17:54:08.691818+00:00",
+  "updatedAt": "2026-12-29T02:27:38.535656+00:00",
   "source": "Google News RSS headlines",
-  "calendarUpdatedAt": "2026-12-28T17:51:49.536410+00:00",
+  "calendarUpdatedAt": "2026-12-29T02:25:18.314611+00:00",
   "items": [
+    {
+      "title": "Trippier, tras el empate de Wolves con Swansea: \"Inaceptable\" - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPRUZRSnVrVnZFWE5lM0lWMjNoM1hLQU1lTnp3bXpZX0NYNndXOE1hQlJXSEY3SnBvbExQN21xd3hBZnhodXhneUlNTDFSODA?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-29T01:33:31+00:00",
+      "team": "Swansea",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Southampton-West Ham, martes: el West Ham llega con una baja - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTVZZRFRGRXZuRXhKUlJjaGYxZmFaYU8xcFBrUENWY2tGZzJhanBGV0htMmNmTnlyWExWN1RLSVlHc2RmUUVPaTVRY2J4TFNUX1YzakFYQjY2bHQ5M2xhUTNwb3lTSGRMR3B4X0FHa3NOQ1lOeW1RakRWZ0oxUnZMZlpENE1TRWRPc0pzYUJDT3hWTGpuWEU0c1JHVVFvWlVoa1ZiNDFn?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-28T22:40:06+00:00",
+      "team": "Charlton",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Birmingham-Cardiff el martes: el Birmingham, quinto, sin Leonard - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPR1p1NndBcG12MDdDc3NIcVRleFc0X3Y0VEszWDE4MU5zMXBQR0JNRWRGVWg4WlY5N3hxcDdnY2hkV1RUUUVKeHB3djcwWGNnV1ppenM3OVF4bWdiSkc1VjhGcTNxZmNZcTR5Rk1ubnd0NUdudVRVU3M1VHM2eWl0WEN6WGhDa2g2QlhWaG1Tc0MyUExrdk1yRkRKa3ZrR2E2VkFjX3Ixdjg?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-28T22:38:43+00:00",
+      "team": "Birmingham",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Swansea-QPR, martes en la Championship: el QPR llega con una baja - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR1puTWpmcGh1V3pfdmV4dDBpRFM2dXBRWWh1dlduVEtDaVNpSGxRbTZyenI1Uk9vWmtYR3lYLWlNT3I0aDB0TFR2WDRtNzZCUGhZSzZ1QW83R3VyMjc2UF8xcmRRTWFWZUt6REt4X1ZaRXhTcWVEc3VaNFNaeV9xWnVjLTZrenF4UVEwZ3Vta0Q1NUIxMldUN280VUNMMGZ2UWpHeDBUY1Q?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-28T22:25:12+00:00",
+      "team": "Swansea",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Middlesbrough-Bolton, martes: el líder, sin Lankshear ni Larrazabal - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQ28xMmNyaXZEVEl5blpKVWJ3WlNqVV9vcm1RTXpKc2gzcm9OUlR1cXQwdUlyek03OERIdTgyLVBpTk1oSDNzQXJDR20zRVFkazh5WFY1SG5nWDBsUG5IQ3lSRUJ0aEFvTGR0ZVhyTmU5a0RSMlNOS2dBeGY5MG5haGpDa2RjVi1ROF93RENOc0lrZ1A5UFQxUFV2TE8zbGdROVkyYmlRVXU?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-28T22:10:20+00:00",
+      "team": "Middlesbrough",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "West Brom-Preston, martes en Championship: el Preston, con una baja - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcGhZd20xOEpkNkJDaTVFcFVfVWtJNFl4cFVzb1BXS3h3N2l2YWs5Wms3NlFoMEp6TE9BSi12TVpzVElCSVRYTmlRbnZsNHJMdzBVaGYyeE5EVDdOVVgxRVM3SzNXb0FYNi1lS0JnUnRCM3RVdzJNcl9aazV4QWlSSTRQX2RrOUR4aVY0dTl3amZwOERnX2N3aHpad2JJakI0QWVTT19LYjc?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-28T22:09:30+00:00",
+      "team": "West Brom",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Derby-Sheffield Utd, martes en la Championship: el Derby sin Murkin - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb01KdmVyU3NVbFZLTWs3UHF3ei1mODl4Y1M1R3RvMWdRVGVPZkpLODFTa3pWM2g4LXRXQi1aV2lsTHM1MHhRYl9MVzhoUUdzU0xLV09EWkptc1h3dUN6QkNCcUdrTVBZOUR2UnZKcFYyeGdxLTYzLUNmNVU2ODRGbElhRGZGVGViRmlQemZSZHMzODRKY0tWcUYzVFk0czhPd0hLQm9OSWo?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-28T21:55:19+00:00",
+      "team": "Derby County",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Millwall-Portsmouth, martes en la Championship: ambos con una baja - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWDdSSlgwWVlBQ3M3SzNCY292ZVlKeHloMnZtMHVGT1hoeE5hSmprTzIyQ0lmZGhmeDFBUGtidmpHRmNYOUhtTUk5Y1RmdGZ6YTQ5b19OU3N6cExKRnZkWEhOZkJNOVhxVFNEZ2paQ3ZGRW9ZS2tKeU9tOFlSNUtrMzRHS255R1BNTFk1eUo4enF4OVZNTDRmMnBMczByNThTazN6d29iV08?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-28T21:53:50+00:00",
+      "team": "Millwall",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Wrexham-Blackburn, martes: el Blackburn llega con tres bajas - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZlVhZnZ2M1MySW9IWTZtTTcwQkE5QkVRUC02elk0YUFILWdLUDB5XzIxR01yVTYyYTI3c25YejhrN082Y0diN2k3b3ExZmE3UFRBSVlvcHhJT3NQQmJNS2ozUS00b203Mk9wM0x3RThTU3l6VnZWWkZyYlA5VUk5NERzS3pvSDI0RGMyZUladFZfZ2M0Q1lSTGxhUENnSUJoTnFfdmRn?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-28T20:09:06+00:00",
+      "team": "Wrexham",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "RBSA Drawing Prize 2027: un concurso de dibujo abierto a artistas internacionales - Culturamas",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORk5McVI1cnd0MHZxeTVibVl0UTQ4bE9GN2V6WmprNTFEVXFYN1RiOV9qdGhQSU9hdnNTejNDekl4UTRXLXhPMkZUcTQ3V3huaXIwWkRsR3hQdWtkcjF3aFZDWENqOTdKZUl5QkY3cXZENHhYUDhfMU5nM3hEQzUzSEFnX1RsVkdkRVlUdXFNSGt5UQ?oc=5",
+      "source": "Culturamas",
+      "published": "2026-12-28T15:58:16+00:00",
+      "team": "Birmingham",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
     {
       "title": "Tottenham vs Brighton: Pronósticos de Apuestas, Cuotas y Alineaciones 29/12/2026 - Oddschecker",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNU9FajhFLVdXWUxSdEhjSEJuS2VsemU5TVVqUUk2Ty00blhQb1FKSjYzeFdzbU5UYUwxUzRoNWpBUFBCRDBHTjZVaGppU09RemFnaWxONDA1MkJzUUQ2SlR6LWZ1aUIyZnEwSDlJNHFCR3J0TGhGNGFyeGJpNExxbUl0T09odF9XaVJ0dm03VWNFYl9nQW05cjFLd21WcGl6Q3ZWa2ZQVTlYbTluUVJ3cWZldw?oc=5",
@@ -14,12 +114,12 @@
       "status": "unverified"
     },
     {
-      "title": "RBSA Drawing Prize 2027: un concurso de dibujo abierto a artistas internacionales - Culturamas",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORk5McVI1cnd0MHZxeTVibVl0UTQ4bE9GN2V6WmprNTFEVXFYN1RiOV9qdGhQSU9hdnNTejNDekl4UTRXLXhPMkZUcTQ3V3huaXIwWkRsR3hQdWtkcjF3aFZDWENqOTdKZUl5QkY3cXZENHhYUDhfMU5nM3hEQzUzSEFnX1RsVkdkRVlUdXFNSGt5UQ?oc=5",
-      "source": "Culturamas",
-      "published": "2026-12-28T15:05:31+00:00",
-      "team": "Birmingham",
-      "league": "Championship",
+      "title": "Hull vs Leeds: Pronósticos de Apuestas, Cuotas y Alineaciones 29/12/2026 - Oddschecker",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU293eVVCdjVHR0pPTlY0bWdZN1VVSG4yazN6LTJOOFhrQ05PaWJCZzNYejZ3QzFnUnFOSWhWY3pvYUxpVC1XV0NwNEliTzBlcV95ZkhBM3BDNWtWX1lYSldiY3lFMzV1T1c4eG4xd1RjNzZwTDFLeGZRc0x1dW9SLVh4MzVnRGlPRzVCbHROZVNZeHJqZUFCUldYSkxCcE5heDRQWHVWZWg?oc=5",
+      "source": "Oddschecker",
+      "published": "2026-12-28T15:30:00+00:00",
+      "team": "Leeds United",
+      "league": "Premier",
       "category": "general",
       "status": "unverified"
     },
@@ -29,6 +129,16 @@
       "source": "TradingView",
       "published": "2026-12-28T11:00:00+00:00",
       "team": "Birmingham",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Burnley de Oliver Sonne cayó 1-2 ante Bolton y sigue en zona de descenso - Diario Ahora",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVjJKZkZIS2JQSE5TS3o1dk01WklnMWRHUGxPbzBGcGNsQjRJUWtNT0RRSVFGa21GYkhXbGFPTk5BSGZyZ3hVeFJGQ05HY3VFaW8xX0tiT3ZKN0huV1p3MERkeW54dE1oQm9nVW51RWw0V0VVZW5xekJPckd3RHRwTg?oc=5",
+      "source": "Diario Ahora",
+      "published": "2026-12-28T03:24:28+00:00",
+      "team": "Burnley",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
@@ -44,11 +154,11 @@
       "status": "unverified"
     },
     {
-      "title": "Partidos de West Brom – Horarios y Resultados en Vivo - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sNHZkVm9qYkpoX1daeTVNRkFJVmhLbFcyRktZQU1RZllUSWFkZ0hYbVNTdXB0amwwam9JbFNxanlDbGtmZHJyOGVnZl8wdGNCZFFRYXhhUnB0Q3ZaVzRIMkVhTDhuQQ?oc=5",
-      "source": "懂球帝",
-      "published": "2026-12-27T21:51:15+00:00",
-      "team": "West Brom",
+      "title": "Michail Antonio regresa tras 753 días y debuta con el Watford - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZVdkWWJtOGJqT0ZZNHBkcWRBUHd5a2NCNU5DUTlZbVJRRkJKYzUzb0ZOUFltLS1iYl9Bc19yWTlJSXpiMGljZTkwX2JTSzVOSEZoeEg5cm0wTE5malZ5VzFuY00wZHU3bnppT1JuMTNlNjl1QjdQbF9BY3NsQzlrQmhtcmdEazMwdUl4aUxaNUVMWGN2UEZ4UzRyOU5iVXMyVEV3bHh3ekRMMFN0UklDN0dFQXczdzNRVkRV?oc=5",
+      "source": "KarloBag.eu",
+      "published": "2026-12-27T22:40:52+00:00",
+      "team": "Watford",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
@@ -59,26 +169,6 @@
       "source": "懂球帝",
       "published": "2026-12-27T21:49:54+00:00",
       "team": "Charlton",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Próximo Partido de Watford: Watford vs Wolves Horario, Marcador en Vivo y Agenda · Clasificación #20 (21 Pts) - 懂球帝",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBlVDFQcVhXWnNJUXFIUXhlX1RBeFZoMjUwZnRibnRnYlV5Tjl0RHkzcDBfdkl4a0lrcjFaQnBYNkRpSDRGRXZBZkl5T0hIdFRoRi1lT1BRVjFydXRYekUwUkF3NFZtZw?oc=5",
-      "source": "懂球帝",
-      "published": "2026-12-27T21:22:46+00:00",
-      "team": "Watford",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Derby County vs Sheffield United: estadísticas y datos del partido - BetMines",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY1lrM3YwbkNUXzFFVkM2VW9nV18yMHhxSnFaYzZXMTBCWlNyQ0E3YUJPZEtMQUdPdlhlTFozZWY5MDR6cGZfRHFPX1VueFFTc0tJZmNNeFdhY1I0V3hOZUpvdkNsWjc5RTNxRjJjUmpLUVRYcnNBc1ZVWC1wcE1SQXNaVEZBYjZkTTdF?oc=5",
-      "source": "BetMines",
-      "published": "2026-12-27T20:48:22+00:00",
-      "team": "Derby County",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
@@ -128,7 +218,7 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNU9KY2M5Y2NvRFVmcEFtRFAyb0dWeURpeXBOOXhQMkYxbURzT3EyV3Z3aEZUN0VLZVhNbUtpQUc0ZlJlVGZHNlB3VzBkVHprNFEwd2hSc09OaFVYNmxnZXo1T2JmWlNNTVBOUUlhN1JLdlpKZ2oxSU9VZjdQcFhvMkQ3bTRjQ25sZDkyX0hwSE5oYi01ZFQ2Y05kNUtjMGlo?oc=5",
       "source": "PrensaFútbol",
       "published": "2026-12-27T19:45:31+00:00",
-      "team": "Stoke",
+      "team": "Bristol City",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
@@ -164,6 +254,36 @@
       "status": "unverified"
     },
     {
+      "title": "Middlesbrough vs Bolton Wanderers: Pronóstico y Apuestas — Championship 29 dic 2026 - PrensaFútbol",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQOFRmVW1VWVJTZjdGeEhGQi1XemVtNVkwZ1V1aDlFRGRXV28xU1JQOEhaWUU3MzNLZ0ZudkFhUy04ZEkwd3Q3VGVaUXNxQXRBd3Y5S1l1Sng0d3htdkFmQk1Fd3ZMTjc5THA5Qkd4dmg0NFZVUEg5ZnlqcUZ5dHpUM0Z5Y2JsMnI2NlNSdTNyV2NWallsN1p5ZTdTal9WcVZNaERv?oc=5",
+      "source": "PrensaFútbol",
+      "published": "2026-12-27T19:45:16+00:00",
+      "team": "Bolton",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Pronóstico Middlesbrough - Bolton - Championship - SportyTrader",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5SRWRzNXJGdVNaalZ5SS1VSlNjQldVYUlUSEdsR3NsS1MzMno5ZktzejlFNjNlQ0pkelJVcEU3UlhuNld1dFlfZ1JMdjgyQ0ZMZVMzbldKZnNpLUluUEJteUZPVjhKd05yVFYwdGcyWjRsYlNMMXQw?oc=5",
+      "source": "SportyTrader",
+      "published": "2026-12-27T19:45:00+00:00",
+      "team": "Bolton",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Wrexham vs Blackburn Rovers: estadísticas y datos del partido - BetMines",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM2pzeHpRcjdnVGlreVl3Rnh5VjJUUG5FeXdSaWNINkh5V3BwdG9zSWlua0FISVFCd3lYMUt3RmlvLTZqanFvaTF6cDhlSVIzT2hjQ0owQndKR18tdDdhZmR0T1ZfZ2dHV09pSFBaa1V2MGJ2aHFiRm00c3IzOUNkWENxcXk?oc=5",
+      "source": "BetMines",
+      "published": "2026-12-27T18:52:02+00:00",
+      "team": "Wrexham",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
       "title": "Wrexham vs Blackburn Rovers: Pronóstico y Apuestas — Championship 29 dic 2026 - PrensaFútbol",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLXZpOHFSTkJlQk9oVGZaUDVvX3hBbDMwbkFBUHdxNUUzeXpvanN6X3Rwa0U1N0oyNFlIZGNaVGF0dEE2MXRLZXFUeE9OS2RQNnZ6SWlBVm1sLVFoeUJ1aTM0VkpTcm5LelBpTDR1anE3RTU4clF2UGR6V1ZsdTRyWVpZZjV5d3RCRDF2V0FLaGJHNTlfRkpvakJVWktuTVk1Nmc?oc=5",
       "source": "PrensaFútbol",
@@ -190,16 +310,6 @@
       "published": "2026-12-27T05:09:39+00:00",
       "team": "Tottenham",
       "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Los Wolves dejan escapar la victoria ante Swansea en el tiempo agregado - Excélsior",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMWpKSnVHVlJEeG9PWHBVeDR0QnpoczZOaU5DSGtiV0hWOUZTOXoxbWkyV01kSnBYZExIcnRzM1BYX1laRGVBUVRRTU10ZEtrTFh6bjJkczAzTVJfQU95MDhDY3lTSGwyOGRsaG5pODRqS1BVQWc0S3Rma0Q0SkFHUjBsU0ZUc0JjUU5ydnhaUTRhZXY2YkHSAZsBQVVfeXFMT0NOUTN0RkVRZEUwLWlrcS1ZVUtTTy1KSkctSV81MXJ5V0p5ald4OGQ1enpocjJUZVZIcFdDMWhOV204Nm1XTDQ0VFZBSUo5Z1FWVXQxOFYtRjNuX1drR0FpUk0wY2IwOENYeGR6ekZVb0hyLXZvcS1OWGl1OWlHZnRqTVRFZE1nY01qdXJ4azFsM2JscFJfWE9RYUk?oc=5",
-      "source": "Excélsior",
-      "published": "2026-12-26T21:50:59+00:00",
-      "team": "Swansea",
-      "league": "Championship",
       "category": "general",
       "status": "unverified"
     },
@@ -234,21 +344,21 @@
       "status": "unverified"
     },
     {
+      "title": "Brighton & Hove Albion escala - ANSA Latina",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPN19URU5reG81ODhLYmM3bTdrRjQ5eEoxRzlBS2Z1Q0FMb0E0UklDTkxWdVFkLWJjUGlscVA5NGxpRkpZclBXYU8zcmM3dE9kMndoYWladDVITEdmRHdWZE9TS09GZXlyaDR2blVfUjdFU3YzWENkeEZVT1p0TTZCSjNfYUYtMlB3M3M1Wms1RXM5Sy1mZ05KUVhrWEdMT0t5QVk5RGRsLWFZa2ZCWFNNSG1oWWtJRy0yS1lWQnMzZUlVMlJNQTFPWWlaY09xZm9MX0dsQ9IB2gFBVV95cUxQbDdheEdwZV9EaldmdHU0M3B4WS1URlhBdmFJWjYtTEFycnJDR2Q5YmRsck1CUlgtRm1mT0ZvTXVSOXhYeDVwMHpKRTEwY1NrZkwyQUdDWk8wNTBjbjJNcUQ3RXJTQmtyOUoyZlZHZDl0cjIxdm9JS0Fqc1FBVlJEbnBWZDRzN2RXYTBRZTVTTUtRQjdYeG1GUmk2M3Y5UGhZQktsREFUZlhyb09ZZ24tNDVpazRrczItb1VFQUtuVFF4amUxMEgyelYtUGhPTzh6X2E0S09qUDZVUQ?oc=5",
+      "source": "ANSA Latina",
+      "published": "2026-12-26T18:48:00+00:00",
+      "team": "Brighton Hove",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
       "title": "Blackburn 0-2 Birmingham: roja a Todd Cantwell en el 90+1 - Tu Futbolero",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ3pCWUpDMnJadlByVEttMXNCaGpvTkZCVXVHcEJtcktBQkozOVQxQm5nclR3dWtYMks4MGM4X19LNWxIeTQwaUptLWtuRExzbkpIclBqSVB2VFdXV1hxR3JBT0FZWDBlYVdXTGRBTmFYd3R2S094YWp6QlZvTTM2a1FZZ0FTMlJIZlV0N0Z0UnU4QWtNVVhjU2VncUFVcHhnQzNj?oc=5",
       "source": "Tu Futbolero",
       "published": "2026-12-26T18:26:42+00:00",
       "team": "Blackburn",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Portsmouth: partidos, resultados y jugadores - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yeF9TOVc1clhDR0hVQTA2N0JlT1JERWpBQUc5TVdFekY1amRQeGgwcFJ5VmJreURKVVVTdWNzQlBZMC1LdmtUallQblFEbXFheVZuRi1wbTE?oc=5",
-      "source": "Tu Futbolero",
-      "published": "2026-12-26T18:25:58+00:00",
-      "team": "Portsmouth",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
@@ -334,21 +444,21 @@
       "status": "unverified"
     },
     {
-      "title": "Millwall: partidos, resultados y jugadores - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wWTRyYklFSi0xdkpEcjF5RVg1ZWwwN3pCdy00bEkzOUY5eUVXb2tiTkp0YzlVSkRaZFpISFJXcDJjQ0RmZ2tCSV9LTWp6d1FUczZSOWRR?oc=5",
-      "source": "Tu Futbolero",
-      "published": "2026-12-26T17:41:01+00:00",
-      "team": "Millwall",
-      "league": "Championship",
+      "title": "Live Blog: Hull City vs. Liverpool | Premier League Boxing Day - beIN SPORTS",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmZBbTNERFRNck40b0NJY21hQUVubHVHU3ltbTVkSVFUOVVTWi1jdEs4S1MtY3lPV1R6RnZPMVNaSWZEVFZ6aXdYQ0t3dkNXNWgwNUlkTFVJSU1mNmxVTFpJbUJQWjNqTG5MSDZKVzdSal9jUXhCMkVubE11RG1Jcm1wcTlNeXNBd2IwaG9WLVM0eEhwRUJmdU5tc3RIWnJvazUxZFoxTWV5aTJHUFBNQ1dpVWNJaVZGaUxETEEzektEZw?oc=5",
+      "source": "beIN SPORTS",
+      "published": "2026-12-26T17:22:55+00:00",
+      "team": "Hull City",
+      "league": "Premier",
       "category": "general",
       "status": "unverified"
     },
     {
-      "title": "Stoke City vs Wrexham: estadísticas y datos del partido - BetMines",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53MGNwSjRVRnZBdzZfMFRxWnhjQnpFVFpVN1ptNVpwMXRjMGZnbnlMTktlUFhiXzMzU0x2ZWtQWUtsQnNIMVZ5dUxOS0FjWm1UUjhzZ2tLQ0g3d1NuYWJIRUNxckNKOU40ZlV2Z3ktaVE5a1JjY0dCUHpXbWI?oc=5",
+      "title": "Wolverhampton Wanderers vs Swansea City: estadísticas y datos del partido - BetMines",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQc0c1dENRWUZTSXRQWndjVFozUzF4d3ZtcUVDTXozNkRpSGlXR1JjUXdIYm9VX1YyNS1TekNBWUZmUGw2a2c4akpmekY1WFhBbTN2RkdWUjZjMFA0d0NuLU55SVhvQmpHdHhOenZDYmFsRFdCSy1jN3RaTzdJOWxPQUg0ME02OENIeUYzSGFlZmdMQjhF?oc=5",
       "source": "BetMines",
-      "published": "2026-12-26T17:17:28+00:00",
-      "team": "Wrexham",
+      "published": "2026-12-26T17:17:29+00:00",
+      "team": "Swansea",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
@@ -379,16 +489,6 @@
       "source": "BeSoccer ES",
       "published": "2026-12-26T16:19:33+00:00",
       "team": "Blackburn",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Ben Brereton Díaz tumba al líder Middlesbrough con un cabezazo - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT0RHRFRJaGhWMXFpQ0h1STVpeDRUNHpCU3djU21heWg1V1hXaGRsU3JkdlNQUDNXT1FOUURIMVh2Rm5YLTMtUWFhT25XR1EteVlnUEI3Rm9XQW01SnJlQ1VOUzZILUE2VzlyaDQ4bkxNbnBsakpfYWNDdmlxSEJoa211SHRWUW95WDdpSzFyN0E5REZSOVdMZktsUHJOVXU2SU4yTkhhMy0?oc=5",
-      "source": "Tu Futbolero",
-      "published": "2026-12-26T16:13:13+00:00",
-      "team": "Sheffield Utd",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
@@ -430,16 +530,6 @@
       "published": "2026-12-26T13:40:00+00:00",
       "team": "Brighton Hove",
       "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Alineaciones de Wolverhampton vs Swansea City: Estadísticas, horarios y dónde ver - Xpectro",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ24xd2I3aFlQQ1V5bjFxdV9RVUh3N1Q5OC1WZGVLOTdHQjY5d0kyUHEwekptY1R6TUwwQ0ZJTnJ4NWJUeF9ISEczN0VZaDNta3IzZWhBYlFRX3kwaTZBQUJsYWczWG8yeWwzYVd5UUNNeFlhR1dIVG5hSXJSTTFUbXhTWEw1WU1kXzB6VWJkZmlzRUdoNllKcjZiMVlZYTU0QkN0dA?oc=5",
-      "source": "Xpectro",
-      "published": "2026-12-26T13:10:00+00:00",
-      "team": "Swansea",
-      "league": "Championship",
       "category": "general",
       "status": "unverified"
     },
@@ -554,16 +644,6 @@
       "status": "unverified"
     },
     {
-      "title": "Wolves-Swansea, sábado 26: los Wolves llegan sin R. Jiménez - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZmJKMUNzd0R6OUhINERpNXJ2eTlmWmRGUkxvUTh2bHRCOVFsQ3VZb0VZOGFxMWpCNjFRN2FyVHVCOXR6QXhwYTV5YjV3WFJTbHJaYkVqY1NBanpLYXFnc1hJbmRGVlBUTnFQSmJqcF8tVzJkUUFfTVY5eVIxR05PMjR4T0xibUtVMGJIWXFVYTdPZG4yeWNsVUh0dWVUakFqWTcw?oc=5",
-      "source": "Tu Futbolero",
-      "published": "2026-12-25T17:55:58+00:00",
-      "team": "Swansea",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
       "title": "Portsmouth-Watford, sábado: el Watford, 20.º, visita Fratton Park - Tu Futbolero",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT1R1cVZpWXJxM3RGLVZPSWRIUkJOMVJUOXhpcXFHb3NFVmtwWERKTDRDT2FRem4zLUlzRW9kUmlYTktrblExTHpNRXdoTjYzMThQdE94RjRKWEwySF9PYXB4UWJBa3l6RW82bXk3aVIyZ2RxRG10dnVDaGFmaE10QzNTUnA5YkFWcmtwWElUdHZfMXRKanJRN212WDhZcWxKQVlNUl9WYkU?oc=5",
       "source": "Tu Futbolero",
@@ -604,31 +684,11 @@
       "status": "unverified"
     },
     {
-      "title": "QPR-Bristol City, sábado: el Bristol City encadena cinco derrotas - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSFdMTDB6V3JXOFBwanM3WlBzbnVaX3MtbVlobEhnbTlaM0J1MTJKcWdGUHJ3bW9tWTRSQ21feHU5SlQ2U0VGYjNQd2xmU0RxUlYxeEx2dnU1dnJFV0had2RHNjJLclhVanJyc1ItN0RyUFRDVGJpZTBlQjdJT183U2U4YlQ5U0dGWWU2QzFYSWtSSzZoOU9WZTh1MXJSeEJTZGFzSVFhMnk?oc=5",
-      "source": "Tu Futbolero",
-      "published": "2026-12-25T17:10:14+00:00",
-      "team": "Wrexham",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
       "title": "Pedro Porro acaba con el ‘Boxing Day’ el mejor año de su vida - El Periódico Extremadura",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQzM1X1hhdzc0aDl2SVRaMi1zUEswclVOWFVCNDVreXNsYU5oNV9rYlR3U1pzOTQxdHNBb0xCOFM3dG4xMVZWTUI5d1otQXY1MmYyWk9nb3VFTlh6UTY2NGROQ2lTRnhZQnV2TlRoU0l1Y2xZQ0JsWm9pdDVEVnVrNGpnVWNWR1E4ZGFoZzNib2paQnYtbFJDYnBnY19TUzBmaGptatIBqgFBVV95cUxQa1NETXZOUmxNUkRJZlJEemp2MXVmZ2tFLVNPSWtkVHBUaE11OGhaTlg3dm4zRUFLMFJWMENkcHg3R1g2VmN1R3VLVWRBYzN4enEtQm1ldE9SRDZQV3Npal8xSVpVOVhxNnowXy00a1d0U05OOTRYTWRGdUdJT3R1M1pmaENHS0NJbTVMNjFXdFRVWU1zWDNvSmZ6VFRXOFdqMlV3aTB5bGs3dw?oc=5",
       "source": "El Periódico Extremadura",
       "published": "2026-12-25T16:30:35+00:00",
       "team": "Tottenham",
-      "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "El dificil reto de Iraola de suplir a Araujo - SPORT",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQa1hMQ2NYRlNlaXRPRW9SV3FXZWM1UUdZUTllVmxjOTFqVTNBR0JtaHpfLTYyMzVDbEhLaVNMRlcyUnRCLWxQZ1pRM2I2M0hBbEoyVHl3RThWMlJMbE9ERjhabHpTTHVzakdCeGRtVzBxaVFvMzhmTGpxdTQxYWUtRzR5RS1WMmVZQTNZZDEyUVRJLWZlUGfSAZYBQVVfeXFMT0NXbWpTT0FQdjZoM3VkNUdjOG5pckxxQi1TMFA5UUJpVVdPLXcyektkaEc5T0RJdTZlOGlUYjAwcVVGbUZ2WXE0a3JtY1ExMHVvOFhLSXIzSTI5cGgxUUR5UTdDYWNEWkVRN1owZFhDVEczTkt2QjBPQkRHV1FnOFBpYkV2ZTFiaWdwdTRLdFhLbkRlY3pB?oc=5",
-      "source": "SPORT",
-      "published": "2026-12-25T16:14:31+00:00",
-      "team": "Hull City",
       "league": "Premier",
       "category": "general",
       "status": "unverified"
@@ -680,16 +740,6 @@
       "published": "2026-12-25T09:41:37+00:00",
       "team": "Derby County",
       "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Previa y crónica de Liverpool vs Leeds United | 2026/2027 - Premier League",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE00TnRjRFJ0d2duX1ZKemZJU19ZUU56cXdlSFd6cTZVS1ZXSl9fT3U5RUNLLXZVamVoWXJTWDViQlp1aThFUW02YnNHbnVtNFZaWXhSYjNwR2pUNkFjMmtGN3JCZTNJQWFubFpDRHc0N0pnd3F2MXB5QUoxcw?oc=5",
-      "source": "Premier League",
-      "published": "2026-12-25T08:18:22+00:00",
-      "team": "Leeds United",
-      "league": "Premier",
       "category": "general",
       "status": "unverified"
     },
@@ -778,27 +828,17 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMnVhbXVuRFEyMHBvdVNTb2I5SkdINGdpVVdtU1Y2UFRvZ0tCR2ZlNHpKbTZMQ1VsZ1dodER2UFZiaERIMGgyN2F6QmR1OHZFSnZjRmpQMlVtSktCRktzdURzM1c3cGNJZW9XdG9Ya1d2aXJBaUM3VlFQNjh5MXdhTmR1UlFqZDA0SEJPX0NDVnVXcW9Id0ZRTG80SUtjVkM1ekxnNHJwMA?oc=5",
       "source": "PrensaFútbol",
       "published": "2026-12-24T15:03:50+00:00",
-      "team": "West Brom",
+      "team": "Lincoln City",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
     },
     {
-      "title": "Queens Park Rangers vs Bristol City: Pronóstico y Apuestas — Championship 26 dic 2026 - PrensaFútbol",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMTJnRzNBbDZZQlFzQXpUeE1DelhMTUJlUEFWSjd3SnpMRF95M2lrNmhQTTVVNEQtVmQ5LXl2cTBNTzdnaFFJT1pzbllHNUI2N21rSFVCZzhGN1JzRHFicDJEZDNha0JtZ1Y0WUpKSDA2LXZuaGgwSGp5TzdUZ0xGMVVFVURGNWJUMWdsa1QyaFdJQlhrS3hPWVp5M1B5MGpwMnJWbjBR?oc=5",
+      "title": "Stoke City vs Wrexham: Pronóstico y Apuestas — Championship 26 dic 2026 - PrensaFútbol",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOelNrQ0dnSXRJVkVBRXd5dVpYSlVtSXBMcFhJZ0xRSlpJVW5uejhhcTJFYTFISmVya2U1ZlVoOXhCV2I3T2QtTlhHUldVLVVXWEZWOG5GdG1rLXFYUjZPZXVmNnlETlZwdDZ4SHFsWnVIMnhxeWQ2dzhhY1pveTBGYWd2VTVLeWxVc1FCQW85R2dGbmI3MmlWTFJn?oc=5",
       "source": "PrensaFútbol",
-      "published": "2026-12-24T15:03:43+00:00",
-      "team": "Bristol City",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Blackburn Rovers vs Birmingham City: Pronóstico y Apuestas — Championship 26 dic 2026 - PrensaFútbol",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZmc4ZmNMRzRPcTFUejZXOGhjbHcwYUF5UWo1S1ZMOUZZQ2ZiaHJUaEVKZk1YbWs3am9Ia0tERTQtSXo4WW0yMWtBb0N1eHVkQlMyNm5LYkdLQy1YalptanJfWS00X2hrWDVkQVlVV3otUDRhbVpZR3JUa0xJRFZJdTlSakZNa0UyYXFoZlFwY1BrRFVTdmNxM3Y0U0kxTmdRSDh2dEp3?oc=5",
-      "source": "PrensaFútbol",
-      "published": "2026-12-24T15:03:09+00:00",
-      "team": "Blackburn",
+      "published": "2026-12-24T15:03:16+00:00",
+      "team": "Wrexham",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
@@ -854,16 +894,6 @@
       "status": "unverified"
     },
     {
-      "title": "Wrexham - Chelsea 2-4 - Flashscore.es",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX0pUTDVfQkpNMks4MGhIYjUxdG8wOW9hN1pLX1p1TlNVQVFLakptWnNMQzJpYXZnUlFHMTZZajJfX2dhQUdOUjNhT1BnZl92eV8zek9Sb3hxMVoyZ2g2aERIWDU5YUQ4aEM0ZGViYUZvaUlQcUNXUVpwT0cwTUx1Tg?oc=5",
-      "source": "Flashscore.es",
-      "published": "2026-12-24T03:41:35+00:00",
-      "team": "Wrexham",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
       "title": "Hull City 1-1 Liverpool: resultado y resumen | Premier League 2026/2027 - EL PAÍS",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWllscDBzRjZBbTJPdk5jR2h1S2ZaTXh5WFNXTklFZGJhUXp4TG1OeEU0UnYteFNoUy1ZNW43dllpZ2tQUFR2SnFFWE56N2g4UGNuNGZuSVFHbFpQQnlOZTZBRkZPenU4cjVvcVRiZ21IejN2U3VSU3o1WVp5OG1TMHpONXRMNExIZUFrZXZ5MEptWmFId1NLYjVuRUJEemtxUjg5ajRVOA?oc=5",
       "source": "EL PAÍS",
@@ -884,32 +914,22 @@
       "status": "unverified"
     },
     {
-      "title": "El jugador del Bolton, Richard Taylor, acusado de violación - SPORT",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeHoxbzJ3UVdlNkYtMzcwUmxJMkt4c3FGdFZyUi15RWtTb1NyT3VKdkhoUlhOOHlGeklHVnRtM3RiQklaRUxuNThQdUlpNk1seXVTVVp6RWRUcGVoSGItU1pLd3RRRHhqbmx2cV9iQVhMRTNXMktoRGxIb0JCWk1aYllqZ19uSE8yVFhNdVNqVlAzT3N3eG5YS0NLc1FKb0Z1a2Jj0gGjAUFVX3lxTE1FMHUxVndlZGhyaGdKRjlNT2NkV3prN29qbDRHZjd4X08xSjQzSXNmVTFEaV80aXNUdVBnaFdZcXFUX2pFRWt4M2U1bWM3UWxrV0FWVThqemlvNldWekFzYVdrWk51S1l6MnMxS0tFTTA1YXpjZ25UeEhURHo5UkM4OURPSWNxUUJOMnVsTmltN2pBN1FNWml2RGdiaU40ZUc1N3M?oc=5",
-      "source": "SPORT",
-      "published": "2026-12-23T20:18:53+00:00",
-      "team": "Bolton",
+      "title": "Russell Hoult, héroe de la salvación del West Brom, muere a los 54 - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUzdYTEI4QjdQRnMwekZmU1VRTnN1YjJKbXlCWjVsUEdnNkhoeUlwdlAzRzJZeE55c0lWVWlSQ3NYY2QxeWdmTFpLS0wyVmE0Zk94dVN1TVVFbmJGMzdvN0o1OTdveTJkVUl0SVBNajIzTHVvcjNLVTdrdW51Q1dQckFaMWw0Z3NaQmt6QXluaW1ONXdjUDdWRlVUbjB6dTZWLTZLUjVoSmY?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-23T21:25:03+00:00",
+      "team": "West Brom",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
     },
     {
-      "title": "Richard Taylor, defensa del Bolton, acusado de violación - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbVdvSDZCWHJ0VWp4TUZJTFQ5LWxhN0M0LWcxM1N5dFdJWUREQ3RCcUV3TXFIZFlvR2FBT1p1Z0lTdGRxY2lKb1FkV2kyQ1pSd2JpT0FIdTJRV2ZqaXNhRVFzNzhQbGNiOG5BdlNzdWpRVjVQQmc4VV9IeGczY2lJbGtIVGdpQUM2ZXJpSGVPY3I2VXVfeGlqR3Z5Ykc0bXpo?oc=5",
-      "source": "Tu Futbolero",
-      "published": "2026-12-23T13:39:52+00:00",
-      "team": "Bolton",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Cádiz CF tendrá vino oficial con Barbadillo y Gastropass - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcVI0YzRHNE92TjZDVFR0RVFNOEk1UGNoRVNmMnFPZUZJUi1aNFo2TF9jalRxZXpkM05XeHZLMHhmeG5Yc3pkWmxFRUQ2dE5rQjdLTFBOajJWU2p4OFhTOTl3VFVmQllSWEE0dkVyWEVXME1aX2RpVUprNnk3Nkc4VGJJcFFSM1JoMnVhejBDTWJRTE9DU0x1TEhwdzhWeWNQR1Zz?oc=5",
-      "source": "Tu Futbolero",
-      "published": "2026-12-23T09:59:53+00:00",
-      "team": "Stoke",
-      "league": "Championship",
+      "title": "Fecha 16 de la Premier League: el Equipo de la Semana según los Fans - Premier League",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb2duQ25mUGtiN1JUSndZWjdYWXp4STNKNHc3OVZuUERTdVppUmFnbVQxNWpldHo1RWhSVjJLeFMtazNqMENsSDd1YWU0X2ZyakJjT04xUng5eEttd2VjRFpjNC1GS0xKUXZWaFIwNjdMRkE3b0I5dkNPRTJHckNMTVN2ZG4yeENXUWhUd1JqR09GZ21VMDUtYWZzM1U2ZU5YVU9uTGstUnNyamJ6eVRQcGNJRQ?oc=5",
+      "source": "Premier League",
+      "published": "2026-12-23T21:21:40+00:00",
+      "team": "Leeds United",
+      "league": "Premier",
       "category": "general",
       "status": "unverified"
     },
@@ -919,26 +939,6 @@
       "source": "Mediotiempo",
       "published": "2026-12-23T08:00:00+00:00",
       "team": "Bolton",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Fulham FC - Brighton & Hove Albion | pronósticos + mejores cuotas | 26.12.2026 - Futbol24",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTVZyem5zQ2xVZXd1ZHMxa0p6UVotSjNiM213eFIySXFLeDdYXy1CNEdEZU9kUjdIZmdWQTZXTzVmNU92YnRXenBJOXBoSmV6X0JmX2s0c2cydjhxVFFINWlTLUYzSXNoV2VxWHJXLXJNdXAyRUt0RmsyZHJyQWdCbTJlbUg2RE9ZdlAtZFFma3VHbVJwbngtdURLcU81RWxSN2twMjM0Y1BkUzFQQmpfRA?oc=5",
-      "source": "Futbol24",
-      "published": "2026-12-23T01:27:36+00:00",
-      "team": "Brighton Hove",
-      "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "El Trofeu fibwi Ibiza de futbol base da el salto internacional con 53 equipos de cinco países - Fibwi Diario",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRmV0SEc2czh2T3hMOXFqX0t4MmpCbmdHTEM5WW14VXRwYzJCd1FJNktaTTRJd2tSTzQwMlZHdXFNZW1vdjNxWTA5ZDBOLTd6dkY4bzBhUWUzLXRkaTN3enFUVnJacW1WdGFXUkd1MkFPR0FBaWxETE42SkFkNzVuTE9WczlVaEZCOVBRWkhoeDVFR3RRcFU4aWYzZHJFZElUZXBTUFc4ZVlYWUhfcTRnRHNaMTRlQmI0UWNGbTgtMEhtTzhnanpzdUhfQ0g1ZERtRWlUQXF4UE4xaVhnMnRTVmFfWV9Ib2tlZ2czSU1IMHjSAfYBQVVfeXFMUEdYazdRcWZ3ZGhtUDhocklLdDZpRFQ1dUNaNVhmVml2T2dudFhXOVEwTW91bGNCdUdrTkJxS0lRVzJRcXliUE9LOVR1NFdyYnU2TURQUnBocTNXMTA2UnlaVEd1cjlRcjZua0NZS3htX3h5QWN3aTNSZ3FvVGV3WU1JUFYwYVZUTmV6Q3VVMUczNnZTUVVWcmhSWVVkclNGb2NMZHJZbUx2TjJrTlNCdXhuMkJBaUZrdGdRNkgzdDZmRUlwbmIyNlFXaDlQbFA2WDJPSlYzQmk2Vmx6M1d1cHhoaTduLWRiZG5TR1AxekZRWHNJQ3dn?oc=5",
-      "source": "Fibwi Diario",
-      "published": "2026-12-22T22:04:33+00:00",
-      "team": "Blackburn",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
@@ -954,51 +954,11 @@
       "status": "unverified"
     },
     {
-      "title": "Mariona Caldentey vuelve tras once semanas de baja con el Arsenal - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVEYyMTV6NlhSTWZPWDhvWG1MNkZlUTFES2tLYkZleVBHWTNUR2lIbWhrbHp3aXBKeERjMGItbGJNU0gyN0R1U2NWak5NU1pZRnRsTEZ0UzdhYTNGLW00UkpyOV9HbTNNeUNqSWRTZC1zOFlnX3U1TkFqR1o3WDcwdU1ZZFpnRFZyQ1JsNFBSR093RUU3RVZkb1VhdVJQRHBMdUtGcTc2akI?oc=5",
-      "source": "Tu Futbolero",
-      "published": "2026-12-22T11:40:56+00:00",
-      "team": "Charlton",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
       "title": "Mariona Caldentey regresa tras casi tres meses de baja y consolidada en Londres: \"En Inglaterra es todo muy frenético, muy arriba y abajo\" - Mundo Deportivo",
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdTdXRFFXOF92NFlHZzd6aDdCNFdaWWljNmdIQTE2YXVMTUJKVGF2R3VQeHBkWkk5ckh6THV5N0ZEVDFJeGxxWUVLNGU2cHJfdnlYOGdPcmpoYjNYRXRhbzUxeGRPa2lGSEZVRkpwVnlRbUY3UnhKZWYwTzBTb0hsbG9LODhoLW5LbnJOOHZvQTVRQkthZjJEZ2s2NlZDc0xPaUtrbTBZbm51eW9sVzloUXRTMzBqMGNGTlZxeHlYLWFLNkpITjlsa1dLR1M4UWhKZk1uVmZMVk8yYVZCbWEySU1YUlB1RE1WM1RyTTBuY3RkQdIB_wFBVV95cUxON2NidkxVWWdXb0d6YVRFcllucG1yRndGMXlpTE9aY2pnWm1zcWRReGZIbXRRbC1rR0s0LXlOeEFuTGVERXdZTEZUd0hmS084ZmJ6eGtBa2tTamJLNUZRYVRDMUYtOWtUVmwxdmVvYXpVZ2U4VkNNNlZyd0FvRmNYRENYU1NmZ3FNT011OGF4b0RZcHFYQlI5Umg1Z1ptUlR6NGdZaHpuT1pPYVowbEdSQkVjLXFBNHRhXzJfbVZUZ2pTVEpwYjRmVXhuSXhwUm1kbWJPWVRZMVgtUk5zcVhYQlJ4NVl0Z1ZKT0RpaWVFUUh1cGpaNXZlSnhjYlJzTHc?oc=5",
       "source": "Mundo Deportivo",
       "published": "2026-12-22T11:10:22+00:00",
       "team": "Charlton",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Aston Villa vs Leeds United - beIN SPORTS",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWmplS0s0alllRzVYWUdiOVlaVE5PbnhXaXdsWHlEREUxU3dCNmxTR21rOTZiRm4yNGpMYU01NHlNQ05naDdZWkRKaW1Wa3BuX25XVXNhSVJaMk1vdHlyWDR4NzZvbkhoVkFvdlM1Zjh3T184NUVKOTRGTHJXS3Z3MW5nS2QwUVQ2YTdubU90MnVEX2E2RzdyV1F0VQ?oc=5",
-      "source": "beIN SPORTS",
-      "published": "2026-12-22T05:14:56+00:00",
-      "team": "Leeds United",
-      "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "El Río Breogán pierde a su pívot: seis semanas de baja - Flashscore.es",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPcVJfckhkQ3hCVE5HVWhPZ1JGVnVVb01LaWxxaUpEQXFrc2dHSGN4Wkk4ejVVbC1wYloyMk9JZ0xjWnBCQXZiakZBLUZOeVA0c1E0OUFJSzF0WThXNk5UUWdMRjNJTjJ5ZFkxWnI2WnBYVDFBenRQZm1vTGlqcDM2SWtuV25DRUxtVkhINnFNS3I4N0xsTFpCc2lQVnlLd2hvd3ZTR0dEZklaU0lqYVdGTm44emtSQkNSY3RjQTZNSENIYlQ5VU5GdjlLdXhvNHpoNkgxNG5ZQ1Y?oc=5",
-      "source": "Flashscore.es",
-      "published": "2026-12-21T21:35:21+00:00",
-      "team": "Bolton",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "El Burnley recibe su segundo veto de la EFL a la inscripción de fichajes bajo la presidencia de Alan Pace por presentar las cuentas fuera de plazo, a días del mercado de enero - Goal.com",
-      "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNQU8wTzBKR3I1Mzk4Y2RydEhSempnb2w2bjZvSk5YX3pOSm5MUFRwM0lDc3FfLVJyZjFQZXBUQ01FSURhZHAzNVoxZ3BwdnB4M21Cbzg0UUNXWGpTS0FpRmlfQzJ3YXMwVzk5MnNqNzNVcFlfdHFRU0lYNlhFd2ZEZVhwb2cxX1pCQ1ZobVJ4cDdEb2JuMU8xdjJvei1wODAyTlB0bmFWQ3ptZ2ZDRkF4LUFqb0JFckg1UE1ydFluMVl3c1pKUnFlX1pjUVlicVhTSFRZaXI0YUFZTnB5elBhNzhpRlA4dGNQMkdpamxNVzZvbGpERWpxUmpuWDhuWjUtXzdLZnBCZ3N5aFJ3VUk5ZXFaZEt1NXF1Wk9ia0RhcGpDN05jYm1vbmJXd3VWUkVQY3VPRF9oMnZGbjN3Sm82dWJGTm5pSE1GYnJZ?oc=5",
-      "source": "Goal.com",
-      "published": "2026-12-21T20:31:21+00:00",
-      "team": "Burnley",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
