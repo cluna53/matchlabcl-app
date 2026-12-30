@@ -1,13 +1,133 @@
 {
-  "updatedAt": "2026-12-30T00:43:04.607614+00:00",
+  "updatedAt": "2026-12-30T15:16:29.178915+00:00",
   "source": "Google News RSS headlines",
-  "calendarUpdatedAt": "2026-12-30T00:40:44.374255+00:00",
+  "calendarUpdatedAt": "2026-12-30T15:14:09.791294+00:00",
   "items": [
     {
-      "title": "Millwall 4-2 Portsmouth: dobletes de Cooper y Arconte - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOemlJX1AtdnlBajFIU3FFM2tsMmFGS2hLd2ZUNXFMdU42ZjRwUW90MWthaE5lNno5Nkg1YWhzcExJN040VURxRkFXX2h2bUdWWmxzMDNFSzZHMnMyRElrbnF5WTVRbm9lRzhxdjMteVJSQkM3N1pab3o2RW1HYVNUOEFtald3d1I3LWhETU05cUhsdnFzSE5JLWxsYl91UQ?oc=5",
-      "source": "Tu Futbolero",
-      "published": "2026-12-29T22:24:00+00:00",
+      "title": "Alineaciones de Crystal Palace y Bournemouth por la Premier League: formaciones probables - Bolavip",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPSnVob2UyaG1QVnJhUHdIcDJNb2hXR3VlWWp4OWwtelZuQ3NwekpHWFhDVWZCbHhnZU8yeXpDU3duempGb1A1UUtweER0UWdlYlllT3dTQVE0QVNEeWs0Q2VfTG1TQm5ieGRhWjd3RG54Wks5eWdZZWtVTUY2NktkRUg1M2RIWXF5SkxMcmtaZEFQRWdtQXhIZXpSaDYxYXZfODNVREdQNk5ndjBLTlllQjAzS1F0LU5UcEd4SFh5RzTSAcYBQVVfeXFMTnJnOGd5cm52WGpEXzRBek9MaExDTjMwb3NzTkFGQm14bTZqczQzUUZRb3ZBSl9VdG1LTGZkM3BhWGxVZGUxTXprZ1RIRS1Pb1hLeGhRTVZaMjdQd1FacTJCQ2U0Q01abkU4ZnJzRWtvakNOYmNnQ0lfSTZsMTNhN2UwVEVRdVlQVElrR05vcUxWRGtmNUdNaGZvdHBLa2ZEd2dwdjg0WnQ2Snl2S3hnQlNxVmF3aWlmd3FDMkw1dnV3NllsZ3BR?oc=5",
+      "source": "Bolavip",
+      "published": "2026-12-30T14:42:53+00:00",
+      "team": "Bournemouth",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Raúl Jiménez tiene su lugar asegurado en Wolverhampton pese ausencia por lesión - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOXlMNFF5VzgwVTdyTTFpUGREdzFtdjczTEstWkVweUxJOVZSSV9UZm1HeFhmLThscGtiYXpFVzRfNjc4czRWVE40MTUyQVktSHNVVHhjd19mTVFvVXh6Z2ZBOHBSMkIxNzlmbEgybEVoUnU2VzM2VVF0Ymxiem9xclhRUDNlMFF0eEstUmgwemJRQjJrRkpBbHp4TXUtZzNTRElMUXlKTUQtOHhLREFtODZTamM3YmVKWDNBSjRZSk9Fcm04dC0zYnVsY9IB5gFBVV95cUxPdXkzdGU1ZGoweS1TZlk5eXZrSUVfODRiOXJ2aXRiTjZIajY0ZV9QRWo4RUczV2M1REJ3TzlkZGlNV05tVS0zdzczcTFtNVc0Mi1KcVpxMklXNU1KeUFwcXNZVEtETEZQRF95Ym5QeEpoRUVJNEgwWkdQVTZ5T0dlV3Q1QkEydlBMZGxzWHc4UW11Yjc2ZW5QdE1KNmJHZWJXVjFtYUtubUJ3RGxmVVZtZDBybFNNRE14bEpTYWRKZU0tdWUtLVNaQmZsSmpETy1Db3JMQkVNQzV1MkVVVzJYbGpDaTJxUQ?oc=5",
+      "source": "Infobae",
+      "published": "2026-12-30T13:55:00+00:00",
+      "team": "Wolverhampton",
+      "league": "Championship",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
+      "title": "Ipswich vs Chelsea en vivo: canales, streaming y horarios de la Premier League 2026/27 para México, Latinoamérica y USA - DAZN",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaU5TVE1qemNDZ2EzSHFpUWo4WlY5SDg0c3kxenZkMHhPLXpZU1QtUHl2OVhjSEpYNDYxREwtNlBDQmtWX1FfWUU0RlQydlZUWVVmXzVoNnVUeFpyT1k0VHRoWmlnb3RLZUVVVG93Q3NVTlFFa2RFanlJLUR2elV2bFAxU2U4MnpQOXEyT3EzZy1BOUNtOVpRQW1qMllkSkFPWGNjNmRmbTNNQXJmU1Q4aENPRGdCaVU3OWwxcDUyWkNpb3E3aGt4R29RUmM2UTRQ?oc=5",
+      "source": "DAZN",
+      "published": "2026-12-30T12:45:22+00:00",
+      "team": "Ipswich Town",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Aston Villa vs Liverpool en vivo: canales, streaming y horarios de la Premier League 2026/27 para México, Latinoamérica y USA - DAZN",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYVVFX01ScDJ0RThrNEF0ZmRKcVpLTDNOX0FDeTI4OWVQTEZGQk4zN0dxbEwzUmVlZUxQVHVSWVRtXzNiRlVrQUppX2EyTDdKc0pfZVcyeWNtM0FwQU9TcFdUd1lUVjVNXzNUWGhYNUN3R1ViTTM2ZkMyM0pONjZCWFlRVDdmUGxqZ3lBbGV4Zm9sUGN2T0tYa0NWTkltbGJmcFVIZk94XzBybHB0bUZKN1c1MmF5d3A3YU1EVmFDdldHRXZYZ3piM2huUktVSVF4dmNkQUZINU8?oc=5",
+      "source": "DAZN",
+      "published": "2026-12-30T12:24:55+00:00",
+      "team": "Birmingham",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Fulham vs Arsenal en vivo: canales, streaming y horarios de la Premier League 2026/27 para México, Latinoamérica y USA - DAZN",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQc0ZMTnNpMlU3b3JfTG5mWmpnQXZ6TnFCdUdSdk9wei1LUFNBbFZLMG51Tnc1T3oyd0RETHVSLXZZRW5SVDJMXy04QTFsLWdLRFEyNUE3ZHQ4YnNqa0pWaVdLNGQxdk9MZVo4MWxudHJ5RGY3dTB3Ykozbk1UNE1hUHBJLTVNX082VUZOUEZJVXRjcFFXOXhTR0FvT2ZDeDU0RnJMT0lLTXU1TjloQTAzMjJXWktKRGJRRTFfR0RaMk9rQmRsYk1fdlRVSDhpNE0?oc=5",
+      "source": "DAZN",
+      "published": "2026-12-30T12:19:38+00:00",
+      "team": "Fulham",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Manchester United vs Sunderland en vivo: canales, streaming y horarios de la Premier League 2026/27 para México, Latinoamérica y USA - DAZN",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOakNQZnN4ZHFWZHhCRXBnRzVZcFZOU25kTmI5RzEzb1RnclhBS09icFR0LXEwLWVfODVUN256Z2lEX2twcGsza2R0VFVKdUJoak83SzBFU1hxOTF0U2ItdUtIRjRKaWliSEVCSnJPZ3RoaUZUb1JIV2lOY0NYd0tEMTlvSWFuWFV2aEttVzRWbjlqUGg2YlRMUlZwTXlDWFpPZkN0cWxwd0gtcERuVXBnYWFaanpKdzg3eUk4bFhKb19Oc0ljb2EwTlRzTm92THd3Q2d6U2I0RDZmMEJUdU45bFF3?oc=5",
+      "source": "DAZN",
+      "published": "2026-12-30T11:17:30+00:00",
+      "team": "Sunderland",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Manchester United vs Sunderland Pronóstico y Apuestas Premier League | 30/12/26 - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSk5ROHVLSkhpVU12TkZhLTdXLTN3N0tScFphLU9oSHpJVW50WDc4bHpCd25Gd3JFTUx6YnlfVVUyN2RSYXBURnlfUGxiTWZBT3M4ZFZuNFIxYWNTWGl0V01pSkNQbGtXWWJMTmItM2k2MUI1eVVGVDRXUkFjMmptelpOVzZBQjJFY1BfR0V6VlM2VWhVNm9jRFlUUEFZN29uaHlQTUdtRVAtdEh3OWVxRHYxZkJhVmJ0V3JGZDlUQmFuVUZCN2h4Qg?oc=5",
+      "source": "Goal.com",
+      "published": "2026-12-30T09:35:15+00:00",
+      "team": "Man United",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Fulham-Arsenal: horario y dónde ver por TV y online el partido de la Premier League - Sport Aragón",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbnVoMDVVcHctdkVNTUhDQ1BKMWFwVlZPVHowbnhrZktMMTZ6VFdNV2VyTGYtVjg4bzFLU3FBRWozdFVScHV2T19ad3JtUmlEeHBOWUotWE52QW43SmxJWkxsN3RMN2FNcFBHU3BBRUwwNVRLaWxpejF6SXBfU2xscmVYZk0zSzZmTnAtUjRhOWxhbEZ0ckxKRzVFRGpVaGM4Z1FLY2hGQUdRNUM5ajdzRmd5b2lYUTg3MUhoeHFwUlg?oc=5",
+      "source": "Sport Aragón",
+      "published": "2026-12-30T09:30:48+00:00",
+      "team": "Fulham",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Wrexham vs Blackburn Rovers (0-1): Gol de Andri Guðjohnsen - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tU25kRFJyMjF0LWxCT0M3V09iQ1J1SUhfNEpiTE1ZMzRVcnp5dUpYZTFyNVhnelByQW1XMzV5UWUxUmk4dDNBSjVVRXBmdFBVd1NJ?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-30T05:21:52+00:00",
+      "team": "Blackburn",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Watford vs Wolves (0-0): Empate sin goles y expulsión de Adam Armstrong - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxa0kwcjI5emFtWlpLcjRkekd4eGk1Nk11dkl6WXp3WlFjZDBvSjd5UHFVNjVhZUt5NVZKMTJSQmxJNVNObjFTWlZlM0RUbUdKeVJJ?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-30T05:21:47+00:00",
+      "team": "Watford",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Taty Castellanos convirtió en la goleada de West Ham sobre Southampton por el Championship - www.actualidadparana.com.ar",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tU1FaWHEtakI4Y3ZvWThleU5LOFhVYmxzeUc5Y19Vd0lqb1d6THFIYWNrV1Z3UGE4azU2RzJNRDFBeU9tdERHQ3FtSjBPMWM3WkpKR1M4TGI5RDg?oc=5",
+      "source": "www.actualidadparana.com.ar",
+      "published": "2026-12-30T04:16:46+00:00",
+      "team": "Southampton",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Millwall 4-2 Portsmouth – Championship Resumen - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XTnJZWWMwdXltOElpZjR0d1VfSkVBSkljYkVBT3M3cHdjNU1KRWtkVlR0cmVFR013YlEtd1RQS0daUGtnX1JJUHpvdHJZN3hkVTZxUFMwcmFFUQ?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-30T03:15:28+00:00",
+      "team": "Millwall",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Southampton vs Millwall, vie 8 ene: horario y pronósticos - jadwallive.com",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBOMlBHNUw0R3RDTGZmV0dXY0hNTnJ1SWRHN21xRGg3SU96R0N1QnE0LXdsemR1eWhpeWEwVkRqTk9PUllMeG5mbVljbVNidDB1?oc=5",
+      "source": "jadwallive.com",
+      "published": "2026-12-30T02:15:12+00:00",
       "team": "Millwall",
       "league": "Championship",
       "category": "general",
@@ -20,16 +140,6 @@
       "published": "2026-12-29T21:55:00+00:00",
       "team": "Derby County",
       "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Fulham vs Arsenal Pronóstico y Apuestas Premier League | 30/12/26 - Goal.com",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY2tOZmMxMWlKNTczUDZ1MFY4Ml9Bal94aTJiQWRYWlgxYkZ5bWVkMHRvQVFwNmlFVjFVVGxhYmJCWmxKV29uSTE1MGc3N0RIVV9XOHZsSzVTcldRaDNDOE5ub0R3aTdqQlZ2ZVdUUmFocXI1Rld3dWY4cnVzRFlSaGJvU1pDMnpvRG9VWnQzTzY2LXJCTTY3LWUxbXhiRXhndFBxQmJZdS0tRzVrWE5GMUh1d1Y3Zw?oc=5",
-      "source": "Goal.com",
-      "published": "2026-12-29T21:48:44+00:00",
-      "team": "Fulham",
-      "league": "Premier",
       "category": "general",
       "status": "unverified"
     },
@@ -65,11 +175,21 @@
     },
     {
       "title": "Aston Villa - Liverpool: TV, horario, dónde y cómo ver la Premier League online - Diario AS",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTzF0UjBDaFJTaW15WUxoRm16WWV4d05GVnpqc2ZtWXdyM05RLUZUd3lFMlRQcm1wR004UFZfdmJDai1ON1h3a0dBaHBlclh2SGZucDhRaXNEQmlDbHpEbGE5T1FreUprTk8zbFpSM0I0SDk5cklBOVUxLU93WXRuckxFSXRCeW9YUXR0V0Zkd0htNjJjZDFIQV95M0RQMUd4R0RrRzJEM203QnVPWlpTYy1RMUkwYThNLVRVU053?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTzF0UjBDaFJTaW15WUxoRm16WWV4d05GVnpqc2ZtWXdyM05RLUZUd3lFMlRQcm1wR004UFZfdmJDai1ON1h3a0dBaHBlclh2SGZucDhRaXNEQmlDbHpEbGE5T1FreUprTk8zbFpSM0I0SDk5cklBOVUxLU93WXRuckxFSXRCeW9YUXR0V0Zkd0htNjJjZDFIQV95M0RQMUd4R0RrRzJEM203QnVPWlpTYy1RMUkwYThNLVRVU0530gHSAUFVX3lxTE1lV0RmM1ljcUEwYkVxV3RwYUYtSW5Sd1NnWEVCTU1laVVUMzE4OEpIajVQek9YcnRWRVhmSFNhQk1oSTNTRWYtN3loZUNIcGtjOEpYTHFUdDlRb3RhU1FNMjdkOUtTM2pNR3FwOXVkTkgteUxpd3dIZ1M3WkZKOVNEZWFmVXF2X09QbURnUW1hbmJObjFwQ3RxdDlfbk9tc2JVQ3A5Nk96T0FsaXFkNjNpWC1BQnVpWGR0b0JMZWd0SXBKSm5ZVVpKc2hwZFJVMzE1UQ?oc=5",
       "source": "Diario AS",
       "published": "2026-12-29T16:00:00+00:00",
       "team": "Aston Villa",
       "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Alineaciones de Watford vs Wolverhampton: Estadísticas, horarios y dónde ver - Ruptura360",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTVyNml6WFUtcXhTZ1JURDBwQUlTWGx1YktqRW9ackNiY2pKVEp6YTJYX2diWnZMeHFvVUhHWHVGdDlGcTNsZHYxM3BpaTFoTU9FTDVzYlhJNXA1RElWb09YcmU1M3hNUE5SenVhczRzcnVzbDExX1NyUXVqb1JqTlJUdllXME9ucXY4UEJiYndhakE5ajg4SlR3?oc=5",
+      "source": "Ruptura360",
+      "published": "2026-12-29T16:00:00+00:00",
+      "team": "Watford",
+      "league": "Championship",
       "category": "general",
       "status": "unverified"
     },
@@ -94,6 +214,16 @@
       "status": "unverified"
     },
     {
+      "title": "Aston Villa vs Liverpool: Pronósticos de Apuestas, Cuotas y Alineaciones 30/12/2026 - Oddschecker",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTzZJNmstOGpxbTRhUjNseDZBZGV4Q05KSU1XTE4zSFRoYkFRT0d4TE9GcDQtUmFPZDRvci1NbXlYa0hfWUQ1QTB0RVhFaHZRLW0tc0NVMlRqS3BGNklsNVctZHFTeUdtME1yV1VPY0F5TUF0ei1lbDJmRzluNTY5QjlCalpCX3NhM00wRW1qUTU0X2RvcmlLcDVyQ0lOQVFQaU0tbV9CcXExVTFQLXhFWUptNWdnbDg?oc=5",
+      "source": "Oddschecker",
+      "published": "2026-12-29T15:32:00+00:00",
+      "team": "Aston Villa",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
       "title": "Fulham vs Arsenal: Pronósticos de Apuestas, Cuotas y Alineaciones 30/12/2026 - Oddschecker",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX2ZNejlOZEdZUmh1QS1VcjY5d2t2V2lRZGZRZGxSSEpnTklXeFB3ZGxNSTA1eVMzRTBadU5LNmtNdW9qMGFsWmsxS3B3em5CMUdJaVM3c3h3TS1zM1o5UFY0RTNvRWJBMG5uWmEwT1c1YUhvZExuUF9fRGN3OEkyOFF1M0VyQS1DM084dEJXS0xKVUc1UWtBS1F4a2lwT0VzYTktVkVJS0dWeTRnb0E?oc=5",
       "source": "Oddschecker",
@@ -111,16 +241,6 @@
       "team": "Sunderland",
       "league": "Premier",
       "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Lo apodaron el “nuevo Messi”, estuvo cerca de abandonar el fútbol por una lesión y ahora volvió a entrenarse tras cuatro años - TN",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOOXQzSEJacDVUMXFkZFp1bzBBT3lGQnRUaE1zTHJ2MWlTSnBKMF9UQnA3SGltODdJYUdrTGdhdjBBUUZORDJPbmo5b1dxRVRFVUZEb0xKUUFFcXRPUnhKRGVfamZpcUI4VXVDQXV1WjBVMGVsYnBmMHNsSnVWRE52bmJQeDlRTjlFbUNJNjRwSk95RndLWnJPc0NyajhZODVCeGlidlZyZ1QxMmRxQk81VUkxRGJKb1E2TUpMNWhzOElZSGtPVDhqdmRKZWh5RDVkQVluR0lPSUd3MmF0NnI2ZmctSjZSOENOdTBmUmlaYm02dnp0VXRmMnJ4Z1TSAZACQVVfeXFMUE1VNEFqUF9XY2otU2JudUFqOWRNSGNDWnh6YmR1Yi1tc2E3UE9XbEpvVUpkU2p6MTgxN0FRQmFWTV9jQk1OMlI2NE4wOVV6dXAxVmhqR1RlZEk3UmxKM1JLaFU1WXR2b192STh4Mk92NkNrSHV1eXRRSVY5SjhPZnhrTGxmSlNXYzlvazVKVU02dUxabzJfSVFXUXhBVGxYNVNrejJnVVhKVXBlUDBaMGZfUGQyM19DaHF4VmZCajlfZDNZYkM2alhHdkoxMjBqUkNyLWdGMXhNbjJTN1FwZUl2dDRhOVhQMkJsek03YjNEakhNRmJDbG5oRm9kTHZITjR4UFFpYzMyOWhjdWk0LTI?oc=5",
-      "source": "TN",
-      "published": "2026-12-29T15:15:56+00:00",
-      "team": "Watford",
-      "league": "Championship",
-      "category": "lesion",
       "status": "unverified"
     },
     {
@@ -304,6 +424,16 @@
       "status": "unverified"
     },
     {
+      "title": "Romano: Raúl Asencio fue ofrecido a Man United, Inter y Milan, pero se queda en el Real Madrid por lesión - 懂球帝",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB3U1pkTDdTeTNsSXhJdVZ1UjE0MnQ4RDNibFZkUGgxVElOYXFGa1FBSHRTV3VrYS10VlE3UEY0NVkxVkVuTGh4V1YxYmxKQ0EtRmNxOW55Zw?oc=5",
+      "source": "懂球帝",
+      "published": "2026-12-28T06:03:00+00:00",
+      "team": "Man United",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
       "title": "Millwall vs Portsmouth: estadísticas y datos del partido - BetMines",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4ydlFSbEtQS3k1dFhUY1JqYnNoSVdYZWJEdlVKMHpRd1UwRzF1aVZXcXZnd21vdkNnanBOeHdHSkRta1Vxb3lxdEpLT0ZsZVU4eEI4LTAwSm5EQ0dZWFM5bkhHVlhCbmY3Q290cmtEaWd0czZtbXNOWUdScjVOUQ?oc=5",
       "source": "BetMines",
@@ -324,21 +454,11 @@
       "status": "unverified"
     },
     {
-      "title": "Michail Antonio regresa tras 753 días y debuta con el Watford - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZVdkWWJtOGJqT0ZZNHBkcWRBUHd5a2NCNU5DUTlZbVJRRkJKYzUzb0ZOUFltLS1iYl9Bc19yWTlJSXpiMGljZTkwX2JTSzVOSEZoeEg5cm0wTE5malZ5VzFuY00wZHU3bnppT1JuMTNlNjl1QjdQbF9BY3NsQzlrQmhtcmdEazMwdUl4aUxaNUVMWGN2UEZ4UzRyOU5iVXMyVEV3bHh3ekRMMFN0UklDN0dFQXczdzNRVkRV?oc=5",
-      "source": "KarloBag.eu",
-      "published": "2026-12-27T22:40:52+00:00",
-      "team": "Watford",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Barcelona vs Aston Villa - marcador en vivo, alineaciones previstas y estadísticas H2H - FotMob",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUdXd0MVBiYzZCc21BVGlyTV9xZGlneVk5WGlKZlBPTklWbjZEM2hXeW0zaFR2UWxzckRpMkFjX3FIMDNyNW15VWtYQm1xQlFFMzFZNGpFc3pCNXltaWc3aTN4QkU5bDM4bHVaNkVrY0JpZVk?oc=5",
-      "source": "FotMob",
-      "published": "2026-12-27T20:17:05+00:00",
-      "team": "Aston Villa",
+      "title": "Man United sale del fondo de la Premier tras vencer al Forest y Arsenal empata con Palace - The Morning Call",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZlBuem1EMzRkcjVwek81bVByWWg0V3R3N2JNMzFMempOaXNGYVJpZWtHNkRjZ25XU2NyNkE5VUlrZW1RTzVXOFA0dWhiMmxWanNOd0FDUndYSnFpMWFrZHpLRjF0MFhlTml3YXFRTXBCRnJwMGVnMDZBSld2N19XY1ZmaFRMdzVaRXd1Y0JUZEN0U1QzdXRJWkgtRjdRUC1IWDJXOVlXYmhHelpZcjEtWVhVZm1xVGNKRGZEUnlvZ2M?oc=5",
+      "source": "The Morning Call",
+      "published": "2026-12-27T22:40:29+00:00",
+      "team": "Man United",
       "league": "Premier",
       "category": "general",
       "status": "unverified"
@@ -360,6 +480,16 @@
       "published": "2026-12-27T20:00:15+00:00",
       "team": "Cardiff",
       "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Resumen: Coventry City 1-3 Chelsea - Premier League",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcWdfNjFyOGxqekxoVnVFUENfTWp5Sk4ycmQtNERlQ25IZm1Cd2VQMWJjX080Ni1MTllFWTlhcGhuMnFmRmJFTjcyeFpPaVlnZ2hzN0FwYnFJRVBCbnN3bFVtc0FVdWx0UFhRYzFQTkt5c3RvVW5hak9Ba3pOdFA3b3ozOXJfZw?oc=5",
+      "source": "Premier League",
+      "published": "2026-12-27T19:52:37+00:00",
+      "team": "Coventry City",
+      "league": "Premier",
       "category": "general",
       "status": "unverified"
     },
@@ -404,6 +534,16 @@
       "status": "unverified"
     },
     {
+      "title": "El Manchester United de Mauricio Pochettino le ganó 2-0 al Nottingham Forest y salió de la zona de descenso en la Premier League - Infobae",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQlA4R0pBTzVTR1RwYktLdzNhNjE2Z0VDQS00WDZSNUlFQURXNU1pdFM5SHZaN2NseDZYRU4zY0dVRW52Q201MXNpR3FJWHVmeFQ2WnowcFVvNW9HWGg2dklkRjMtdEMydDBFdk5majNpdkhLdE4yR0cwU255TkoyRk41d3p6eFN0RGhDRGZSQXdjVHZFdHpra3NKXzNvM1VvNWQ4TWdIV3UxcUMyZV9lcVF5YzlNeFRJekpJMVM2R0xGOU9CclRSTDZuYkRQdVk1dUhScDFqYXhLZXZILUlQRDVoU2RIRW1QR1JJdkljb2MxbUpiTGtKRWdkR3N5S2dTanFn0gGeAkFVX3lxTE5Wd1Rwb0NRMlFfQmtYcnlSWEpCSnVIcUsxdTBrVFZGNFVxOVl6YnJJMFhLcDhmbnBmOGtXbmFVWWV1VUkwbHBVeGVjbkpNc3dEZkEyNjBXNTlXX2dERHE0SEhhWmdzM05rSHEzcE9yRlhmYTh3Q1ZfaDlKb2JnME52azZHMUNIWlYxVndnUGhsSzhGUjN0cXp1SWdqS0x0TFlBT3JqUk5KU3ZzT0RBT3ZORFAwd3R3ZURud0tKYnU1ZklmbmdnV2Y3ZlZOV2lRRnViOU9GUzhTYV9lMW5YQURZY1REM1AxVnBrLVhKVlBvMjNheUszSmtPQ0NRa0NEXzlXdnM5dzd0Mmlod014UEhJa2xvNXhSYy1uVjI4SGc?oc=5",
+      "source": "Infobae",
+      "published": "2026-12-27T19:24:00+00:00",
+      "team": "Nottingham",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
       "title": "Crystal Palace - Arsenal Convocatoria & Alineación: Premier League Fútbol - Eurosport",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQWNGcUxDNmRlLW9sUDFMcy1vakJkcFVabHh2bjNfWmoyekZJX3BkQmRuUVdUSlhwcndQdE51MFhqelY5UEM3Ymh2THJpN2ZXUmpSSEtBanR1R0pYVGxDSzQyNGtiZFlpUUNDOFFEb1FCbnBGcVo5TWRMcjZ3cEhZbjRTM1MxMnNZVXhidTFHaC12dlQ0V0pIRUZBSk9pVjIyVVVSd2Z3cmVJQXN3U1E?oc=5",
       "source": "Eurosport",
@@ -424,6 +564,26 @@
       "status": "unverified"
     },
     {
+      "title": "Wrexham vs Blackburn Rovers: Pronóstico y Apuestas — Championship 29 dic 2026 - PrensaFútbol",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPLXZpOHFSTkJlQk9oVGZaUDVvX3hBbDMwbkFBUHdxNUUzeXpvanN6X3Rwa0U1N0oyNFlIZGNaVGF0dEE2MXRLZXFUeE9OS2RQNnZ6SWlBVm1sLVFoeUJ1aTM0VkpTcm5LelBpTDR1anE3RTU4clF2UGR6V1ZsdTRyWVpZZjV5d3RCRDF2V0FLaGJHNTlfRkpvakJVWktuTVk1Nmc?oc=5",
+      "source": "PrensaFútbol",
+      "published": "2026-12-27T18:00:15+00:00",
+      "team": "Blackburn",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Joao Pedro pasa de la alegría del triplete al dolor por lesión en triunfo del Chelsea en Coventry - Audacy",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTmxpemx4dHYwREMyTWN0emRvRHpwMzQzOHdrUzdzNWU2MUJ3LWtJVDRheThRM0J1OVF5eERFTDdYUEsyX2xQbmVzM0dxZlRkUElnRTdyR1VMZjhNZHZiLUFGYXRNbzluYkdCUmw1bW1tRV9SY0d2aHpoY282YV9tS19jM1d4VEtBcU1zVmRnRzBpZW04cVIwT0d0TEQzY0NMX0RqQ1IxdzJZbDM3NENYS1FFSUdhSHoxbC13STVHX2g?oc=5",
+      "source": "Audacy",
+      "published": "2026-12-27T16:50:00+00:00",
+      "team": "Man United",
+      "league": "Premier",
+      "category": "lesion",
+      "status": "unverified"
+    },
+    {
       "title": "Manchester United - Nottingham Convocatoria & Alineación: Premier League Fútbol - Eurosport",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdkstZURkVWpSWEE4OWZ4M2Z6NjVPME81bWRzWl85cEZLSGxKNkk4cW93WjN1V2JGZkRRUkVLUTJEWmFFaGo2QnNyWDVYVWxrVWROV1FsZ3BkS0x5eVhiZTYxeDFqM01TTlR5UlpMZ1F6VVZfd3lOLW1jcHk3MWxpbWlKSk9RWFltckh2RTN1em5mWmY3NGNJN0pDTm0xWjVNVXcxVDdLMTB4UkpYSk5oTTAtWTlIZw?oc=5",
       "source": "Eurosport",
@@ -438,7 +598,7 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaGRHUzVlak9wd1pFdFMyNHQ4X0J0X3JqRnFNdVl6cHFXekswQ1ZiQVY5a05Cak45R0lVajVETlZEUFBiZ19oal9EVVJqS2RXRWZ4cWxUOFhWR0NZbnlWQTB6RUNvVGlsa3pxUDN4SGREVGlGX3RhSHd5Nk43dnNCZzh6ZDU3Zw?oc=5",
       "source": "FotMob",
       "published": "2026-12-27T16:30:00+00:00",
-      "team": "Nottingham",
+      "team": "Man United",
       "league": "Premier",
       "category": "general",
       "status": "unverified"
@@ -484,31 +644,11 @@
       "status": "unverified"
     },
     {
-      "title": "Alineaciones de Crystal Palace y Arsenal por la Premier League: formaciones confirmadas - Bolavip",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb0lxZi0zeXJnMUZxTHNSTVZ1OHJLbE1DTTRTUnhOT2tMUjE4OF9aN0tZcWdreFBqUXJ4a00tWnVwU0JWMWFGc0t4Y29zZTlZVk85bFA3bFVjcGlEYkN6b2hNZlhSajFsd2I4ZXBwbEJoMWR4QTgzRmtrWnNnWlZWVmdRdWpmdklMUy0xVzJGSko5UzI1SVNQWjEzcE1EY2I1WHVnNDJKN3J4MTFfejVZZHZiYlJoWm8wM3pJ0gHAAUFVX3lxTFBZc1pIM1l1emlKbFRUQkxOR2RMaGUySDBCTjFnU3RZNlR3dWQ0ZDJDRDNHTGJOX2xuLTk1SGVCbnBHUUE4WXItTmFVLWU3MnEwZkxRY3pfNFhxZUIybDFqM2NjVWsyZHlRU003Ui1kVGpBTmJmWi0yR2R5cXd3dkZ6bnBLLXlQUkJtRnFiNlNCQWtyb1ZQNDRBVFhrYUpnclBzZVQ3X1E0alQtRUhvZERYRVFFRkNMTVNabmRKREFERQ?oc=5",
-      "source": "Bolavip",
-      "published": "2026-12-27T14:00:49+00:00",
-      "team": "Crystal Palace",
-      "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
       "title": "Coventry City vs Brentford FC | Pronóstico y cuotas 30.12.2026 - Transfermarkt",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMXRCWHpfY0ZXMDFsWHF1NlJOMEp5MkNCXzdLN3RiM0tWUU5ZQm1mY3pBaVNvc25xWmx3WkhZbkxFRW1CWWs3dVhHclo2VV8yZVVZSXlNZWV2SHBLT1pNQjd2RG5kMlU4dWxwRWR0LUlCZ19IVFoxWERmZS1BZVlKRTRzV2NpS3VsaWZFQ2dkdk4taXk2YVkxQVV5V2tyYU5zYV82V056bzlDbW9Lc2Y2LWFoS2tlTG9qanU2OS1GNA?oc=5",
       "source": "Transfermarkt",
       "published": "2026-12-27T13:53:46+00:00",
       "team": "Brentford",
-      "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Fulham FC vs Arsenal FC | Pronóstico y cuotas 30.12.2026 - Transfermarkt",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVXplT05yUUkzcmxzUWpuWjVRVnR2dzJKeFAyY2xpMkJ2OVUteTFGUVNSOEl1VWF0WHJrYTRwaUlXZEpYSTVzZExVVVd5dnp1UXQwTWo5clpkNWtPNzBBVFJFTFZxZVMzWE9kODNaSjlhVElWRjJSN0QzOGdsSUFmbzRfeHVSZ1JfMXFBRXROTFpRM0U0bjN3cF9seTJaU1lldVNaaTR0YTZpR3M5YlZwN2Q4WlZwYkE?oc=5",
-      "source": "Transfermarkt",
-      "published": "2026-12-27T12:29:52+00:00",
-      "team": "Fulham",
       "league": "Premier",
       "category": "general",
       "status": "unverified"
@@ -529,6 +669,26 @@
       "source": "DAZN",
       "published": "2026-12-27T11:57:25+00:00",
       "team": "Arsenal",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Crystal Palace v Arsenal: noticias de los equipos, últimos partidos y toda la previa - Premier League",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWlZYN0pGZk1NWE5oTV93Z3JHYjM1aF9uSjlOOVNCV21aVlUwWDBEa0xud0x6Y1JuaDJ2NHpoekthdTVYZXBrLWRKbnByU3BjZFRkamdWZEtTakl6RFI0ZTJIaXY3MUR5NHdpNlFFZzhyYVY3MWUzVXlNcV9EU1NQa2NEaFRUU0F0N3d2MGFlekRSNnd1RGFWTzRyT0JYdkNfYXp0UnVGSkQ?oc=5",
+      "source": "Premier League",
+      "published": "2026-12-27T11:53:58+00:00",
+      "team": "Arsenal",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Alineaciones de Manchester United y Nottingham Forest por la Premier League: formaciones probables - Bolavip México",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSXY5WURGTXpZcTN1ZndDYjlDVUVHdGY4NlhQdjViTFNJZzVYLXdLTFZOa2RRQTRSZWZ1Rm5IYkpEbHdXOTA0dUlSTmw4V0JNRE9GVXh0ZWRoZE1QNEZUSUdXRjBGY3ZoRVpvVkVsaHJuSnVNam5Ta256REI5VEJBN2JCekR1M1VwUDk2eTlVbUI4bHlnRnBWSFVQVVpkdHVjOHhacUp2ZnZtT3F5UllGa1pmQ1hIVm5MdlI0TWlrREtGRWx2Y0lsajVKM3hvRkd5U044c1BHNELSAd4BQVVfeXFMTWphaWx4dVQ2cGhtTHd4SFJVWElJajVpRWh2Z2s5MW9nODhlLU5BT19JaVhqdHBDMy16RktEd0UxTm9XRGhwWWE0OEUwcC1hbXBRdWJNNzVEYk9Qc2tyVTRtdEJZdTU4YUNyVGZlX0RHSVdWN29CdzdWQlo5QjZQMWxXUG9KWmhqc0pReEtmXzh6SWNZZGk1VFFkWjNlTnZ2Y2t3cHdXUnRsNXJuNGdGY1RuYjJ2cE1kQ203Vnk1OTBZOS1sazVjb2JFRXozQUVodVJOcEd3TTRUU1hsZ25R?oc=5",
+      "source": "Bolavip México",
+      "published": "2026-12-27T11:40:58+00:00",
+      "team": "Nottingham",
       "league": "Premier",
       "category": "general",
       "status": "unverified"
@@ -564,31 +724,21 @@
       "status": "unverified"
     },
     {
-      "title": "Coventry vs Chelsea en vivo: canales, streaming y horarios de la Premier League 2026/27 para México, Latinoamérica y USA - DAZN",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNktFVGNSVjQtZlRJdGhpd25vd2YtT3VUUzJJaDIwVmhDVUJaYjcza0Z5SUdFbmFyLS1QcWN2dzFZRmlEcHF1c1B3N19VV1lfUjJiTG1wdHRYVk9LNDJwajF0aDU1RW03RUxlR0hHenlybk85aXpwTWY5NW16dHVQYVpBaWlNQ1BRT3dhTFlzYUxKUm45Y2xBb0pjOXF6WUx5YkxKY01PZUVaRFdFSEVaUUp4UFBiUXZSekxpTlV5ZHlCekF2Z19pSXRlSlNJX0ZsVEE?oc=5",
-      "source": "DAZN",
-      "published": "2026-12-27T07:52:25+00:00",
-      "team": "Coventry City",
-      "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "«¡Notas dónde va a caer el balón!»: Maddison revela el secreto de su regreso con el Tottenham y de su gol ganador ante el Bournemouth - Goal.com",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNFctTTUweDlWLUctOWF1clNEcF9FeHZ3NThCNnBxck95MGdMR0p5WEtycjdzSDliTUQwMTNZVGZ2VWZycGFzdkpBdEI3TjUxNjhMRnNiTnJJdktPcndJazI1NTZta2xNaUVVUngtZFpCendvNHg3Q3MxVFN5ZVl3WEFnWVFQT2xVZENfTlNRSUpPX09vMG1yYXN1SkZDUjl4SXZEMjB4aW5NNGQ3aXppeF9hYUNvZjVTTzV6ZlNHOWxkaHhVVllNVzdxRFkwYkc2UUFKU29YYUcybW5zWEp4bTktcDVGcDYwU2xORC1KYlhvLWhGdDhscXpQWUpOZllhX1dRQ1ZIMXpmUDhvZEE?oc=5",
-      "source": "Goal.com",
-      "published": "2026-12-27T05:09:39+00:00",
-      "team": "Bournemouth",
-      "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
       "title": "Everton 0-2 Sunderland | Lo más destacado de la Premier League - Premier League",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN1Z2SUUzcjE3Z0lIXy1idUkza2hFTnVhLUNaMVRhcWdqZjdQSUpCSkJnRnItTkkwY0dMX3RWN3d6MHBwUGhoNVM2LUVNSGktSlBfNmJnbkI3QkNPU0dJclBMUkZvREJxZXFMS1JSVUdyRXl1YVJjNFhnNnBnRmRDMEhEODQ1VFdCMU5sck5PSlQ0NDVhUGVwWld6azZmaEYyV0IyT1VEaEhKcUVrN2NxaG1B?oc=5",
       "source": "Premier League",
       "published": "2026-12-26T23:19:46+00:00",
       "team": "Sunderland",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "¡Maddison vuelve a marcar! | Tottenham Hotspur 1-0 Bournemouth - Premier League",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMUR4Q3A3eENiRmxaYUVGVkdiWlF1ZzIycU1ubDhNV2s2LUx6OTAzWkZjZE5IQWhYTFhycmU3WEJRNW5Zd1NDcDVXb0hqWjlCWWpudXZJSmJPQXFRTHdYRXBpZjBIc3BINGNCN0txa2ZfeVVSZHV6UUlpUHJkVjlvXzZYbVpzMTNVZEd1b2VMZE4xNTM5bGhHNA?oc=5",
+      "source": "Premier League",
+      "published": "2026-12-26T23:16:53+00:00",
+      "team": "Bournemouth",
       "league": "Premier",
       "category": "general",
       "status": "unverified"
@@ -644,6 +794,16 @@
       "status": "unverified"
     },
     {
+      "title": "Portsmouth 4-4 Watford: Iker Bravo marca dos goles y empata en el 89 - Tu Futbolero",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVmZaZUpVeGRtVEEweWZDOG9nM0JwT3hVVFpNZGdhNmw0UzNyTk9OMDVHX0laV0d0aGdaOWY0RXc0TFBJRktNdldBcjFOVFV2M1IwRFFmMk5wdW1IMl92WDdfbG9keW5HS210MUFjWTY2cFRWbUxPVk9yR0RyVGxDV2hHb3lnbVl0VUtmREN3X0FEYkVnVFNFZFl2NlhHWGlBOEpDVWJtdDM?oc=5",
+      "source": "Tu Futbolero",
+      "published": "2026-12-26T18:25:41+00:00",
+      "team": "Watford",
+      "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
       "title": "Cardiff: partidos, resultados y jugadores - Tu Futbolero",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BV3YxTnVBcFk0dFBOQmt1d2lmVUp1a0VIcFZlYkY3X2Y0dHhMOXBWMEZMSFkyNjRTTzdiRnlCSkJNSF9vU3dsclRqU1FvMFRPcUNxMw?oc=5",
       "source": "Tu Futbolero",
@@ -658,7 +818,7 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeUhnUl9hNzV4cHFTMjlmSzc1emlnWUdJbWJjdklocHFTcXYxQTU2SF93ZElEakVsVEctaW03aVJyMlFoVFYtdnZtMXozaGwyLTVjUUM1VWVBOGdiUWJmSUItcnhObnpuaG1peVg2NHdCbnl6VGRjSF84VHU2MGhyQ1NGcjBPUnZ2dGpqNk9DV21PY2c1cEM1QXNLWGNwU0dlZ2k5X2xIN0M?oc=5",
       "source": "Tu Futbolero",
       "published": "2026-12-26T17:41:02+00:00",
-      "team": "Millwall",
+      "team": "Cardiff",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
@@ -674,12 +834,32 @@
       "status": "unverified"
     },
     {
+      "title": "Barcola y Gakpo se pierden el Hull City-Liverpool del Boxing Day y complican los planes de Iraola | Goal.com Espana - Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPaVBsNDFtdUozTWJKWklqMFl5WHByZFQ2TEQwcGZmZWlvX0ttd1lrNVNWTzlDTnE4Qks0eVNjOVd1X2J0YUlnMVJWTkFWNnVkLXB5SVVRQlVOOGJRT08xaDdIZDhFTWUzUmc4V3dCbjZ0aDlKeHRmWGVCQzEwUUdmUXFVNnNjZHRBY0J1UlhLM3N4RW56ZlQtblNIOXN2cUc1MTh1eUdEb1gzdnVUYkF6Sl9PM3psMWo3SXEwekJDaEZBQTZxYTlwZjJzbFJOZWF2SkZXSzF1VmJUSXhlUHQycWRsSjBQeDg1ckRKNy1BclhuRTVYRmdZeXNFbDF1VzdzdmlsNmJtWlNGbVA1QnlxT1luNFc1R1MtTmI5Qmtn?oc=5",
+      "source": "Goal.com",
+      "published": "2026-12-26T17:04:04+00:00",
+      "team": "Liverpool",
+      "league": "Premier",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
       "title": "Blackburn vs Birmingham: First Half BTTS - Coinbase",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNa0RocEdpc1lGQnpndUFmUGNwUk5wZ082ZDdkc3c1UDBoSGFOekNKcVhuaTdTeEVZXzFYY0l0WU93YmRmeGVlUTUydFJOUmY5M3l6aEJfb3FTOGxyZXZLX1dBNGF6cm5JbGxsVWE2bFM1Z015bUNqMnhNLVhmVTZRdHVwWjFuUXI3QVpRTEJB?oc=5",
       "source": "Coinbase",
       "published": "2026-12-26T14:36:05+00:00",
       "team": "Blackburn",
       "league": "Championship",
+      "category": "general",
+      "status": "unverified"
+    },
+    {
+      "title": "Ipswich Town - Brentford, en directo | Premier League - Mundo Deportivo",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRExjcFZlbjBMX3gzS05HdzZDNG9MUkUwRmI1NWt2d1E0d3lBRmJvRHFMbVRhLUlQMDVGc3JlcmF5WFNSSFpXd1BER1pOeFlXcmI0YVZLUnFIekduZHNnQ1FuYzlvOGVQU0VFenZITnZrMllvR3VRNWhGSmV0aEE2NE9Oa1JzNWdiRkk2anF2MEdQMEFyVG14YURmMVpERXZIZC1NWk9EM011Snlwb0lsWnlQbTY5ZG5hUk1tQWt3SnI?oc=5",
+      "source": "Mundo Deportivo",
+      "published": "2026-12-26T14:00:00+00:00",
+      "team": "Brentford",
+      "league": "Premier",
       "category": "general",
       "status": "unverified"
     },
@@ -724,20 +904,20 @@
       "status": "unverified"
     },
     {
-      "title": "Alineaciones de Everton y Sunderland por la Premier League: formaciones confirmadas - Bolavip México",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTUJlekVrLTFPSmJXc0ZvZ0hYUzZGTnZmVVRUcFlZOUZ3RWp0djJ0bDFqSkNfMlhxUUR5UWtMOGRYUVNpT3BRUy15NWhPZUotZkVYZlFqWjREWVowREFkSmE0NFoyTHhCTE5GU2IzTlloVGUwcF9xY3JMc196ZkczZGpBRnI3c0dyekJiNlVraWpPdEc0aWZ0WFZwUWxQUzd1SFpPTEpRRE1HQkNOdnUxQk5uMWhtdktHMHJsMTlwRjVWd9IBxwFBVV95cUxPczF2NnZ5NlZ6dnJjZFBTcU1VTEswYzFROE9BbDFNanRxeGJrME9iX09qNUE1ai0ydlp4SFJCTkRLNHVKR0RDMTljUXJCLW9kc2lyTzBwTDFrSEVBNllDaUhkU01EZmVRMzlhb19BQXdLcUh5MVFtU190bktCLU4yS09NdFdBaUJnNE5mR0wyYUFNOUFCWWo2d19ocGVWbU5NOVZ5N2hnbkN4b09wVFJLdHNoeWVIWEJwYU9ZVUZIRU9VNHZ0d3Nr?oc=5",
-      "source": "Bolavip México",
-      "published": "2026-12-26T10:02:27+00:00",
-      "team": "Sunderland",
+      "title": "Alineaciones de Ipswich Town y Brentford por la Premier League: formaciones confirmadas - Bolavip",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2QwZmQxaXhaanFJTlZPOWJWUWpqMHBld2s2SVJuaVhRNjhkSUpTbVpGbklPekxROTVGd2U0Z0l5WVowZnl0VWtfa3pCb0xDME9PNjRhemRxWldTeFZ4bFhuSEktTTJuUE1JUGFIcTBrN1N0dHd0cl93bjhJNWpyNHlVZmhibkZyaWs5VXdqcmFmazRYaVpXdkpwN2dyNDMxcldMeFprWmgtN09wSjBHY3lWdnJ5aERINXhZ0gHAAUFVX3lxTE5Hb254SFhVM0h6NkZ0ZlRvenhfZy1ldHowdExyVUJvNndLeDZBNUg5WFNJWlVWQW9ScjBvVERzUnNZRXk0YTJybVNwZ3ROUGpIU0lsZ0F3RDJuMGJSWnU4azJJaXpnSG5pU2V0RC1RdWRkN05yNkdiLThaNXk3V29YR3BxSGtGUnQtSVU0aGs1WTd4RDJRVmNhXzhNcmdkS2NHR21oSU5GV3lhdDBzdXFsS1ZJNHVwaEpiemRyUE1tLQ?oc=5",
+      "source": "Bolavip",
+      "published": "2026-12-26T10:01:55+00:00",
+      "team": "Ipswich Town",
       "league": "Premier",
       "category": "general",
       "status": "unverified"
     },
     {
-      "title": "Alineaciones de Ipswich Town y Brentford por la Premier League: formaciones confirmadas - Bolavip",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZ2QwZmQxaXhaanFJTlZPOWJWUWpqMHBld2s2SVJuaVhRNjhkSUpTbVpGbklPekxROTVGd2U0Z0l5WVowZnl0VWtfa3pCb0xDME9PNjRhemRxWldTeFZ4bFhuSEktTTJuUE1JUGFIcTBrN1N0dHd0cl93bjhJNWpyNHlVZmhibkZyaWs5VXdqcmFmazRYaVpXdkpwN2dyNDMxcldMeFprWmgtN09wSjBHY3lWdnJ5aERINXhZ0gHAAUFVX3lxTE5Hb254SFhVM0h6NkZ0ZlRvenhfZy1ldHowdExyVUJvNndLeDZBNUg5WFNJWlVWQW9ScjBvVERzUnNZRXk0YTJybVNwZ3ROUGpIU0lsZ0F3RDJuMGJSWnU4azJJaXpnSG5pU2V0RC1RdWRkN05yNkdiLThaNXk3V29YR3BxSGtGUnQtSVU0aGs1WTd4RDJRVmNhXzhNcmdkS2NHR21oSU5GV3lhdDBzdXFsS1ZJNHVwaEpiemRyUE1tLQ?oc=5",
-      "source": "Bolavip",
-      "published": "2026-12-26T10:01:55+00:00",
+      "title": "Alineaciones de Ipswich Town y Brentford por la Premier League: formaciones probables - Bolavip México",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQ0ZsNjRuVTV5UmExRWZRSWpxQkVEVnNvX3JXczQ5dWNCSmRyMXI4RldfSkRwU2pZUjgxM0pfQUFHUGdOcGxKSDBpNkppU1R3aF9OVk9ocS1MaEt3QV9rb01tQm1CcW1RMkFjNXVjWjVXOVphTjNsanp5SjZwLWZpQURuaURoSzM3ZTJJaFRzZnhXWlAzWnkwM1lGRHVVNWI4VklBamRZbEF5Y2tuQ3BhaDB4WTMtUDA2cWp2Y0EtbDVTRllxRGR30gHMAUFVX3lxTE9kZUlUeVNOM25MaktYUk1NejJxZC1TY2MxQTNpY0JZY1VxSlk4ckowajlIaTg4X3pSOTc2dENJUWF6SDFOQ0dhYzYxMmswdS1IY3FrSkJaQVVqQWxMNUZRMmxDUGR1VXY3SUczZlkwMWs2aDRyZW9TNjdmZUtHTl9IazVCYVlWWmVCWDBfSHdDY09ic05FblVGd0pNb1pwS0w5dk96RDJJQnVSNjF3SUJLdGFMTzA4Y2l1OXl2Qy1aZElHZlk1d014S3V5RQ?oc=5",
+      "source": "Bolavip México",
+      "published": "2026-12-26T10:01:44+00:00",
       "team": "Brentford",
       "league": "Premier",
       "category": "general",
@@ -769,26 +949,6 @@
       "source": "ESPN Deportes",
       "published": "2026-12-25T20:09:00+00:00",
       "team": "Wolverhampton",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Sonríe la Selección Mexicana: Raúl Jiménez vuelve a entrenarse con el Wolverhampton - Bolavip México",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV21oa2ZPY21qbFRvbDhSZ0RRcGxUcG03c1F6emtFNVctSTdCV1JiSmR6U1VpcllET3BJeWJjVGRjSG83d1lWTFVCN014QUo1QzZ4bEdGbjJ0T1doRW5MWl9zaEQ3aWZtYVFseGNwUGNmdGQ3UHNmTnRGRThQTVV6eHlDLTNZMEFuT1l4Q1VYNmFLTTVGaDU2UGFFN2cwRklsZURoM0JDRjNVenBaaWZoMWZ0ZXRYd2NUM1Z5S1pXUmbSAcYBQVVfeXFMTjd5MzR2SzBMZUJVMEJEaFBSQkQ4X3prUXNuVmozT0s0T1ZBS19fU3BwSEV2U3ZlOW9qMk9uU3lvaE8wVjdTVjNGaEtGcWthM0JNZ01YTlNLZXNTS1o3TTVZWHNnMnVkUnU0RlNyclFyRzd0QU5mSnBNMlk1anhBRk9peWRqek9oU3V6cWhjdV8yaF9Eb2dkTjlBbE9jTFJwblVBT2JvQ1NrZFc5d09LVkt6RkE3VGVPdVp0aFNFQUt6b2o3dUFn?oc=5",
-      "source": "Bolavip México",
-      "published": "2026-12-25T18:30:12+00:00",
-      "team": "Wolverhampton",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Watford: partidos, resultados y jugadores - Tu Futbolero",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNaWlzdUdyTGY0N0Ffb2JldEw3SjRwQ1l4THgxU3lfemNMYVRtNzM5QmlLdkdyOWFhZVcyWmtrcmdoMG1TZE00dWtmdUMtZllfT01UcA?oc=5",
-      "source": "Tu Futbolero",
-      "published": "2026-12-25T17:49:42+00:00",
-      "team": "Watford",
       "league": "Championship",
       "category": "general",
       "status": "unverified"
@@ -874,51 +1034,11 @@
       "status": "unverified"
     },
     {
-      "title": "Charlton Athletic vs Southampton: Pronóstico y Apuestas — Championship 26 dic 2026 - PrensaFútbol",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONGhQUDJpNTQ4RzBoQzdpREpWQTNQMS04Mm1BSTFmYkJXbDRWT3VTQ1BEdUtaXzB1ZkpuajRKbTdteEE4NnFrYl9IWEVob01lMUN3RGxBb3BkWDRlRjYtU3R2eGo5OG9CZXcwaWxLb0FJZTRaN3g1NlUyVkswWjlxd3BZaXdfempRaXItWGFySmw3OF9jak5HU1lmVnpXdmpBeEE?oc=5",
-      "source": "PrensaFútbol",
-      "published": "2026-12-24T15:04:05+00:00",
-      "team": "Southampton",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Blackburn Rovers vs Birmingham City: Pronóstico y Apuestas — Championship 26 dic 2026 - PrensaFútbol",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZmc4ZmNMRzRPcTFUejZXOGhjbHcwYUF5UWo1S1ZMOUZZQ2ZiaHJUaEVKZk1YbWs3am9Ia0tERTQtSXo4WW0yMWtBb0N1eHVkQlMyNm5LYkdLQy1YalptanJfWS00X2hrWDVkQVlVV3otUDRhbVpZR3JUa0xJRFZJdTlSakZNa0UyYXFoZlFwY1BrRFVTdmNxM3Y0U0kxTmdRSDh2dEp3?oc=5",
-      "source": "PrensaFútbol",
-      "published": "2026-12-24T15:03:09+00:00",
-      "team": "Blackburn",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "M. United 2-0 Nottingham Forest: resultado y resumen | Premier League 2026/2027 - EL PAÍS",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQczZBMEtpT1pham1tdHBuVE9XcjJ5NXcxNEZJUWJZV0EzYXc0TkFRTlpWVFB0UlB5WGRXbVRrZHpNNWhkXzhqdUxwUEZVUU9kUzMxbFRjT0RtbWxpTmh6dy1hc05DRXhoYXZkY2NTYUk4d1ZkV3ZtSXJ2ZF9IOUV2RHMtZHZlLUttRVBmbnQ4aXFRYnF0UFUzTllndzZsZGM1bW9mRkpNdw?oc=5",
-      "source": "EL PAÍS",
-      "published": "2026-12-24T14:57:25+00:00",
-      "team": "Nottingham",
-      "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
       "title": "Jakirovic informó sobre las lesiones de dos jugadores - Premier League",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa3pCUVJZMWlIUGpQOXEyWmNSOHB5YTZwNDhIVWdOX1VnRUVDM3BRZ0t4eFcycG5fZWVuYnBQN3lGbXZPRWswTGY1MEhwcGUxcnRNeFJzNGZNN0ctTWJUS1BUb1BnX0FoU09QUVp2YTZpY2NhdEVYQ2pNQjV4enN4ZHZZdFBMV05YcVo0cG1HTnBfaUViODRpeA?oc=5",
       "source": "Premier League",
       "published": "2026-12-24T12:55:43+00:00",
       "team": "Aston Villa",
-      "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "REF CAM: Brentford v Newcastle from official's perspective - Premier League",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOY196OUR4c0dTQ3lNTzBja0x4NkMwcXZpVW9PZ2RNai1ISXlMSU1jeENLMHI3Zjd1SmVaN0p1azViZkJxYlVsOVU2RzhkWUVtbUlDcko4T1haa3hVaW5KclhQMzhSVGdWdjUxalFaY18zaGhYY3dfWGJWSWtuMlNrMFhCNmYwZUllT2llbEVEczI3Z1hQbmpmMTd0ZjdoODhRekNGbXFn?oc=5",
-      "source": "Premier League",
-      "published": "2026-12-24T03:35:42+00:00",
-      "team": "Brentford",
       "league": "Premier",
       "category": "general",
       "status": "unverified"
@@ -934,51 +1054,11 @@
       "status": "unverified"
     },
     {
-      "title": "Ipswich Town 0-0 Brentford: resultado, resumen y goles - Diario AS",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeGszMDJiaV80Sm9ldDdqNGhqRk9lSXdOOWdRNzljbnA4VVdwOFRxb2tjU2V5NzdkcTl5TDMwWVdGc1pzNlBJUFFudy14MndMZV85NEVhUElNTDJ0aDdoU3JMRHhNd24tMTMzU2tJbnBqNjRjaEZSSWJjVnh4QjR0U1JMMHJCM0hhb1B2U1pYbDRIOE96cUE?oc=5",
-      "source": "Diario AS",
-      "published": "2026-12-23T23:11:57+00:00",
-      "team": "Ipswich Town",
-      "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Mira: Rose confirmó que no hay nuevos problemas de lesiones para el Bournemouth - Premier League",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU1d4Mkc4MTgtYkNkaWpHd0FBSXVpZE5DZVF4MlhTUk9fNi1fa2Q3UlRaUW5IZTVZSXhqT0w4a1ZjUFRIaGJiandva3VWMDd6eVFCVGFaYUlEd2Vwd25ic2RhREFXRjhJdkFiTnNPVlZ4WUw0VDZrekRMdDlfeWpFVjFQOGdBZ0VKRE11WlY5cUVFVnlWaUxOTm13TW1wUzJXZ2ZzWEctY3MxQQ?oc=5",
+      "title": "Previa y crónica de Ipswich Town vs Brentford | 2026/2027 - Premier League",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00b3EtdEFEMWNiSERaeDc4R3A5eVYycGJMTWFGX1dsU05Sak5lTGNWNXdKZldGb19IZnBXRHFWZFQwa1Y3VHRKLVZrYzlxNkpzaGJEUnlrazVlZGl1VzNwRlByRHhGZGp5elh4TGxKakJMXzFfY3VHRA?oc=5",
       "source": "Premier League",
-      "published": "2026-12-23T18:36:30+00:00",
-      "team": "Bournemouth",
-      "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "El Trofeu fibwi Ibiza de futbol base da el salto internacional con 53 equipos de cinco países - Ultima Hora",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQmlxa25sRnRUTlBRclJpa2JBNzBIQWZreEVXOEhtNmwyT1VWTWVPbUFEVGlPanZoaERDUzFGNzBIR3piUG9RRlRVN2M2el9hNUhTSm9EaHNkTEpVTk01X2Z4bXJhODhyLWJWajFQMjF4SEtpV196M1pKd1RjMlduQ3paODM4Nk0wWG9Ec0tFTTNiajItVTB6a2VlNUVSRHQzUmNYZW9ZYzh4RmZYYnZPenBuZ0h6UW9BMjAtQ0F2djZiUVRmclVYaGFRdE51RWw3c0h30gHTAUFVX3lxTE0xZW1iTERaNjNSanQ5elNlTHFSTk5kMW5Ba2h4cEwxTlIwVjZKM0w1cXpXYU9WYkRCN2Uya0prdjFDVEdvSWpMZnlTTnpDX3Q0NXJWc1NtcUFoQXUweU5FQ1E3aEZQbzhfSGNkUzl1SndpQV9ZVkFqc0t1eHg4cVExbThFQ3NxSkF3aEJvNmwxcmtVWEhDNzctR0N3S2RKRVhlLV9WMl9vNnowdzRlWWFsbWxVbFRhTnBPazRrY3AxVGFibXBYU1FrTlNJSGdabVlUc2s?oc=5",
-      "source": "Ultima Hora",
-      "published": "2026-12-23T16:12:46+00:00",
-      "team": "Blackburn",
-      "league": "Championship",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Otro nombre en las quinielas del United para intentar salir de la crisis - Mundo Deportivo",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQM0ZHWmRHRVlwckdNd1lnazdwQnY4TzA3X0VlcEVUMzAydldubXgtWmJ5dFpmUmcxSVdBb1Zvd1ItSkpERU5YeTZRZlh0YUswcWFQQ0k5U24tS2dpOTQxVVFWN1J6MTIzSXZxSkpTV3J6bU54aGlPQ0FPd1N6ZUVUcWNKVjh5b1BGeHlpVUJFN2d6TlhKX3g1TmpDYUVGUjZ3ZnVUYUxvTWlFQ09laEZWWGJZVnRKR19ucm9BdFM0RUfSAc4BQVVfeXFMUExEWnhxb1FRY1dyeTNOaHZBT3hwS2lNSWVmbDJnbmRqaDEyTXc2Q3JQRmxCSFQ0aG1yaE1aQWZyOXdKRmFjZUNITUp4eFUxWE93eWw0dmt0cHhwLUw1SEtYRW9LaFUxcXZndzdGZlgtNV9PV01PMy1DT3d5MV8yTFNoV2R2MS12cXV5SkhQT3YzN1hYWmRiMC1la1l0VXFobk1GbnlEbmJvTzZpTlJmTnd3cHBURUdZVWFFYktGZFJIV0RyODd6VFNEeDc3bGc?oc=5",
-      "source": "Mundo Deportivo",
-      "published": "2026-12-23T11:05:20+00:00",
+      "published": "2026-12-23T16:21:14+00:00",
       "team": "Brentford",
-      "league": "Premier",
-      "category": "general",
-      "status": "unverified"
-    },
-    {
-      "title": "Baja importante del Sunderland durante las fechas navideñas - Flashscore.es",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOV0lOb1FHUkxWaVg2VldfS1NMUXR2cjUzQlZxRjZHWmpJSkZQX2FESzRlQzk2VUZPdEUyYTd4UDNlNlZzck92cGxWN0VxZFc0b19hRnJjM3E4NWxudEpRNU1GQmRlNnpnWjFFUEdjd19FWHVZLXN5MnQ3bGxWV002S0Jaemw2QkRIUTZPVndTQS1mb3FqdkozS0ZlMmhwNk8yN3hoQ0duOEluQ19rNzVReWhqajV5LUdnVWpBaGd5Q0FUNE5CVzdnYmtCemZiWTNlZFdWSEJHMWZUOU5xTDVOT3ZZYw?oc=5",
-      "source": "Flashscore.es",
-      "published": "2026-12-23T07:25:00+00:00",
-      "team": "Sunderland",
       "league": "Premier",
       "category": "general",
       "status": "unverified"
