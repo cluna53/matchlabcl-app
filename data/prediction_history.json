@@ -15121,7 +15121,16 @@
         "Ambos marcan · Sí": 0.5007405987695672,
         "Ambos marcan · No": 0.4992594012304328
       },
-      "result": null
+      "result": {
+        "homeGoals": 1,
+        "awayGoals": 2,
+        "evaluatedAt": "2026-12-31T00:30:59.641561+00:00",
+        "hits": {
+          "Victoria visitante": true,
+          "Menos de 2,5 goles": false,
+          "Ambos marcan · Sí": true
+        }
+      }
     },
     "560713": {
       "id": 560713,
@@ -15151,7 +15160,16 @@
         "Ambos marcan · Sí": 0.5900254983791487,
         "Ambos marcan · No": 0.40997450162085125
       },
-      "result": null
+      "result": {
+        "homeGoals": 1,
+        "awayGoals": 3,
+        "evaluatedAt": "2026-12-31T00:30:59.641561+00:00",
+        "hits": {
+          "Victoria visitante": true,
+          "Más de 2,5 goles": true,
+          "Ambos marcan · Sí": true
+        }
+      }
     },
     "560714": {
       "id": 560714,
@@ -15181,7 +15199,16 @@
         "Ambos marcan · Sí": 0.5820440890500198,
         "Ambos marcan · No": 0.4179559109499802
       },
-      "result": null
+      "result": {
+        "homeGoals": 2,
+        "awayGoals": 5,
+        "evaluatedAt": "2026-12-31T00:30:59.641561+00:00",
+        "hits": {
+          "Victoria local": false,
+          "Más de 2,5 goles": true,
+          "Ambos marcan · Sí": true
+        }
+      }
     },
     "560715": {
       "id": 560715,
@@ -15211,7 +15238,16 @@
         "Ambos marcan · Sí": 0.526525693672144,
         "Ambos marcan · No": 0.47347430632785603
       },
-      "result": null
+      "result": {
+        "homeGoals": 2,
+        "awayGoals": 2,
+        "evaluatedAt": "2026-12-31T00:30:59.641561+00:00",
+        "hits": {
+          "Victoria local": false,
+          "Menos de 2,5 goles": false,
+          "Ambos marcan · Sí": true
+        }
+      }
     },
     "560717": {
       "id": 560717,
@@ -15241,7 +15277,16 @@
         "Ambos marcan · Sí": 0.5851569462744243,
         "Ambos marcan · No": 0.41484305372557573
       },
-      "result": null
+      "result": {
+        "homeGoals": 2,
+        "awayGoals": 0,
+        "evaluatedAt": "2026-12-31T00:30:59.641561+00:00",
+        "hits": {
+          "Victoria local": true,
+          "Más de 2,5 goles": false,
+          "Ambos marcan · Sí": false
+        }
+      }
     },
     "560718": {
       "id": 560718,
@@ -15271,7 +15316,16 @@
         "Ambos marcan · Sí": 0.6336511585414022,
         "Ambos marcan · No": 0.3663488414585978
       },
-      "result": null
+      "result": {
+        "homeGoals": 0,
+        "awayGoals": 4,
+        "evaluatedAt": "2026-12-31T00:30:59.641561+00:00",
+        "hits": {
+          "Victoria visitante": true,
+          "Más de 2,5 goles": true,
+          "Ambos marcan · Sí": false
+        }
+      }
     },
     "560721": {
       "id": 560721,
@@ -15301,7 +15355,16 @@
         "Ambos marcan · Sí": 0.6564900389290319,
         "Ambos marcan · No": 0.3435099610709681
       },
-      "result": null
+      "result": {
+        "homeGoals": 0,
+        "awayGoals": 2,
+        "evaluatedAt": "2026-12-31T00:30:59.641561+00:00",
+        "hits": {
+          "Victoria visitante": true,
+          "Más de 2,5 goles": false,
+          "Ambos marcan · Sí": false
+        }
+      }
     },
     "560724": {
       "id": 560724,
@@ -18034,5 +18097,5 @@
       "result": null
     }
   },
-  "updatedAt": "2026-12-30T00:43:04.394114+00:00"
+  "updatedAt": "2026-12-31T00:30:59.641561+00:00"
 }
