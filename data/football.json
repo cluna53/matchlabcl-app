@@ -1,10 +1,10 @@
 {
   "source": "football-data.org",
-  "updatedAt": "2026-12-31T15:19:25.902263+00:00",
+  "updatedAt": "2027-01-01T00:39:18.307606+00:00",
   "leagues": {
     "LaLiga": {
       "code": "PD",
-      "count": 20
+      "count": 21
     },
     "Premier": {
       "code": "PL",
@@ -12,7 +12,7 @@
     },
     "Championship": {
       "code": "ELC",
-      "count": 12
+      "count": 13
     },
     "Champions League": {
       "code": "CL",
@@ -20,7 +20,7 @@
     },
     "Serie A": {
       "code": "SA",
-      "count": 30
+      "count": 32
     },
     "Eredivisie": {
       "code": "DED",
@@ -1933,6 +1933,90 @@
         "id": 558,
         "name": "Celta",
         "crest": "https://crests.football-data.org/558.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 558440,
+      "league": "Serie A",
+      "utcDate": "2027-01-15T17:30:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "home": {
+        "id": 112,
+        "name": "Parma",
+        "crest": "https://crests.football-data.org/112.png"
+      },
+      "away": {
+        "id": 108,
+        "name": "Inter",
+        "crest": "https://crests.football-data.org/108.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 558448,
+      "league": "Serie A",
+      "utcDate": "2027-01-15T19:45:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "home": {
+        "id": 102,
+        "name": "Atalanta",
+        "crest": "https://crests.football-data.org/102.png"
+      },
+      "away": {
+        "id": 100,
+        "name": "Roma",
+        "crest": "https://crests.football-data.org/100.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 564822,
+      "league": "LaLiga",
+      "utcDate": "2027-01-15T20:00:00Z",
+      "status": "TIMED",
+      "matchday": 20,
+      "home": {
+        "id": 88,
+        "name": "Levante",
+        "crest": "https://crests.football-data.org/88.png"
+      },
+      "away": {
+        "id": 80,
+        "name": "Espanyol",
+        "crest": "https://crests.football-data.org/80.png"
+      },
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 562070,
+      "league": "Championship",
+      "utcDate": "2027-01-15T20:00:00Z",
+      "status": "SCHEDULED",
+      "matchday": 26,
+      "home": {
+        "id": 563,
+        "name": "West Ham",
+        "crest": "https://crests.football-data.org/563.png"
+      },
+      "away": {
+        "id": 72,
+        "name": "Swansea",
+        "crest": "https://crests.football-data.org/72.png"
       },
       "score": {
         "home": null,
@@ -10113,34 +10197,34 @@
   "errors": {},
   "freshness": {
     "LaLiga": {
-      "fixtures": "2026-12-31T15:19:25.902263+00:00",
-      "standings": "2026-12-31T15:19:25.902263+00:00",
-      "history": "2026-12-31T15:19:25.902263+00:00"
+      "fixtures": "2027-01-01T00:39:18.307606+00:00",
+      "standings": "2027-01-01T00:39:18.307606+00:00",
+      "history": "2027-01-01T00:39:18.307606+00:00"
     },
     "Premier": {
-      "fixtures": "2026-12-31T15:19:25.902263+00:00",
-      "standings": "2026-12-31T15:19:25.902263+00:00",
-      "history": "2026-12-31T15:19:25.902263+00:00"
+      "fixtures": "2027-01-01T00:39:18.307606+00:00",
+      "standings": "2027-01-01T00:39:18.307606+00:00",
+      "history": "2027-01-01T00:39:18.307606+00:00"
     },
     "Championship": {
-      "fixtures": "2026-12-31T15:19:25.902263+00:00",
-      "standings": "2026-12-31T15:19:25.902263+00:00",
-      "history": "2026-12-31T15:19:25.902263+00:00"
+      "fixtures": "2027-01-01T00:39:18.307606+00:00",
+      "standings": "2027-01-01T00:39:18.307606+00:00",
+      "history": "2027-01-01T00:39:18.307606+00:00"
     },
     "Champions League": {
-      "fixtures": "2026-12-31T15:19:25.902263+00:00",
-      "standings": "2026-12-31T15:19:25.902263+00:00",
-      "history": "2026-12-31T15:19:25.902263+00:00"
+      "fixtures": "2027-01-01T00:39:18.307606+00:00",
+      "standings": "2027-01-01T00:39:18.307606+00:00",
+      "history": "2027-01-01T00:39:18.307606+00:00"
     },
     "Serie A": {
-      "fixtures": "2026-12-31T15:19:25.902263+00:00",
-      "standings": "2026-12-31T15:19:25.902263+00:00",
-      "history": "2026-12-31T15:19:25.902263+00:00"
+      "fixtures": "2027-01-01T00:39:18.307606+00:00",
+      "standings": "2027-01-01T00:39:18.307606+00:00",
+      "history": "2027-01-01T00:39:18.307606+00:00"
     },
     "Eredivisie": {
-      "fixtures": "2026-12-31T15:19:25.902263+00:00",
-      "standings": "2026-12-31T15:19:25.902263+00:00",
-      "history": "2026-12-31T15:19:25.902263+00:00"
+      "fixtures": "2027-01-01T00:39:18.307606+00:00",
+      "standings": "2027-01-01T00:39:18.307606+00:00",
+      "history": "2027-01-01T00:39:18.307606+00:00"
     }
   }
 }

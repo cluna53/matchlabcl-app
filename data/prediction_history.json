@@ -18095,7 +18095,127 @@
         "Ambos marcan · No": 0.44918547102478246
       },
       "result": null
+    },
+    "558440": {
+      "id": 558440,
+      "league": "Serie A",
+      "utcDate": "2027-01-15T17:30:00Z",
+      "homeId": 112,
+      "awayId": 108,
+      "homeName": "Parma",
+      "awayName": "Inter",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-01T00:41:35.937Z",
+      "snapshot": {
+        "sha256": "9933618d84edec0c9ea6256085f395c37e2e651ecca22f3a53348bf758a732fa",
+        "updatedAt": "2027-01-01T00:39:18.307606+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.556262,
+        "Ambos marcan · Sí": 0.682072,
+        "Más de 2,5 goles": 0.711408
+      },
+      "distributions": {
+        "Victoria local": 0.24264419855665834,
+        "Empate": 0.20109370668716717,
+        "Victoria visitante": 0.5562620923932706,
+        "Más de 2,5 goles": 0.7114076676853572,
+        "Menos de 2,5 goles": 0.28859233231464276,
+        "Ambos marcan · Sí": 0.682072219921546,
+        "Ambos marcan · No": 0.317927780078454
+      },
+      "result": null
+    },
+    "558448": {
+      "id": 558448,
+      "league": "Serie A",
+      "utcDate": "2027-01-15T19:45:00Z",
+      "homeId": 102,
+      "awayId": 100,
+      "homeName": "Atalanta",
+      "awayName": "Roma",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-01T00:41:35.937Z",
+      "snapshot": {
+        "sha256": "9933618d84edec0c9ea6256085f395c37e2e651ecca22f3a53348bf758a732fa",
+        "updatedAt": "2027-01-01T00:39:18.307606+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.425071,
+        "Ambos marcan · Sí": 0.707166,
+        "Más de 2,5 goles": 0.712005
+      },
+      "distributions": {
+        "Victoria local": 0.3590704699314513,
+        "Empate": 0.2158587209343981,
+        "Victoria visitante": 0.4250708087773592,
+        "Más de 2,5 goles": 0.7120047569416932,
+        "Menos de 2,5 goles": 0.2879952430583068,
+        "Ambos marcan · Sí": 0.7071662998892689,
+        "Ambos marcan · No": 0.29283370011073107
+      },
+      "result": null
+    },
+    "562070": {
+      "id": 562070,
+      "league": "Championship",
+      "utcDate": "2027-01-15T20:00:00Z",
+      "homeId": 563,
+      "awayId": 72,
+      "homeName": "West Ham",
+      "awayName": "Swansea",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-01T00:41:35.937Z",
+      "snapshot": {
+        "sha256": "9933618d84edec0c9ea6256085f395c37e2e651ecca22f3a53348bf758a732fa",
+        "updatedAt": "2027-01-01T00:39:18.307606+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.400894,
+        "Ambos marcan · Sí": 0.582877,
+        "Más de 2,5 goles": 0.551106
+      },
+      "distributions": {
+        "Victoria local": 0.40089368095408034,
+        "Empate": 0.24795121491178623,
+        "Victoria visitante": 0.35115510412404166,
+        "Más de 2,5 goles": 0.5511057557863294,
+        "Menos de 2,5 goles": 0.44889424421367063,
+        "Ambos marcan · Sí": 0.5828773143970684,
+        "Ambos marcan · No": 0.41712268560293164
+      },
+      "result": null
+    },
+    "564822": {
+      "id": 564822,
+      "league": "LaLiga",
+      "utcDate": "2027-01-15T20:00:00Z",
+      "homeId": 88,
+      "awayId": 80,
+      "homeName": "Levante",
+      "awayName": "Espanyol",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-01T00:41:35.937Z",
+      "snapshot": {
+        "sha256": "9933618d84edec0c9ea6256085f395c37e2e651ecca22f3a53348bf758a732fa",
+        "updatedAt": "2027-01-01T00:39:18.307606+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.45892,
+        "Ambos marcan · Sí": 0.57086,
+        "Más de 2,5 goles": 0.544957
+      },
+      "distributions": {
+        "Victoria local": 0.29599772214847436,
+        "Empate": 0.24508264517939624,
+        "Victoria visitante": 0.4589196326495728,
+        "Más de 2,5 goles": 0.5449569725584349,
+        "Menos de 2,5 goles": 0.4550430274415651,
+        "Ambos marcan · Sí": 0.5708598298608332,
+        "Ambos marcan · No": 0.42914017013916683
+      },
+      "result": null
     }
   },
-  "updatedAt": "2026-12-31T00:30:59.641561+00:00"
+  "updatedAt": "2027-01-01T00:41:35.944436+00:00"
 }
