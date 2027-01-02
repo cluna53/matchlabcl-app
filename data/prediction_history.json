@@ -18215,7 +18215,877 @@
         "Ambos marcan · No": 0.42914017013916683
       },
       "result": null
+    },
+    "558443": {
+      "id": 558443,
+      "league": "Serie A",
+      "utcDate": "2027-01-16T14:00:00Z",
+      "homeId": 104,
+      "awayId": 7397,
+      "homeName": "Cagliari",
+      "awayName": "Como 1907",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.412Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.437607,
+        "Ambos marcan · No": 0.512876,
+        "Menos de 2,5 goles": 0.562666
+      },
+      "distributions": {
+        "Victoria local": 0.29153019231229554,
+        "Empate": 0.2708629649247488,
+        "Victoria visitante": 0.437606842760974,
+        "Más de 2,5 goles": 0.43733392653755054,
+        "Menos de 2,5 goles": 0.5626660734624495,
+        "Ambos marcan · Sí": 0.4871238163677788,
+        "Ambos marcan · No": 0.5128761836322212
+      },
+      "result": null
+    },
+    "558445": {
+      "id": 558445,
+      "league": "Serie A",
+      "utcDate": "2027-01-16T19:45:00Z",
+      "homeId": 113,
+      "awayId": 99,
+      "homeName": "Napoli",
+      "awayName": "Fiorentina",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.415Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.438366,
+        "Ambos marcan · Sí": 0.559605,
+        "Más de 2,5 goles": 0.526596
+      },
+      "distributions": {
+        "Victoria local": 0.43836578985422253,
+        "Empate": 0.2508216679138705,
+        "Victoria visitante": 0.3108125422208855,
+        "Más de 2,5 goles": 0.5265960540360587,
+        "Menos de 2,5 goles": 0.4734039459639413,
+        "Ambos marcan · Sí": 0.5596052805015419,
+        "Ambos marcan · No": 0.4403947194984581
+      },
+      "result": null
+    },
+    "558446": {
+      "id": 558446,
+      "league": "Serie A",
+      "utcDate": "2027-01-16T17:00:00Z",
+      "homeId": 110,
+      "awayId": 103,
+      "homeName": "Lazio",
+      "awayName": "Bologna",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.414Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.421802,
+        "Ambos marcan · Sí": 0.623999,
+        "Más de 2,5 goles": 0.605614
+      },
+      "distributions": {
+        "Victoria local": 0.42180198770486693,
+        "Empate": 0.23609167718655946,
+        "Victoria visitante": 0.3421063350697226,
+        "Más de 2,5 goles": 0.6056136851390578,
+        "Menos de 2,5 goles": 0.3943863148609422,
+        "Ambos marcan · Sí": 0.6239988576864067,
+        "Ambos marcan · No": 0.3760011423135933
+      },
+      "result": null
+    },
+    "558776": {
+      "id": 558776,
+      "league": "Eredivisie",
+      "utcDate": "2027-01-16T15:30:00Z",
+      "homeId": 1912,
+      "awayId": 1915,
+      "homeName": "Telstar",
+      "awayName": "NEC",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.414Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.430476,
+        "Ambos marcan · Sí": 0.635943,
+        "Más de 2,5 goles": 0.621902
+      },
+      "distributions": {
+        "Victoria local": 0.33705432673997326,
+        "Empate": 0.2324698090293837,
+        "Victoria visitante": 0.4304758641702637,
+        "Más de 2,5 goles": 0.6219018917906394,
+        "Menos de 2,5 goles": 0.37809810820936063,
+        "Ambos marcan · Sí": 0.6359434798758172,
+        "Ambos marcan · No": 0.36405652012418277
+      },
+      "result": null
+    },
+    "558777": {
+      "id": 558777,
+      "league": "Eredivisie",
+      "utcDate": "2027-01-16T17:45:00Z",
+      "homeId": 670,
+      "awayId": 675,
+      "homeName": "Excelsior",
+      "awayName": "Feyenoord",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.415Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.502625,
+        "Ambos marcan · Sí": 0.744287,
+        "Más de 2,5 goles": 0.769695
+      },
+      "distributions": {
+        "Victoria local": 0.29816153674653606,
+        "Empate": 0.19921393393586473,
+        "Victoria visitante": 0.502624525926205,
+        "Más de 2,5 goles": 0.7696947854747954,
+        "Menos de 2,5 goles": 0.23030521452520458,
+        "Ambos marcan · Sí": 0.744287231065328,
+        "Ambos marcan · No": 0.255712768934672
+      },
+      "result": null
+    },
+    "558778": {
+      "id": 558778,
+      "league": "Eredivisie",
+      "utcDate": "2027-01-16T19:00:00Z",
+      "homeId": 673,
+      "awayId": 6806,
+      "homeName": "Heerenveen",
+      "awayName": "Sparta",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.415Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.53555,
+        "Ambos marcan · Sí": 0.676339,
+        "Más de 2,5 goles": 0.697228
+      },
+      "distributions": {
+        "Victoria local": 0.5355502714513534,
+        "Empate": 0.20703854223037194,
+        "Victoria visitante": 0.25741118499373744,
+        "Más de 2,5 goles": 0.6972277193851659,
+        "Menos de 2,5 goles": 0.3027722806148341,
+        "Ambos marcan · Sí": 0.6763387638813875,
+        "Ambos marcan · No": 0.3236612361186125
+      },
+      "result": null
+    },
+    "558779": {
+      "id": 558779,
+      "league": "Eredivisie",
+      "utcDate": "2027-01-16T20:00:00Z",
+      "homeId": 1920,
+      "awayId": 674,
+      "homeName": "Sittard",
+      "awayName": "PSV",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.415Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.526416,
+        "Ambos marcan · Sí": 0.622906,
+        "Más de 2,5 goles": 0.629378
+      },
+      "distributions": {
+        "Victoria local": 0.2535233172019777,
+        "Empate": 0.22006033652873203,
+        "Victoria visitante": 0.5264163459356415,
+        "Más de 2,5 goles": 0.6293784511929275,
+        "Menos de 2,5 goles": 0.37062154880707254,
+        "Ambos marcan · Sí": 0.6229061098595781,
+        "Ambos marcan · No": 0.37709389014042194
+      },
+      "result": null
+    },
+    "558780": {
+      "id": 558780,
+      "league": "Eredivisie",
+      "utcDate": "2027-01-16T19:00:00Z",
+      "homeId": 680,
+      "awayId": 684,
+      "homeName": "Den Haag",
+      "awayName": "Zwolle",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.415Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.387294,
+        "Ambos marcan · Sí": 0.61126,
+        "Más de 2,5 goles": 0.586899
+      },
+      "distributions": {
+        "Victoria local": 0.37181392302248206,
+        "Empate": 0.24089194832826172,
+        "Victoria visitante": 0.38729412862988505,
+        "Más de 2,5 goles": 0.5868986740660869,
+        "Menos de 2,5 goles": 0.41310132593391313,
+        "Ambos marcan · Sí": 0.6112603030860958,
+        "Ambos marcan · No": 0.3887396969139042
+      },
+      "result": null
+    },
+    "560743": {
+      "id": 560743,
+      "league": "Premier",
+      "utcDate": "2027-01-16T15:00:00Z",
+      "homeId": 65,
+      "awayId": 351,
+      "homeName": "Man City",
+      "awayName": "Nottingham",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.412Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.473703,
+        "Ambos marcan · Sí": 0.576054,
+        "Más de 2,5 goles": 0.555113
+      },
+      "distributions": {
+        "Victoria local": 0.4737025740288039,
+        "Empate": 0.2413714936963681,
+        "Victoria visitante": 0.28492593223930185,
+        "Más de 2,5 goles": 0.555113043735359,
+        "Menos de 2,5 goles": 0.44488695626464103,
+        "Ambos marcan · Sí": 0.5760536948434538,
+        "Ambos marcan · No": 0.4239463051565462
+      },
+      "result": null
+    },
+    "560744": {
+      "id": 560744,
+      "league": "Premier",
+      "utcDate": "2027-01-16T15:00:00Z",
+      "homeId": 61,
+      "awayId": 71,
+      "homeName": "Chelsea",
+      "awayName": "Sunderland",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.412Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.44134,
+        "Ambos marcan · Sí": 0.554538,
+        "Más de 2,5 goles": 0.520842
+      },
+      "distributions": {
+        "Victoria local": 0.4413402951282927,
+        "Empate": 0.25176330328585955,
+        "Victoria visitante": 0.30689640157541126,
+        "Más de 2,5 goles": 0.5208418938620186,
+        "Menos de 2,5 goles": 0.4791581061379814,
+        "Ambos marcan · Sí": 0.554538031216281,
+        "Ambos marcan · No": 0.445461968783719
+      },
+      "result": null
+    },
+    "560746": {
+      "id": 560746,
+      "league": "Premier",
+      "utcDate": "2027-01-16T17:30:00Z",
+      "homeId": 58,
+      "awayId": 66,
+      "homeName": "Aston Villa",
+      "awayName": "Man United",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.414Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.482935,
+        "Ambos marcan · Sí": 0.647801,
+        "Más de 2,5 goles": 0.64679
+      },
+      "distributions": {
+        "Victoria local": 0.48293504984705166,
+        "Empate": 0.22319797860513607,
+        "Victoria visitante": 0.2938669713242451,
+        "Más de 2,5 goles": 0.6467900005671936,
+        "Menos de 2,5 goles": 0.3532099994328064,
+        "Ambos marcan · Sí": 0.6478006304557942,
+        "Ambos marcan · No": 0.35219936954420583
+      },
+      "result": null
+    },
+    "560748": {
+      "id": 560748,
+      "league": "Premier",
+      "utcDate": "2027-01-16T12:30:00Z",
+      "homeId": 1076,
+      "awayId": 62,
+      "homeName": "Coventry City",
+      "awayName": "Everton",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.411Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.37979,
+        "Ambos marcan · Sí": 0.601053,
+        "Más de 2,5 goles": 0.573617
+      },
+      "distributions": {
+        "Victoria local": 0.37978971855199556,
+        "Empate": 0.24365785412573804,
+        "Victoria visitante": 0.37655242730792937,
+        "Más de 2,5 goles": 0.5736166223751851,
+        "Menos de 2,5 goles": 0.42638337762481493,
+        "Ambos marcan · Sí": 0.6010526199073365,
+        "Ambos marcan · No": 0.3989473800926635
+      },
+      "result": null
+    },
+    "560749": {
+      "id": 560749,
+      "league": "Premier",
+      "utcDate": "2027-01-16T15:00:00Z",
+      "homeId": 64,
+      "awayId": 354,
+      "homeName": "Liverpool",
+      "awayName": "Crystal Palace",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.412Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.5093,
+        "Ambos marcan · Sí": 0.583856,
+        "Más de 2,5 goles": 0.575683
+      },
+      "distributions": {
+        "Victoria local": 0.5092999903627281,
+        "Empate": 0.23242996965912835,
+        "Victoria visitante": 0.2582700398816575,
+        "Más de 2,5 goles": 0.5756828288229294,
+        "Menos de 2,5 goles": 0.4243171711770706,
+        "Ambos marcan · Sí": 0.5838556649814134,
+        "Ambos marcan · No": 0.4161443350185866
+      },
+      "result": null
+    },
+    "560750": {
+      "id": 560750,
+      "league": "Premier",
+      "utcDate": "2027-01-16T15:00:00Z",
+      "homeId": 322,
+      "awayId": 57,
+      "homeName": "Hull City",
+      "awayName": "Arsenal",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.413Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.446363,
+        "Ambos marcan · Sí": 0.541955,
+        "Más de 2,5 goles": 0.506253
+      },
+      "distributions": {
+        "Victoria local": 0.2992660178186789,
+        "Empate": 0.2543705762119998,
+        "Victoria visitante": 0.4463634059606094,
+        "Más de 2,5 goles": 0.5062526585615355,
+        "Menos de 2,5 goles": 0.49374734143846455,
+        "Ambos marcan · Sí": 0.5419551347487814,
+        "Ambos marcan · No": 0.45804486525121857
+      },
+      "result": null
+    },
+    "560751": {
+      "id": 560751,
+      "league": "Premier",
+      "utcDate": "2027-01-16T15:00:00Z",
+      "homeId": 67,
+      "awayId": 63,
+      "homeName": "Newcastle",
+      "awayName": "Fulham",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.413Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.445946,
+        "Ambos marcan · Sí": 0.541747,
+        "Más de 2,5 goles": 0.505905
+      },
+      "distributions": {
+        "Victoria local": 0.44594587205163927,
+        "Empate": 0.25448613516267987,
+        "Victoria visitante": 0.2995679927770931,
+        "Más de 2,5 goles": 0.5059051514654661,
+        "Menos de 2,5 goles": 0.4940948485345339,
+        "Ambos marcan · Sí": 0.5417468953818447,
+        "Ambos marcan · No": 0.45825310461815527
+      },
+      "result": null
+    },
+    "562061": {
+      "id": 562061,
+      "league": "Championship",
+      "utcDate": "2027-01-16T12:30:00Z",
+      "homeId": 70,
+      "awayId": 342,
+      "homeName": "Stoke",
+      "awayName": "Derby County",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.412Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.456899,
+        "Ambos marcan · No": 0.53252,
+        "Menos de 2,5 goles": 0.581357
+      },
+      "distributions": {
+        "Victoria local": 0.45689860512177216,
+        "Empate": 0.2731674621564126,
+        "Victoria visitante": 0.2699339327197616,
+        "Más de 2,5 goles": 0.4186432524008562,
+        "Menos de 2,5 goles": 0.5813567475991438,
+        "Ambos marcan · Sí": 0.4674799747756891,
+        "Ambos marcan · No": 0.532520025224311
+      },
+      "result": null
+    },
+    "562063": {
+      "id": 562063,
+      "league": "Championship",
+      "utcDate": "2027-01-16T12:30:00Z",
+      "homeId": 76,
+      "awayId": 328,
+      "homeName": "Wolverhampton",
+      "awayName": "Burnley",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.412Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.526006,
+        "Ambos marcan · Sí": 0.561482,
+        "Más de 2,5 goles": 0.554785
+      },
+      "distributions": {
+        "Victoria local": 0.5260056947923681,
+        "Empate": 0.23341350812468017,
+        "Victoria visitante": 0.24058079699380958,
+        "Más de 2,5 goles": 0.5547853644068418,
+        "Menos de 2,5 goles": 0.4452146355931582,
+        "Ambos marcan · Sí": 0.5614817190069885,
+        "Ambos marcan · No": 0.4385182809930115
+      },
+      "result": null
+    },
+    "562064": {
+      "id": 562064,
+      "league": "Championship",
+      "utcDate": "2027-01-16T15:00:00Z",
+      "homeId": 1081,
+      "awayId": 404,
+      "homeName": "Preston NE",
+      "awayName": "Wrexham",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.413Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.367806,
+        "Ambos marcan · No": 0.523031,
+        "Menos de 2,5 goles": 0.583664
+      },
+      "distributions": {
+        "Victoria local": 0.35192311058306985,
+        "Empate": 0.2802709529096527,
+        "Victoria visitante": 0.3678059365068592,
+        "Más de 2,5 goles": 0.41633560474859255,
+        "Menos de 2,5 goles": 0.5836643952514075,
+        "Ambos marcan · Sí": 0.4769691947941868,
+        "Ambos marcan · No": 0.5230308052058132
+      },
+      "result": null
+    },
+    "562065": {
+      "id": 562065,
+      "league": "Championship",
+      "utcDate": "2027-01-16T15:00:00Z",
+      "homeId": 715,
+      "awayId": 343,
+      "homeName": "Cardiff",
+      "awayName": "Middlesbrough",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.413Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.425414,
+        "Ambos marcan · Sí": 0.612608,
+        "Más de 2,5 goles": 0.591513
+      },
+      "distributions": {
+        "Victoria local": 0.33593952013447437,
+        "Empate": 0.23864631990057533,
+        "Victoria visitante": 0.42541415993399834,
+        "Más de 2,5 goles": 0.5915129678036499,
+        "Menos de 2,5 goles": 0.4084870321963501,
+        "Ambos marcan · Sí": 0.6126081699118302,
+        "Ambos marcan · No": 0.3873918300881698
+      },
+      "result": null
+    },
+    "562066": {
+      "id": 562066,
+      "league": "Championship",
+      "utcDate": "2027-01-16T15:00:00Z",
+      "homeId": 1126,
+      "awayId": 384,
+      "homeName": "Lincoln City",
+      "awayName": "Millwall",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.413Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.378877,
+        "Ambos marcan · No": 0.503351,
+        "Menos de 2,5 goles": 0.558966
+      },
+      "distributions": {
+        "Victoria local": 0.3788767479201893,
+        "Empate": 0.27367074250486056,
+        "Victoria visitante": 0.34745250957415763,
+        "Más de 2,5 goles": 0.4410344042431067,
+        "Menos de 2,5 goles": 0.5589655957568933,
+        "Ambos marcan · Sí": 0.4966494157594796,
+        "Ambos marcan · No": 0.5033505842405204
+      },
+      "result": null
+    },
+    "562067": {
+      "id": 562067,
+      "league": "Championship",
+      "utcDate": "2027-01-16T15:00:00Z",
+      "homeId": 325,
+      "awayId": 68,
+      "homeName": "Portsmouth",
+      "awayName": "Norwich",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.413Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.481999,
+        "Ambos marcan · Sí": 0.603204,
+        "Más de 2,5 goles": 0.591044
+      },
+      "distributions": {
+        "Victoria local": 0.28451055586166607,
+        "Empate": 0.23349015220241479,
+        "Victoria visitante": 0.4819992918568769,
+        "Más de 2,5 goles": 0.5910442821157357,
+        "Menos de 2,5 goles": 0.4089557178842643,
+        "Ambos marcan · Sí": 0.6032043436844836,
+        "Ambos marcan · No": 0.3967956563155164
+      },
+      "result": null
+    },
+    "562068": {
+      "id": 562068,
+      "league": "Championship",
+      "utcDate": "2027-01-16T12:30:00Z",
+      "homeId": 69,
+      "awayId": 332,
+      "homeName": "QPR",
+      "awayName": "Birmingham",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.412Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.383007,
+        "Ambos marcan · Sí": 0.544807,
+        "Más de 2,5 goles": 0.501628
+      },
+      "distributions": {
+        "Victoria local": 0.35784564210474684,
+        "Empate": 0.2591472722741776,
+        "Victoria visitante": 0.38300708561800656,
+        "Más de 2,5 goles": 0.5016278973551443,
+        "Menos de 2,5 goles": 0.49837210264485565,
+        "Ambos marcan · Sí": 0.5448069123941096,
+        "Ambos marcan · No": 0.4551930876058904
+      },
+      "result": null
+    },
+    "562069": {
+      "id": 562069,
+      "league": "Championship",
+      "utcDate": "2027-01-16T15:00:00Z",
+      "homeId": 356,
+      "awayId": 387,
+      "homeName": "Sheffield Utd",
+      "awayName": "Bristol City",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.413Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.581902,
+        "Ambos marcan · No": 0.534818,
+        "Menos de 2,5 goles": 0.530446
+      },
+      "distributions": {
+        "Victoria local": 0.5819024234030951,
+        "Empate": 0.23699044276604214,
+        "Victoria visitante": 0.18110713377747767,
+        "Más de 2,5 goles": 0.4695542357888236,
+        "Menos de 2,5 goles": 0.5304457642111764,
+        "Ambos marcan · Sí": 0.46518162019194054,
+        "Ambos marcan · No": 0.5348183798080595
+      },
+      "result": null
+    },
+    "562071": {
+      "id": 562071,
+      "league": "Championship",
+      "utcDate": "2027-01-16T15:00:00Z",
+      "homeId": 60,
+      "awayId": 340,
+      "homeName": "Bolton",
+      "awayName": "Southampton",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.414Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.456546,
+        "Ambos marcan · Sí": 0.637301,
+        "Más de 2,5 goles": 0.627816
+      },
+      "distributions": {
+        "Victoria local": 0.4565459846816137,
+        "Empate": 0.22939747217235631,
+        "Victoria visitante": 0.31405654304472086,
+        "Más de 2,5 goles": 0.6278162153140736,
+        "Menos de 2,5 goles": 0.3721837846859264,
+        "Ambos marcan · Sí": 0.6373012285944586,
+        "Ambos marcan · No": 0.3626987714055414
+      },
+      "result": null
+    },
+    "562072": {
+      "id": 562072,
+      "league": "Championship",
+      "utcDate": "2027-01-16T15:00:00Z",
+      "homeId": 59,
+      "awayId": 74,
+      "homeName": "Blackburn",
+      "awayName": "West Brom",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.414Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.426625,
+        "Ambos marcan · No": 0.501629,
+        "Menos de 2,5 goles": 0.551238
+      },
+      "distributions": {
+        "Victoria local": 0.3042209548430873,
+        "Empate": 0.2691537773799346,
+        "Victoria visitante": 0.42662526777499155,
+        "Más de 2,5 goles": 0.4487616669319913,
+        "Menos de 2,5 goles": 0.5512383330680086,
+        "Ambos marcan · Sí": 0.4983709958346122,
+        "Ambos marcan · No": 0.5016290041653878
+      },
+      "result": null
+    },
+    "564818": {
+      "id": 564818,
+      "league": "LaLiga",
+      "utcDate": "2027-01-16T20:00:00Z",
+      "homeId": 84,
+      "awayId": 86,
+      "homeName": "Málaga",
+      "awayName": "Real Madrid",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.415Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria visitante": 0.684982,
+        "Ambos marcan · Sí": 0.600774,
+        "Más de 2,5 goles": 0.689322
+      },
+      "distributions": {
+        "Victoria local": 0.14300317070913487,
+        "Empate": 0.1720152209097622,
+        "Victoria visitante": 0.6849815981794491,
+        "Más de 2,5 goles": 0.6893220799093542,
+        "Menos de 2,5 goles": 0.31067792009064576,
+        "Ambos marcan · Sí": 0.6007743820826222,
+        "Ambos marcan · No": 0.39922561791737776
+      },
+      "result": null
+    },
+    "564820": {
+      "id": 564820,
+      "league": "LaLiga",
+      "utcDate": "2027-01-16T13:00:00Z",
+      "homeId": 94,
+      "awayId": 263,
+      "homeName": "Villarreal",
+      "awayName": "Alavés",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.412Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.475842,
+        "Ambos marcan · Sí": 0.607117,
+        "Más de 2,5 goles": 0.594286
+      },
+      "distributions": {
+        "Victoria local": 0.47584185909126875,
+        "Empate": 0.23363679613392732,
+        "Victoria visitante": 0.2905213446994772,
+        "Más de 2,5 goles": 0.5942862020761948,
+        "Menos de 2,5 goles": 0.40571379792380524,
+        "Ambos marcan · Sí": 0.6071171565200587,
+        "Ambos marcan · No": 0.3928828434799413
+      },
+      "result": null
+    },
+    "564826": {
+      "id": 564826,
+      "league": "LaLiga",
+      "utcDate": "2027-01-16T17:30:00Z",
+      "homeId": 90,
+      "awayId": 560,
+      "homeName": "Real Betis",
+      "awayName": "Deportivo",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.414Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.434912,
+        "Ambos marcan · Sí": 0.606228,
+        "Más de 2,5 goles": 0.584743
+      },
+      "distributions": {
+        "Victoria local": 0.43491173205798517,
+        "Empate": 0.23935676842827536,
+        "Victoria visitante": 0.3257314994823432,
+        "Más de 2,5 goles": 0.5847427113023234,
+        "Menos de 2,5 goles": 0.41525728869767664,
+        "Ambos marcan · Sí": 0.6062284857208761,
+        "Ambos marcan · No": 0.39377151427912394
+      },
+      "result": null
+    },
+    "564827": {
+      "id": 564827,
+      "league": "LaLiga",
+      "utcDate": "2027-01-16T15:15:00Z",
+      "homeId": 78,
+      "awayId": 92,
+      "homeName": "Atleti",
+      "awayName": "Real Sociedad",
+      "model": "poisson-v10",
+      "capturedAt": "2027-01-02T00:47:00.414Z",
+      "snapshot": {
+        "sha256": "6be6fa773baed190690175474253a4d7a09525c303debe8ed1550ff05ce3f7e0",
+        "updatedAt": "2027-01-02T00:44:42.715599+00:00"
+      },
+      "predictions": {
+        "Victoria local": 0.48822,
+        "Ambos marcan · Sí": 0.716786,
+        "Más de 2,5 goles": 0.733347
+      },
+      "distributions": {
+        "Victoria local": 0.4882200262991683,
+        "Empate": 0.2072703246949479,
+        "Victoria visitante": 0.30450964771229294,
+        "Más de 2,5 goles": 0.7333468122564807,
+        "Menos de 2,5 goles": 0.2666531877435193,
+        "Ambos marcan · Sí": 0.7167863043251108,
+        "Ambos marcan · No": 0.2832136956748892
+      },
+      "result": null
     }
   },
-  "updatedAt": "2027-01-01T00:41:35.944436+00:00"
+  "updatedAt": "2027-01-02T00:47:00.423359+00:00"
 }
